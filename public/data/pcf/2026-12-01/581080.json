@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-01",
+  "etf": "581080",
+  "name": "招商价值智选主动ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-11-30",
+  "navPerCU": 1954878.33,
+  "navPerShare": 0.9774,
+  "componentCount": 178,
+  "top": [
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "weightPct": 3.878,
+      "quantity": 3800,
+      "flag": "1"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "weightPct": 3.1546,
+      "quantity": 1800,
+      "flag": "1"
+    },
+    {
+      "code": "002690",
+      "name": "美亚光电",
+      "weightPct": 2.6035,
+      "quantity": 2900,
+      "flag": "1"
+    },
+    {
+      "code": "002841",
+      "name": "视源股份",
+      "weightPct": 2.445,
+      "quantity": 1200,
+      "flag": "1"
+    },
+    {
+      "code": "301109",
+      "name": "军信股份",
+      "weightPct": 2.403,
+      "quantity": 3200,
+      "flag": "1"
+    },
+    {
+      "code": "000708",
+      "name": "中信特钢",
+      "weightPct": 1.9566,
+      "quantity": 3000,
+      "flag": "1"
+    },
+    {
+      "code": "002736",
+      "name": "国信证券",
+      "weightPct": 1.9232,
+      "quantity": 4100,
+      "flag": "1"
+    },
+    {
+      "code": "002236",
+      "name": "大华股份",
+      "weightPct": 1.8926,
+      "quantity": 2600,
+      "flag": "1"
+    },
+    {
+      "code": "002152",
+      "name": "广电运通",
+      "weightPct": 1.7372,
+      "quantity": 4000,
+      "flag": "1"
+    },
+    {
+      "code": "002624",
+      "name": "完美世界",
+      "weightPct": 1.4431,
+      "quantity": 3100,
+      "flag": "1"
+    },
+    {
+      "code": "000581",
+      "name": "威孚高科",
+      "weightPct": 1.3881,
+      "quantity": 1600,
+      "flag": "1"
+    },
+    {
+      "code": "002832",
+      "name": "比音勒芬",
+      "weightPct": 1.2955,
+      "quantity": 900,
+      "flag": "1"
+    },
+    {
+      "code": "000997",
+      "name": "新大陆",
+      "weightPct": 1.1595,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "002938",
+      "name": "鹏鼎控股",
+      "weightPct": 1.0309,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "002410",
+      "name": "广联达",
+      "weightPct": 1.0308,
+      "quantity": 2600,
+      "flag": "1"
+    },
+    {
+      "code": "002500",
+      "name": "山西证券",
+      "weightPct": 1.0149,
+      "quantity": 4000,
+      "flag": "1"
+    },
+    {
+      "code": "301029",
+      "name": "怡合达",
+      "weightPct": 1.0079,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "300146",
+      "name": "汤臣倍健",
+      "weightPct": 0.9162,
+      "quantity": 1800,
+      "flag": "1"
+    },
+    {
+      "code": "002262",
+      "name": "恩华药业",
+      "weightPct": 0.8214,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "002833",
+      "name": "弘亚数控",
+      "weightPct": 0.7523,
+      "quantity": 900,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "002833",
+        "name": "弘亚数控",
+        "weightPct": 0.7523
+      }
+    ],
+    "removed": [
+      {
+        "code": "002373",
+        "name": "千方科技",
+        "weightPct": 0.743
+      }
+    ],
+    "weightChanged": []
+  }
+}

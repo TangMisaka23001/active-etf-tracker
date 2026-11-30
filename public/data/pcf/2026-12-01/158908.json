@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-01",
+  "etf": "158908",
+  "name": "天弘均衡量化选股主动管理ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-11-30",
+  "navPerCU": 2001422.02,
+  "navPerShare": 1.0007,
+  "componentCount": 235,
+  "top": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "weightPct": 7.3223,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "weightPct": 4.182,
+      "quantity": 1500,
+      "flag": "允许"
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "weightPct": 3.5666,
+      "quantity": 1700,
+      "flag": "允许"
+    },
+    {
+      "code": "601899",
+      "name": "紫金矿业",
+      "weightPct": 3.3591,
+      "quantity": 2700,
+      "flag": "允许"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 3.2797,
+      "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 3.238,
+      "quantity": 700,
+      "flag": "允许"
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "weightPct": 2.8582,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "weightPct": 2.7907,
+      "quantity": 1800,
+      "flag": "允许"
+    },
+    {
+      "code": "601166",
+      "name": "兴业银行",
+      "weightPct": 2.7393,
+      "quantity": 2800,
+      "flag": "允许"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 2.6591,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "600030",
+      "name": "中信证券",
+      "weightPct": 2.4948,
+      "quantity": 1900,
+      "flag": "允许"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "weightPct": 2.4023,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "601138",
+      "name": "工业富联",
+      "weightPct": 2.2879,
+      "quantity": 1000,
+      "flag": "允许"
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "weightPct": 2.1517,
+      "quantity": 5600,
+      "flag": "允许"
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "weightPct": 2.1071,
+      "quantity": 1300,
+      "flag": "允许"
+    },
+    {
+      "code": "601816",
+      "name": "京沪高铁",
+      "weightPct": 1.9374,
+      "quantity": 7400,
+      "flag": "允许"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "weightPct": 1.9166,
+      "quantity": 400,
+      "flag": "允许"
+    },
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "weightPct": 1.8302,
+      "quantity": 1800,
+      "flag": "允许"
+    },
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 1.7837,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "601857",
+      "name": "中国石油",
+      "weightPct": 1.739,
+      "quantity": 2800,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890820261130.txt",
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "688012",
+        "name": "中微公司",
+        "weightPct": 2.8582
+      },
+      {
+        "code": "300502",
+        "name": "新易盛",
+        "weightPct": 2.4023
+      },
+      {
+        "code": "300760",
+        "name": "迈瑞医疗",
+        "weightPct": 1.7837
+      }
+    ],
+    "removed": [
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "weightPct": 1.2015
+      },
+      {
+        "code": "601668",
+        "name": "中国建筑",
+        "weightPct": 1.1302
+      },
+      {
+        "code": "000001",
+        "name": "平安银行",
+        "weightPct": 1.1064
+      }
+    ],
+    "weightChanged": [
+      {
+        "code": "601318",
+        "name": "中国平安",
+        "from": 2.568,
+        "to": 4.182,
+        "delta": 1.614
+      },
+      {
+        "code": "600036",
+        "name": "招商银行",
+        "from": 2.4946,
+        "to": 3.5666,
+        "delta": 1.072
+      },
+      {
+        "code": "601899",
+        "name": "紫金矿业",
+        "from": 2.1107,
+        "to": 3.3591,
+        "delta": 1.2484
+      },
+      {
+        "code": "300750",
+        "name": "宁德时代",
+        "from": 2.1352,
+        "to": 3.2797,
+        "delta": 1.1445
+      },
+      {
+        "code": "000333",
+        "name": "美的集团",
+        "from": 2.4704,
+        "to": 3.238,
+        "delta": 0.7676
+      },
+      {
+        "code": "600900",
+        "name": "长江电力",
+        "from": 1.8287,
+        "to": 2.7907,
+        "delta": 0.962
+      },
+      {
+        "code": "601166",
+        "name": "兴业银行",
+        "from": 1.9328,
+        "to": 2.7393,
+        "delta": 0.8065
+      },
+      {
+        "code": "600030",
+        "name": "中信证券",
+        "from": 1.5508,
+        "to": 2.4948,
+        "delta": 0.944
+      },
+      {
+        "code": "601138",
+        "name": "工业富联",
+        "from": 1.5004,
+        "to": 2.2879,
+        "delta": 0.7875
+      },
+      {
+        "code": "601288",
+        "name": "农业银行",
+        "from": 1.5093,
+        "to": 2.1517,
+        "delta": 0.6424
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "from": 1.5729,
+        "to": 2.1071,
+        "delta": 0.5342
+      },
+      {
+        "code": "601816",
+        "name": "京沪高铁",
+        "from": 1.3756,
+        "to": 1.9374,
+        "delta": 0.5618
+      },
+      {
+        "code": "002463",
+        "name": "沪电股份",
+        "from": 1.2717,
+        "to": 1.9166,
+        "delta": 0.6449
+      },
+      {
+        "code": "000338",
+        "name": "潍柴动力",
+        "from": 1.1455,
+        "to": 1.8302,
+        "delta": 0.6847
+      }
+    ]
+  }
+}
