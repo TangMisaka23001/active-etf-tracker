@@ -11,50 +11,50 @@
     {
       "code": "601919",
       "name": "中远海控",
-      "weightPct": 3.7402,
+      "weightPct": 3.7914,
       "quantity": 2100,
       "flag": "允许"
     },
     {
       "code": "600256",
       "name": "广汇能源",
-      "weightPct": 2.3715,
+      "weightPct": 2.4081,
       "quantity": 3600,
       "flag": "允许"
     },
     {
       "code": "601225",
       "name": "陕西煤业",
-      "weightPct": 2.2072,
+      "weightPct": 2.2731,
       "quantity": 800,
       "flag": "允许"
     },
     {
       "code": "600398",
       "name": "海澜之家",
-      "weightPct": 2.1047,
+      "weightPct": 2.1275,
       "quantity": 3200,
       "flag": "允许"
     },
     {
       "code": "601699",
       "name": "潞安环能",
-      "weightPct": 2.0901,
+      "weightPct": 2.108,
       "quantity": 1600,
-      "flag": "允许"
-    },
-    {
-      "code": "601988",
-      "name": "中国银行",
-      "weightPct": 2.075,
-      "quantity": 2800,
       "flag": "允许"
     },
     {
       "code": "000651",
       "name": "格力电器",
-      "weightPct": 2.0331,
+      "weightPct": 2.0392,
       "quantity": 500,
+      "flag": "允许"
+    },
+    {
+      "code": "601988",
+      "name": "中国银行",
+      "weightPct": 2.038,
+      "quantity": 2800,
       "flag": "允许"
     },
     {
@@ -67,35 +67,35 @@
     {
       "code": "600546",
       "name": "山煤国际",
-      "weightPct": 1.9433,
+      "weightPct": 1.9597,
       "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "603565",
       "name": "中谷物流",
-      "weightPct": 1.9137,
+      "weightPct": 1.9457,
       "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "600919",
       "name": "江苏银行",
-      "weightPct": 1.7907,
+      "weightPct": 1.8184,
       "quantity": 1300,
       "flag": "允许"
     },
     {
       "code": "000983",
       "name": "山西焦煤",
-      "weightPct": 1.7648,
+      "weightPct": 1.7762,
       "quantity": 2800,
       "flag": "允许"
     },
     {
       "code": "601916",
       "name": "浙商银行",
-      "weightPct": 1.7557,
+      "weightPct": 1.7441,
       "quantity": 5700,
       "flag": "允许"
     },
@@ -107,44 +107,44 @@
       "flag": "允许"
     },
     {
-      "code": "601009",
-      "name": "南京银行",
-      "weightPct": 1.5993,
-      "quantity": 1200,
-      "flag": "允许"
-    },
-    {
-      "code": "600039",
-      "name": "四川路桥",
-      "weightPct": 1.5791,
-      "quantity": 1800,
-      "flag": "允许"
-    },
-    {
       "code": "600901",
       "name": "江苏金租",
-      "weightPct": 1.5777,
+      "weightPct": 1.6123,
       "quantity": 2000,
+      "flag": "允许"
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "weightPct": 1.6115,
+      "quantity": 1200,
       "flag": "允许"
     },
     {
       "code": "600755",
       "name": "厦门国贸",
-      "weightPct": 1.5743,
+      "weightPct": 1.5654,
       "quantity": 2900,
       "flag": "允许"
     },
     {
       "code": "600348",
       "name": "华阳股份",
-      "weightPct": 1.5433,
+      "weightPct": 1.549,
       "quantity": 1900,
+      "flag": "允许"
+    },
+    {
+      "code": "600039",
+      "name": "四川路桥",
+      "weightPct": 1.548,
+      "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "601998",
       "name": "中信银行",
-      "weightPct": 1.5257,
+      "weightPct": 1.5322,
       "quantity": 1600,
       "flag": "允许"
     }
@@ -152,8 +152,20 @@
   "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890220261201.txt",
   "status": "ok",
   "changes": {
-    "added": [],
-    "removed": [],
+    "added": [
+      {
+        "code": "600755",
+        "name": "厦门国贸",
+        "weightPct": 1.5654
+      }
+    ],
+    "removed": [
+      {
+        "code": "601857",
+        "name": "中国石油",
+        "weightPct": 1.5694
+      }
+    ],
     "weightChanged": []
   }
 }

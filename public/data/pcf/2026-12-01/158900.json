@@ -11,15 +11,22 @@
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 2.2851,
+      "weightPct": 2.2831,
       "quantity": 500,
       "flag": "允许"
     },
     {
       "code": "601088",
       "name": "中国神华",
-      "weightPct": 2.237,
+      "weightPct": 2.2201,
       "quantity": 900,
+      "flag": "允许"
+    },
+    {
+      "code": "601328",
+      "name": "交通银行",
+      "weightPct": 2.1528,
+      "quantity": 4900,
       "flag": "允许"
     },
     {
@@ -30,121 +37,114 @@
       "flag": "允许"
     },
     {
-      "code": "601328",
-      "name": "交通银行",
-      "weightPct": 2.1214,
-      "quantity": 4900,
-      "flag": "允许"
-    },
-    {
       "code": "601398",
       "name": "工商银行",
-      "weightPct": 2.0881,
+      "weightPct": 2.1044,
       "quantity": 4700,
-      "flag": "允许"
-    },
-    {
-      "code": "601988",
-      "name": "中国银行",
-      "weightPct": 2.0873,
-      "quantity": 5800,
       "flag": "允许"
     },
     {
       "code": "601939",
       "name": "建设银行",
-      "weightPct": 2.0695,
+      "weightPct": 2.0544,
       "quantity": 3400,
+      "flag": "允许"
+    },
+    {
+      "code": "601988",
+      "name": "中国银行",
+      "weightPct": 2.05,
+      "quantity": 5800,
       "flag": "允许"
     },
     {
       "code": "600919",
       "name": "江苏银行",
-      "weightPct": 1.7391,
+      "weightPct": 1.7661,
       "quantity": 2600,
       "flag": "允许"
     },
     {
       "code": "600900",
       "name": "长江电力",
-      "weightPct": 1.685,
+      "weightPct": 1.6975,
       "quantity": 1100,
       "flag": "允许"
     },
     {
       "code": "601998",
       "name": "中信银行",
-      "weightPct": 1.667,
+      "weightPct": 1.6741,
       "quantity": 3600,
       "flag": "允许"
     },
     {
       "code": "601166",
       "name": "兴业银行",
-      "weightPct": 1.6432,
+      "weightPct": 1.6574,
       "quantity": 1700,
-      "flag": "允许"
-    },
-    {
-      "code": "603129",
-      "name": "春风动力",
-      "weightPct": 1.6108,
-      "quantity": 100,
       "flag": "允许"
     },
     {
       "code": "601225",
       "name": "陕西煤业",
-      "weightPct": 1.6077,
+      "weightPct": 1.6557,
       "quantity": 1200,
+      "flag": "允许"
+    },
+    {
+      "code": "603129",
+      "name": "春风动力",
+      "weightPct": 1.6118,
+      "quantity": 100,
       "flag": "允许"
     },
     {
       "code": "603259",
       "name": "药明康德",
-      "weightPct": 1.5155,
+      "weightPct": 1.4907,
       "quantity": 200,
       "flag": "允许"
     },
     {
       "code": "600887",
       "name": "伊利股份",
-      "weightPct": 1.4413,
+      "weightPct": 1.4595,
       "quantity": 900,
       "flag": "允许"
     },
     {
       "code": "601919",
       "name": "中远海控",
-      "weightPct": 1.2973,
+      "weightPct": 1.3151,
       "quantity": 1500,
-      "flag": "允许"
-    },
-    {
-      "code": "000100",
-      "name": "TCL科技",
-      "weightPct": 1.2872,
-      "quantity": 5300,
       "flag": "允许"
     },
     {
       "code": "600901",
       "name": "江苏金租",
-      "weightPct": 1.2641,
+      "weightPct": 1.2918,
       "quantity": 3300,
       "flag": "允许"
     },
     {
-      "code": "601899",
-      "name": "紫金矿业",
-      "weightPct": 1.2292,
-      "quantity": 1000,
+      "code": "000100",
+      "name": "TCL科技",
+      "weightPct": 1.2585,
+      "quantity": 5300,
+      "flag": "允许"
+    },
+    {
+      "code": "601857",
+      "name": "中国石油",
+      "weightPct": 1.2391,
+      "quantity": 2000,
       "flag": "允许"
     },
     {
       "code": "601600",
       "name": "中国铝业",
-      "weightPct": 1.229,
+      "weightPct": 1.2337,
       "quantity": 3200,
       "flag": "允许"
     }
@@ -156,34 +156,44 @@
       {
         "code": "603129",
         "name": "春风动力",
-        "weightPct": 1.6108
+        "weightPct": 1.6118
       },
       {
         "code": "600901",
         "name": "江苏金租",
-        "weightPct": 1.2641
+        "weightPct": 1.2918
+      },
+      {
+        "code": "601857",
+        "name": "中国石油",
+        "weightPct": 1.2391
       },
       {
         "code": "601600",
         "name": "中国铝业",
-        "weightPct": 1.229
+        "weightPct": 1.2337
       }
     ],
     "removed": [
       {
         "code": "002371",
         "name": "北方华创",
-        "weightPct": 2.528
+        "weightPct": 2.454
       },
       {
         "code": "300308",
         "name": "中际旭创",
-        "weightPct": 2.1254
+        "weightPct": 2.2019
       },
       {
         "code": "688347",
         "name": "华虹宏力",
-        "weightPct": 1.8708
+        "weightPct": 1.812
+      },
+      {
+        "code": "601899",
+        "name": "紫金矿业",
+        "weightPct": 1.3372
       }
     ],
     "weightChanged": []

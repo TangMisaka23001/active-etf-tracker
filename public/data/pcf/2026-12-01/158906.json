@@ -11,141 +11,141 @@
     {
       "code": "600519",
       "name": "贵州茅台",
-      "weightPct": 4.7036,
+      "weightPct": 4.7535,
       "quantity": 100,
       "flag": "允许"
     },
     {
       "code": "600030",
       "name": "中信证券",
-      "weightPct": 3.0365,
+      "weightPct": 2.9949,
       "quantity": 3600,
       "flag": "允许"
     },
     {
       "code": "300059",
       "name": "东方财富",
-      "weightPct": 2.9818,
+      "weightPct": 2.911,
       "quantity": 4900,
       "flag": "允许"
     },
     {
       "code": "603296",
       "name": "华勤技术",
-      "weightPct": 2.9703,
+      "weightPct": 2.851,
       "quantity": 1300,
       "flag": "允许"
     },
     {
       "code": "688018",
       "name": "乐鑫科技",
-      "weightPct": 2.8244,
+      "weightPct": 2.6399,
       "quantity": 500,
       "flag": "允许"
     },
     {
       "code": "002602",
       "name": "世纪华通",
-      "weightPct": 2.5512,
+      "weightPct": 2.5189,
       "quantity": 7200,
       "flag": "允许"
     },
     {
       "code": "688777",
       "name": "中控技术",
-      "weightPct": 2.3687,
+      "weightPct": 2.359,
       "quantity": 1200,
       "flag": "允许"
     },
     {
       "code": "300502",
       "name": "新易盛",
-      "weightPct": 2.3147,
+      "weightPct": 2.1272,
       "quantity": 300,
       "flag": "允许"
     },
     {
       "code": "300394",
       "name": "天孚通信",
-      "weightPct": 2.0961,
+      "weightPct": 1.9644,
       "quantity": 400,
-      "flag": "允许"
-    },
-    {
-      "code": "688037",
-      "name": "芯源微",
-      "weightPct": 2.0192,
-      "quantity": 200,
       "flag": "允许"
     },
     {
       "code": "300033",
       "name": "同花顺",
-      "weightPct": 2.0124,
+      "weightPct": 1.9445,
       "quantity": 300,
       "flag": "允许"
     },
     {
       "code": "603259",
       "name": "药明康德",
-      "weightPct": 1.9707,
+      "weightPct": 1.9384,
       "quantity": 400,
       "flag": "允许"
     },
     {
       "code": "601899",
       "name": "紫金矿业",
-      "weightPct": 1.918,
+      "weightPct": 1.9065,
       "quantity": 2400,
+      "flag": "允许"
+    },
+    {
+      "code": "688037",
+      "name": "芯源微",
+      "weightPct": 1.9056,
+      "quantity": 200,
       "flag": "允许"
     },
     {
       "code": "002371",
       "name": "北方华创",
-      "weightPct": 1.8619,
+      "weightPct": 1.8104,
       "quantity": 100,
-      "flag": "允许"
-    },
-    {
-      "code": "688787",
-      "name": "海天瑞声",
-      "weightPct": 1.8131,
-      "quantity": 500,
       "flag": "允许"
     },
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 1.7828,
+      "weightPct": 1.7813,
       "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "688787",
+      "name": "海天瑞声",
+      "weightPct": 1.7492,
+      "quantity": 500,
+      "flag": "允许"
+    },
+    {
+      "code": "603859",
+      "name": "能科科技",
+      "weightPct": 1.5938,
+      "quantity": 1400,
+      "flag": "允许"
+    },
+    {
+      "code": "600600",
+      "name": "青岛啤酒",
+      "weightPct": 1.5936,
+      "quantity": 900,
       "flag": "允许"
     },
     {
       "code": "300308",
       "name": "中际旭创",
-      "weightPct": 1.7081,
+      "weightPct": 1.5881,
       "quantity": 100,
       "flag": "允许"
     },
     {
-      "code": "300803",
-      "name": "指南针",
-      "weightPct": 1.6639,
-      "quantity": 1100,
-      "flag": "允许"
-    },
-    {
-      "code": "688318",
-      "name": "财富趋势",
-      "weightPct": 1.6253,
-      "quantity": 800,
-      "flag": "允许"
-    },
-    {
-      "code": "688536",
-      "name": "思瑞浦",
-      "weightPct": 1.6201,
-      "quantity": 200,
+      "code": "601166",
+      "name": "兴业银行",
+      "weightPct": 1.5847,
+      "quantity": 2500,
       "flag": "允许"
     }
   ],
@@ -154,36 +154,26 @@
   "changes": {
     "added": [
       {
+        "code": "603859",
+        "name": "能科科技",
+        "weightPct": 1.5938
+      },
+      {
         "code": "300308",
         "name": "中际旭创",
-        "weightPct": 1.7081
-      },
-      {
-        "code": "300803",
-        "name": "指南针",
-        "weightPct": 1.6639
-      },
-      {
-        "code": "688536",
-        "name": "思瑞浦",
-        "weightPct": 1.6201
+        "weightPct": 1.5881
       }
     ],
     "removed": [
       {
-        "code": "601166",
-        "name": "兴业银行",
-        "weightPct": 1.7463
-      },
-      {
-        "code": "600600",
-        "name": "青岛啤酒",
-        "weightPct": 1.7299
-      },
-      {
         "code": "600036",
         "name": "招商银行",
-        "weightPct": 1.6361
+        "weightPct": 1.6841
+      },
+      {
+        "code": "300803",
+        "name": "指南针",
+        "weightPct": 1.5203
       }
     ],
     "weightChanged": []

@@ -11,140 +11,140 @@
     {
       "code": "000408",
       "name": "藏格矿业",
-      "weightPct": 3.8237,
+      "weightPct": 3.7752,
       "quantity": 600,
       "flag": "允许"
     },
     {
       "code": "600406",
       "name": "国电南瑞",
-      "weightPct": 3.713,
+      "weightPct": 3.7024,
       "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "600036",
       "name": "招商银行",
-      "weightPct": 3.3981,
+      "weightPct": 3.4264,
       "quantity": 800,
+      "flag": "允许"
+    },
+    {
+      "code": "600803",
+      "name": "新奥股份",
+      "weightPct": 3.2426,
+      "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "600150",
       "name": "中国船舶",
-      "weightPct": 3.2629,
+      "weightPct": 3.2347,
       "quantity": 900,
       "flag": "允许"
     },
     {
       "code": "688411",
       "name": "海博思创",
-      "weightPct": 3.2421,
+      "weightPct": 3.1189,
       "quantity": 200,
-      "flag": "允许"
-    },
-    {
-      "code": "600803",
-      "name": "新奥股份",
-      "weightPct": 3.144,
-      "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "000039",
       "name": "中集集团",
-      "weightPct": 2.8678,
+      "weightPct": 2.8435,
       "quantity": 3000,
-      "flag": "允许"
-    },
-    {
-      "code": "600089",
-      "name": "特变电工",
-      "weightPct": 2.8481,
-      "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 2.8095,
+      "weightPct": 2.8071,
       "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "600089",
+      "name": "特变电工",
+      "weightPct": 2.7995,
+      "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "600795",
       "name": "国电电力",
-      "weightPct": 2.7009,
+      "weightPct": 2.7616,
       "quantity": 5000,
-      "flag": "允许"
-    },
-    {
-      "code": "002352",
-      "name": "顺丰控股",
-      "weightPct": 2.6252,
-      "quantity": 800,
       "flag": "允许"
     },
     {
       "code": "600256",
       "name": "广汇能源",
-      "weightPct": 2.622,
+      "weightPct": 2.6625,
       "quantity": 4000,
+      "flag": "允许"
+    },
+    {
+      "code": "002352",
+      "name": "顺丰控股",
+      "weightPct": 2.6398,
+      "quantity": 800,
       "flag": "允许"
     },
     {
       "code": "002001",
       "name": "新和成",
-      "weightPct": 2.5259,
+      "weightPct": 2.6018,
       "quantity": 1000,
       "flag": "允许"
     },
     {
       "code": "601857",
       "name": "中国石油",
-      "weightPct": 2.5148,
+      "weightPct": 2.539,
       "quantity": 2000,
       "flag": "允许"
     },
     {
       "code": "600066",
       "name": "宇通客车",
-      "weightPct": 2.469,
+      "weightPct": 2.516,
       "quantity": 800,
       "flag": "允许"
     },
     {
       "code": "601808",
       "name": "中海油服",
-      "weightPct": 2.444,
+      "weightPct": 2.4925,
       "quantity": 2000,
       "flag": "允许"
     },
     {
       "code": "601877",
       "name": "正泰电器",
-      "weightPct": 2.3195,
+      "weightPct": 2.3165,
       "quantity": 1000,
       "flag": "允许"
     },
     {
-      "code": "603225",
-      "name": "新凤鸣",
-      "weightPct": 2.2185,
-      "quantity": 1300,
+      "code": "600901",
+      "name": "江苏金租",
+      "weightPct": 2.2461,
+      "quantity": 2800,
       "flag": "允许"
     },
     {
       "code": "300750",
       "name": "宁德时代",
-      "weightPct": 2.2133,
+      "weightPct": 2.2255,
       "quantity": 100,
       "flag": "允许"
     },
     {
       "code": "600019",
       "name": "宝钢股份",
-      "weightPct": 2.2068,
+      "weightPct": 2.2214,
       "quantity": 3600,
       "flag": "允许"
     }
@@ -154,26 +154,16 @@
   "changes": {
     "added": [
       {
-        "code": "603225",
-        "name": "新凤鸣",
-        "weightPct": 2.2185
-      },
-      {
-        "code": "600019",
-        "name": "宝钢股份",
-        "weightPct": 2.2068
+        "code": "300750",
+        "name": "宁德时代",
+        "weightPct": 2.2255
       }
     ],
     "removed": [
       {
-        "code": "600901",
-        "name": "江苏金租",
-        "weightPct": 2.1935
-      },
-      {
-        "code": "603939",
-        "name": "益丰药房",
-        "weightPct": 2.1743
+        "code": "000933",
+        "name": "神火股份",
+        "weightPct": 2.1876
       }
     ],
     "weightChanged": []

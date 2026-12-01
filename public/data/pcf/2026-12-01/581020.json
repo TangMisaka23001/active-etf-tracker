@@ -137,16 +137,16 @@
       {
         "code": "300750",
         "name": "宁德时代",
-        "weightPct": 0.7685
+        "weightPct": 0.7119
       }
     ],
     "weightChanged": [
       {
         "code": "002422",
         "name": "科伦药业",
-        "from": 0.573,
+        "from": 1.0269,
         "to": 3.1419,
-        "delta": 2.5689
+        "delta": 2.115
       }
     ]
   }

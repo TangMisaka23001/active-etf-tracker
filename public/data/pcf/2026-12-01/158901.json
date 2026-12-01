@@ -11,49 +11,49 @@
     {
       "code": "000651",
       "name": "格力电器",
-      "weightPct": 2.9036,
+      "weightPct": 2.9123,
       "quantity": 2200,
       "flag": "允许"
     },
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 2.7493,
+      "weightPct": 2.7469,
       "quantity": 900,
       "flag": "允许"
     },
     {
       "code": "601398",
       "name": "工商银行",
-      "weightPct": 2.6727,
+      "weightPct": 2.6935,
       "quantity": 9000,
-      "flag": "允许"
-    },
-    {
-      "code": "601166",
-      "name": "兴业银行",
-      "weightPct": 2.5196,
-      "quantity": 3900,
       "flag": "允许"
     },
     {
       "code": "600919",
       "name": "江苏银行",
-      "weightPct": 2.5037,
+      "weightPct": 2.5425,
       "quantity": 5600,
+      "flag": "允许"
+    },
+    {
+      "code": "601166",
+      "name": "兴业银行",
+      "weightPct": 2.5415,
+      "quantity": 3900,
       "flag": "允许"
     },
     {
       "code": "601988",
       "name": "中国银行",
-      "weightPct": 2.4054,
+      "weightPct": 2.3625,
       "quantity": 10000,
       "flag": "允许"
     },
     {
       "code": "601318",
       "name": "中国平安",
-      "weightPct": 2.2094,
+      "weightPct": 2.2252,
       "quantity": 1200,
       "flag": "允许"
     },
@@ -65,44 +65,44 @@
       "flag": "允许"
     },
     {
-      "code": "601088",
-      "name": "中国神华",
-      "weightPct": 1.4952,
-      "quantity": 900,
+      "code": "000001",
+      "name": "平安银行",
+      "weightPct": 1.4845,
+      "quantity": 3700,
       "flag": "允许"
     },
     {
-      "code": "000001",
-      "name": "平安银行",
-      "weightPct": 1.4919,
-      "quantity": 3700,
+      "code": "601088",
+      "name": "中国神华",
+      "weightPct": 1.4839,
+      "quantity": 900,
       "flag": "允许"
     },
     {
       "code": "601009",
       "name": "南京银行",
-      "weightPct": 1.4708,
+      "weightPct": 1.482,
       "quantity": 3400,
       "flag": "允许"
     },
     {
       "code": "000921",
       "name": "海信家电",
-      "weightPct": 1.445,
+      "weightPct": 1.4521,
       "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "300750",
       "name": "宁德时代",
-      "weightPct": 1.4439,
+      "weightPct": 1.4518,
       "quantity": 200,
       "flag": "允许"
     },
     {
       "code": "600926",
       "name": "杭州银行",
-      "weightPct": 1.4287,
+      "weightPct": 1.4477,
       "quantity": 2500,
       "flag": "允许"
     },
@@ -114,37 +114,37 @@
       "flag": "允许"
     },
     {
-      "code": "601939",
-      "name": "建设银行",
-      "weightPct": 1.1798,
-      "quantity": 2900,
-      "flag": "允许"
-    },
-    {
       "code": "600887",
       "name": "伊利股份",
-      "weightPct": 1.1774,
+      "weightPct": 1.1923,
       "quantity": 1100,
       "flag": "允许"
     },
     {
       "code": "600177",
       "name": "雅戈尔",
-      "weightPct": 1.1646,
+      "weightPct": 1.189,
       "quantity": 3900,
+      "flag": "允许"
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "weightPct": 1.1712,
+      "quantity": 2900,
       "flag": "允许"
     },
     {
       "code": "601998",
       "name": "中信银行",
-      "weightPct": 1.1142,
+      "weightPct": 1.119,
       "quantity": 3600,
       "flag": "允许"
     },
     {
       "code": "601169",
       "name": "北京银行",
-      "weightPct": 1.107,
+      "weightPct": 1.1161,
       "quantity": 5500,
       "flag": "允许"
     }
@@ -156,14 +156,14 @@
       {
         "code": "300750",
         "name": "宁德时代",
-        "weightPct": 1.4439
+        "weightPct": 1.4518
       }
     ],
     "removed": [
       {
         "code": "601838",
         "name": "成都银行",
-        "weightPct": 1.1513
+        "weightPct": 1.1955
       }
     ],
     "weightChanged": []

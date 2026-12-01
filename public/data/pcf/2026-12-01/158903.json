@@ -11,28 +11,28 @@
     {
       "code": "601318",
       "name": "中国平安",
-      "weightPct": 4.7171,
+      "weightPct": 4.7509,
       "quantity": 1700,
       "flag": "允许"
     },
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 4.6037,
+      "weightPct": 4.5997,
       "quantity": 1000,
       "flag": "允许"
     },
     {
       "code": "600036",
       "name": "招商银行",
-      "weightPct": 4.3849,
+      "weightPct": 4.4214,
       "quantity": 2100,
       "flag": "允许"
     },
     {
       "code": "601939",
       "name": "建设银行",
-      "weightPct": 3.4949,
+      "weightPct": 3.4693,
       "quantity": 5700,
       "flag": "允许"
     },
@@ -46,106 +46,106 @@
     {
       "code": "601166",
       "name": "兴业银行",
-      "weightPct": 2.7262,
+      "weightPct": 2.7499,
       "quantity": 2800,
       "flag": "允许"
     },
     {
       "code": "002142",
       "name": "宁波银行",
-      "weightPct": 2.3809,
+      "weightPct": 2.4129,
       "quantity": 1400,
       "flag": "允许"
     },
     {
       "code": "600030",
       "name": "中信证券",
-      "weightPct": 2.3523,
+      "weightPct": 2.3201,
       "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "601601",
       "name": "中国太保",
-      "weightPct": 2.185,
+      "weightPct": 2.1947,
       "quantity": 1300,
       "flag": "允许"
     },
     {
       "code": "601328",
       "name": "交通银行",
-      "weightPct": 2.1369,
+      "weightPct": 2.1686,
       "quantity": 4900,
-      "flag": "允许"
-    },
-    {
-      "code": "000725",
-      "name": "京东方A",
-      "weightPct": 2.0356,
-      "quantity": 8600,
       "flag": "允许"
     },
     {
       "code": "600919",
       "name": "江苏银行",
-      "weightPct": 1.954,
+      "weightPct": 1.9843,
       "quantity": 2900,
       "flag": "允许"
     },
     {
       "code": "600887",
       "name": "伊利股份",
-      "weightPct": 1.9358,
+      "weightPct": 1.9602,
       "quantity": 1200,
       "flag": "允许"
     },
     {
-      "code": "000776",
-      "name": "广发证券",
-      "weightPct": 1.7687,
-      "quantity": 1800,
+      "code": "000725",
+      "name": "京东方A",
+      "weightPct": 1.9458,
+      "quantity": 8600,
       "flag": "允许"
     },
     {
       "code": "601225",
       "name": "陕西煤业",
-      "weightPct": 1.7545,
+      "weightPct": 1.8068,
       "quantity": 1300,
+      "flag": "允许"
+    },
+    {
+      "code": "000776",
+      "name": "广发证券",
+      "weightPct": 1.7409,
+      "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "601211",
       "name": "国泰海通",
-      "weightPct": 1.722,
+      "weightPct": 1.6823,
       "quantity": 2100,
       "flag": "允许"
     },
     {
       "code": "601985",
       "name": "中国核电",
-      "weightPct": 1.6383,
+      "weightPct": 1.6586,
       "quantity": 3400,
-      "flag": "允许"
-    },
-    {
-      "code": "002078",
-      "name": "太阳纸业",
-      "weightPct": 1.5463,
-      "quantity": 2300,
       "flag": "允许"
     },
     {
       "code": "600941",
       "name": "中国移动",
-      "weightPct": 1.5306,
+      "weightPct": 1.5571,
       "quantity": 300,
       "flag": "允许"
     },
     {
-      "code": "000338",
-      "name": "潍柴动力",
-      "weightPct": 1.5179,
-      "quantity": 1500,
+      "code": "002078",
+      "name": "太阳纸业",
+      "weightPct": 1.5543,
+      "quantity": 2300,
+      "flag": "允许"
+    },
+    {
+      "code": "600642",
+      "name": "申能股份",
+      "weightPct": 1.5228,
+      "quantity": 3200,
       "flag": "允许"
     }
   ],
@@ -156,24 +156,24 @@
       {
         "code": "002078",
         "name": "太阳纸业",
-        "weightPct": 1.5463
+        "weightPct": 1.5543
       },
       {
-        "code": "000338",
-        "name": "潍柴动力",
-        "weightPct": 1.5179
+        "code": "600642",
+        "name": "申能股份",
+        "weightPct": 1.5228
       }
     ],
     "removed": [
       {
-        "code": "002714",
-        "name": "牧原股份",
-        "weightPct": 1.5447
+        "code": "601088",
+        "name": "中国神华",
+        "weightPct": 1.5829
       },
       {
         "code": "002966",
         "name": "苏州银行",
-        "weightPct": 1.5295
+        "weightPct": 1.5677
       }
     ],
     "weightChanged": []

@@ -11,140 +11,140 @@
     {
       "code": "600519",
       "name": "贵州茅台",
-      "weightPct": 4.6081,
+      "weightPct": 4.657,
       "quantity": 100,
       "flag": "允许"
     },
     {
       "code": "603259",
       "name": "药明康德",
-      "weightPct": 3.8613,
+      "weightPct": 3.7981,
       "quantity": 800,
-      "flag": "允许"
-    },
-    {
-      "code": "300502",
-      "name": "新易盛",
-      "weightPct": 3.7795,
-      "quantity": 500,
       "flag": "允许"
     },
     {
       "code": "601318",
       "name": "中国平安",
-      "weightPct": 3.6846,
+      "weightPct": 3.711,
       "quantity": 2100,
+      "flag": "允许"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "weightPct": 3.4733,
+      "quantity": 500,
       "flag": "允许"
     },
     {
       "code": "600030",
       "name": "中信证券",
-      "weightPct": 3.388,
+      "weightPct": 3.3416,
       "quantity": 4100,
-      "flag": "允许"
-    },
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "weightPct": 3.3468,
-      "quantity": 200,
       "flag": "允许"
     },
     {
       "code": "600036",
       "name": "招商银行",
-      "weightPct": 3.3008,
+      "weightPct": 3.3283,
       "quantity": 2500,
       "flag": "允许"
     },
     {
       "code": "002602",
       "name": "世纪华通",
-      "weightPct": 3.2631,
+      "weightPct": 3.2217,
       "quantity": 9400,
       "flag": "允许"
     },
     {
-      "code": "600183",
-      "name": "生益科技",
-      "weightPct": 3.0592,
-      "quantity": 1300,
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 3.1117,
+      "quantity": 200,
       "flag": "允许"
     },
     {
       "code": "600309",
       "name": "万华化学",
-      "weightPct": 3.0458,
+      "weightPct": 3.0824,
       "quantity": 1400,
+      "flag": "允许"
+    },
+    {
+      "code": "600183",
+      "name": "生益科技",
+      "weightPct": 3.0322,
+      "quantity": 1300,
       "flag": "允许"
     },
     {
       "code": "002475",
       "name": "立讯精密",
-      "weightPct": 2.8877,
+      "weightPct": 2.8316,
       "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "601398",
       "name": "工商银行",
-      "weightPct": 2.7733,
+      "weightPct": 2.7949,
       "quantity": 9800,
       "flag": "允许"
     },
     {
       "code": "300750",
       "name": "宁德时代",
-      "weightPct": 2.7519,
+      "weightPct": 2.767,
       "quantity": 400,
       "flag": "允许"
     },
     {
       "code": "002008",
       "name": "大族激光",
-      "weightPct": 2.4705,
+      "weightPct": 2.5639,
       "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "600031",
       "name": "三一重工",
-      "weightPct": 2.4585,
+      "weightPct": 2.4907,
       "quantity": 4100,
       "flag": "允许"
     },
     {
       "code": "002463",
       "name": "沪电股份",
-      "weightPct": 2.4124,
+      "weightPct": 2.27,
       "quantity": 800,
-      "flag": "允许"
-    },
-    {
-      "code": "688012",
-      "name": "中微公司",
-      "weightPct": 2.2304,
-      "quantity": 248,
       "flag": "允许"
     },
     {
       "code": "601688",
       "name": "华泰证券",
-      "weightPct": 2.2212,
+      "weightPct": 2.1847,
       "quantity": 4000,
       "flag": "允许"
     },
     {
       "code": "601766",
       "name": "中国中车",
-      "weightPct": 2.1473,
+      "weightPct": 2.1732,
       "quantity": 10300,
+      "flag": "允许"
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "weightPct": 2.1517,
+      "quantity": 248,
       "flag": "允许"
     },
     {
       "code": "000400",
       "name": "许继电气",
-      "weightPct": 2.1107,
+      "weightPct": 2.0965,
       "quantity": 2500,
       "flag": "允许"
     }
@@ -156,57 +156,40 @@
       {
         "code": "300750",
         "name": "宁德时代",
-        "weightPct": 2.7519
+        "weightPct": 2.767
       },
       {
         "code": "688012",
         "name": "中微公司",
-        "weightPct": 2.2304
-      },
-      {
-        "code": "000400",
-        "name": "许继电气",
-        "weightPct": 2.1107
+        "weightPct": 2.1517
       }
     ],
     "removed": [
       {
         "code": "002371",
         "name": "北方华创",
-        "weightPct": 3.3642
-      },
-      {
-        "code": "600900",
-        "name": "长江电力",
-        "weightPct": 2.237
+        "weightPct": 3.3017
       },
       {
         "code": "000333",
         "name": "美的集团",
-        "weightPct": 2.2193
+        "weightPct": 2.278
       }
     ],
     "weightChanged": [
       {
-        "code": "300502",
-        "name": "新易盛",
-        "from": 3.0861,
-        "to": 3.7795,
-        "delta": 0.6934
-      },
-      {
         "code": "300308",
         "name": "中际旭创",
-        "from": 4.2391,
-        "to": 3.3468,
-        "delta": -0.8923
+        "from": 4.4437,
+        "to": 3.1117,
+        "delta": -1.332
       },
       {
         "code": "002008",
         "name": "大族激光",
-        "from": 3.3252,
-        "to": 2.4705,
-        "delta": -0.8547
+        "from": 3.2793,
+        "to": 2.5639,
+        "delta": -0.7154
       }
     ]
   }

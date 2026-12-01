@@ -171,58 +171,61 @@
         "code": "300394",
         "name": "天孚通信",
         "weightPct": 0.3221
+      },
+      {
+        "code": "002821",
+        "name": "凯莱英",
+        "weightPct": 0.3037
       }
     ],
     "removed": [
       {
         "code": "000001",
         "name": "平安银行",
-        "weightPct": 0.3237
+        "weightPct": 0.3296
       },
       {
         "code": "000983",
         "name": "山西焦煤",
-        "weightPct": 0.3185
+        "weightPct": 0.3253
       },
       {
         "code": "002311",
         "name": "海大集团",
-        "weightPct": 0.3
+        "weightPct": 0.3021
+      },
+      {
+        "code": "002142",
+        "name": "宁波银行",
+        "weightPct": 0.2879
       },
       {
         "code": "002475",
         "name": "立讯精密",
-        "weightPct": 0.2921
+        "weightPct": 0.285
       }
     ],
     "weightChanged": [
       {
         "code": "000333",
         "name": "美的集团",
-        "from": 1.9077,
+        "from": 1.9246,
         "to": 3.8358,
-        "delta": 1.9281
+        "delta": 1.9112
       },
       {
         "code": "002594",
         "name": "比亚迪",
-        "from": 0.9227,
+        "from": 0.9133,
         "to": 1.7989,
-        "delta": 0.8762
+        "delta": 0.8856
       },
       {
         "code": "000651",
         "name": "格力电器",
-        "from": 0.738,
+        "from": 0.7504,
         "to": 1.4995,
-        "delta": 0.7615
-      },
-      {
-        "code": "002353",
-        "name": "杰瑞股份",
-        "from": 0.8209,
-        "to": 0.3044,
-        "delta": -0.5165
+        "delta": 0.7491
       }
     ]
   }
