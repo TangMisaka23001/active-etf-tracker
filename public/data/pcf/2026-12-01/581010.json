@@ -3,148 +3,148 @@
   "etf": "581010",
   "name": "汇添富均衡策略智选主动管理ETF",
   "source": "sse_pcf",
-  "tradingDay": "2026-11-30",
-  "navPerCU": 5026903.84,
-  "navPerShare": 1.0054,
-  "componentCount": 480,
+  "tradingDay": "2026-12-01",
+  "navPerCU": 5068451.96,
+  "navPerShare": 1.0137,
+  "componentCount": 491,
   "top": [
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "weightPct": 2.0536,
-      "quantity": 200,
-      "flag": "1"
-    },
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 1.8403,
-      "quantity": 1000,
+      "weightPct": 3.8358,
+      "quantity": 2100,
       "flag": "1"
     },
     {
-      "code": "000858",
-      "name": "五 粮 液",
-      "weightPct": 1.1546,
-      "quantity": 800,
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 2.1,
+      "quantity": 200,
       "flag": "1"
     },
     {
       "code": "002594",
       "name": "比亚迪",
-      "weightPct": 0.9087,
-      "quantity": 600,
+      "weightPct": 1.7989,
+      "quantity": 1200,
+      "flag": "1"
+    },
+    {
+      "code": "000651",
+      "name": "格力电器",
+      "weightPct": 1.4995,
+      "quantity": 1900,
+      "flag": "1"
+    },
+    {
+      "code": "000858",
+      "name": "五 粮 液",
+      "weightPct": 0.9971,
+      "quantity": 700,
       "flag": "1"
     },
     {
       "code": "300502",
       "name": "新易盛",
-      "weightPct": 0.9025,
+      "weightPct": 0.9486,
       "quantity": 200,
       "flag": "1"
     },
     {
       "code": "300750",
       "name": "宁德时代",
-      "weightPct": 0.8589,
+      "weightPct": 0.8634,
       "quantity": 200,
       "flag": "1"
     },
     {
       "code": "002714",
       "name": "牧原股份",
-      "weightPct": 0.8544,
+      "weightPct": 0.833,
       "quantity": 1000,
       "flag": "1"
     },
     {
-      "code": "002353",
-      "name": "杰瑞股份",
-      "weightPct": 0.852,
-      "quantity": 600,
+      "code": "002050",
+      "name": "三花智控",
+      "weightPct": 0.7158,
+      "quantity": 1000,
       "flag": "1"
     },
     {
-      "code": "000651",
-      "name": "格力电器",
-      "weightPct": 0.7208,
-      "quantity": 900,
+      "code": "300759",
+      "name": "康龙化成",
+      "weightPct": 0.6307,
+      "quantity": 700,
       "flag": "1"
     },
     {
-      "code": "300059",
-      "name": "东方财富",
-      "weightPct": 0.685,
-      "quantity": 1800,
+      "code": "002422",
+      "name": "科伦药业",
+      "weightPct": 0.6204,
+      "quantity": 700,
       "flag": "1"
     },
     {
       "code": "300498",
       "name": "温氏股份",
-      "weightPct": 0.66,
-      "quantity": 2000,
+      "weightPct": 0.617,
+      "quantity": 1900,
+      "flag": "1"
+    },
+    {
+      "code": "300059",
+      "name": "东方财富",
+      "weightPct": 0.5985,
+      "quantity": 1600,
       "flag": "1"
     },
     {
       "code": "003816",
       "name": "中国广核",
-      "weightPct": 0.6314,
-      "quantity": 6900,
+      "weightPct": 0.5872,
+      "quantity": 6400,
+      "flag": "1"
+    },
+    {
+      "code": "300124",
+      "name": "汇川技术",
+      "weightPct": 0.5564,
+      "quantity": 500,
       "flag": "1"
     },
     {
       "code": "000568",
       "name": "泸州老窖",
-      "weightPct": 0.4693,
+      "weightPct": 0.4676,
       "quantity": 300,
       "flag": "1"
     },
     {
       "code": "300760",
       "name": "迈瑞医疗",
-      "weightPct": 0.3621,
+      "weightPct": 0.3522,
       "quantity": 100,
-      "flag": "1"
-    },
-    {
-      "code": "002050",
-      "name": "三花智控",
-      "weightPct": 0.333,
-      "quantity": 500,
-      "flag": "1"
-    },
-    {
-      "code": "000983",
-      "name": "山西焦煤",
-      "weightPct": 0.3269,
-      "quantity": 2600,
       "flag": "1"
     },
     {
       "code": "300394",
       "name": "天孚通信",
-      "weightPct": 0.3193,
+      "weightPct": 0.3221,
       "quantity": 100,
       "flag": "1"
     },
     {
-      "code": "000001",
-      "name": "平安银行",
-      "weightPct": 0.3163,
-      "quantity": 1300,
-      "flag": "1"
-    },
-    {
-      "code": "002475",
-      "name": "立讯精密",
-      "weightPct": 0.302,
-      "quantity": 300,
+      "code": "002353",
+      "name": "杰瑞股份",
+      "weightPct": 0.3044,
+      "quantity": 200,
       "flag": "1"
     },
     {
       "code": "002821",
       "name": "凯莱英",
-      "weightPct": 0.2955,
+      "weightPct": 0.3037,
       "quantity": 100,
       "flag": "1"
     }
@@ -153,28 +153,77 @@
   "changes": {
     "added": [
       {
-        "code": "300394",
-        "name": "天孚通信",
-        "weightPct": 0.3193
+        "code": "300759",
+        "name": "康龙化成",
+        "weightPct": 0.6307
       },
       {
-        "code": "002821",
-        "name": "凯莱英",
-        "weightPct": 0.2955
+        "code": "002422",
+        "name": "科伦药业",
+        "weightPct": 0.6204
+      },
+      {
+        "code": "300124",
+        "name": "汇川技术",
+        "weightPct": 0.5564
+      },
+      {
+        "code": "300394",
+        "name": "天孚通信",
+        "weightPct": 0.3221
       }
     ],
     "removed": [
       {
-        "code": "002311",
-        "name": "海大集团",
-        "weightPct": 0.3021
+        "code": "000001",
+        "name": "平安银行",
+        "weightPct": 0.3237
       },
       {
-        "code": "002142",
-        "name": "宁波银行",
-        "weightPct": 0.2879
+        "code": "000983",
+        "name": "山西焦煤",
+        "weightPct": 0.3185
+      },
+      {
+        "code": "002311",
+        "name": "海大集团",
+        "weightPct": 0.3
+      },
+      {
+        "code": "002475",
+        "name": "立讯精密",
+        "weightPct": 0.2921
       }
     ],
-    "weightChanged": []
+    "weightChanged": [
+      {
+        "code": "000333",
+        "name": "美的集团",
+        "from": 1.9077,
+        "to": 3.8358,
+        "delta": 1.9281
+      },
+      {
+        "code": "002594",
+        "name": "比亚迪",
+        "from": 0.9227,
+        "to": 1.7989,
+        "delta": 0.8762
+      },
+      {
+        "code": "000651",
+        "name": "格力电器",
+        "from": 0.738,
+        "to": 1.4995,
+        "delta": 0.7615
+      },
+      {
+        "code": "002353",
+        "name": "杰瑞股份",
+        "from": 0.8209,
+        "to": 0.3044,
+        "delta": -0.5165
+      }
+    ]
   }
 }

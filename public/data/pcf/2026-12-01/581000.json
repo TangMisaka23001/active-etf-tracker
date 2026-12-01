@@ -3,148 +3,148 @@
   "etf": "581000",
   "name": "摩根大盘成长主动ETF",
   "source": "sse_pcf",
-  "tradingDay": "2026-11-30",
-  "navPerCU": 3049570.17,
-  "navPerShare": 1.0165,
+  "tradingDay": "2026-12-01",
+  "navPerCU": 3137758.81,
+  "navPerShare": 1.0459,
   "componentCount": 59,
   "top": [
     {
       "code": "300308",
       "name": "中际旭创",
-      "weightPct": 6.7701,
+      "weightPct": 6.7843,
       "quantity": 400,
-      "flag": "1"
-    },
-    {
-      "code": "300014",
-      "name": "亿纬锂能",
-      "weightPct": 5.9917,
-      "quantity": 4000,
       "flag": "1"
     },
     {
       "code": "002384",
       "name": "东山精密",
-      "weightPct": 5.4931,
+      "weightPct": 5.8728,
       "quantity": 2100,
+      "flag": "1"
+    },
+    {
+      "code": "300014",
+      "name": "亿纬锂能",
+      "weightPct": 5.7914,
+      "quantity": 4000,
+      "flag": "1"
+    },
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "weightPct": 3.6977,
+      "quantity": 200,
       "flag": "1"
     },
     {
       "code": "002463",
       "name": "沪电股份",
-      "weightPct": 3.2175,
+      "weightPct": 3.362,
       "quantity": 1100,
       "flag": "1"
     },
     {
       "code": "002812",
       "name": "恩捷股份",
-      "weightPct": 2.8399,
-      "quantity": 2100,
-      "flag": "1"
-    },
-    {
-      "code": "300750",
-      "name": "宁德时代",
-      "weightPct": 2.8317,
-      "quantity": 400,
+      "weightPct": 3.2293,
+      "quantity": 2400,
       "flag": "1"
     },
     {
       "code": "300476",
       "name": "胜宏科技",
-      "weightPct": 2.8009,
+      "weightPct": 2.7891,
       "quantity": 600,
       "flag": "1"
     },
     {
       "code": "002594",
       "name": "比亚迪",
-      "weightPct": 2.7461,
+      "weightPct": 2.6636,
       "quantity": 1100,
       "flag": "1"
     },
     {
       "code": "300502",
       "name": "新易盛",
-      "weightPct": 2.2315,
+      "weightPct": 2.2985,
       "quantity": 300,
       "flag": "1"
     },
     {
-      "code": "002371",
-      "name": "北方华创",
-      "weightPct": 1.7294,
-      "quantity": 100,
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.0919,
+      "quantity": 300,
       "flag": "1"
     },
     {
       "code": "000893",
       "name": "亚钾国际",
-      "weightPct": 1.4048,
+      "weightPct": 1.3948,
       "quantity": 1400,
       "flag": "1"
     },
     {
       "code": "002475",
       "name": "立讯精密",
-      "weightPct": 1.3274,
+      "weightPct": 1.3008,
       "quantity": 800,
       "flag": "1"
     },
     {
       "code": "002714",
       "name": "牧原股份",
-      "weightPct": 1.2676,
+      "weightPct": 1.211,
       "quantity": 900,
       "flag": "1"
     },
     {
       "code": "300274",
       "name": "阳光电源",
-      "weightPct": 1.0134,
+      "weightPct": 0.9914,
       "quantity": 400,
       "flag": "1"
     },
     {
       "code": "002602",
       "name": "世纪华通",
-      "weightPct": 0.9378,
+      "weightPct": 0.9148,
       "quantity": 2600,
+      "flag": "1"
+    },
+    {
+      "code": "300124",
+      "name": "汇川技术",
+      "weightPct": 0.8987,
+      "quantity": 500,
       "flag": "1"
     },
     {
       "code": "300498",
       "name": "温氏股份",
-      "weightPct": 0.9248,
+      "weightPct": 0.8918,
       "quantity": 1700,
       "flag": "1"
     },
     {
       "code": "000807",
       "name": "云铝股份",
-      "weightPct": 0.9106,
+      "weightPct": 0.8717,
       "quantity": 1300,
-      "flag": "1"
-    },
-    {
-      "code": "300124",
-      "name": "汇川技术",
-      "weightPct": 0.905,
-      "quantity": 500,
       "flag": "1"
     },
     {
       "code": "002916",
       "name": "深南电路",
-      "weightPct": 0.7375,
+      "weightPct": 0.7885,
       "quantity": 100,
       "flag": "1"
     },
     {
       "code": "001389",
       "name": "广合科技",
-      "weightPct": 0.5942,
+      "weightPct": 0.6237,
       "quantity": 200,
       "flag": "1"
     }
@@ -157,16 +157,30 @@
       {
         "code": "300308",
         "name": "中际旭创",
-        "from": 5.7839,
-        "to": 6.7701,
-        "delta": 0.9862
+        "from": 5.7322,
+        "to": 6.7843,
+        "delta": 1.0521
       },
       {
         "code": "002384",
         "name": "东山精密",
-        "from": 4.9354,
-        "to": 5.4931,
-        "delta": 0.5577
+        "from": 4.9968,
+        "to": 5.8728,
+        "delta": 0.876
+      },
+      {
+        "code": "002371",
+        "name": "北方华创",
+        "from": 1.8806,
+        "to": 3.6977,
+        "delta": 1.8171
+      },
+      {
+        "code": "300750",
+        "name": "宁德时代",
+        "from": 3.1255,
+        "to": 2.0919,
+        "delta": -1.0336
       }
     ]
   }

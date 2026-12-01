@@ -76,7 +76,7 @@ const gradeLabel = (gr: string) => (gr === 'A' ? 'A 优秀' : gr === 'B' ? 'B �
       )}
       {analyzedCount > 0 && (
         <p class="lede">
-          其中 {analyzedCount} 只已有龟龟方法分析（V5.2.2，研究截止日 2026-11-24），价格条件见下表，点“分析”进该股票的独立分析页；其中在赛博龟龟陪审团站内有收录报告的，表里另有“几份报告”外链。
+          其中 {analyzedCount} 只已有龟龟方法分析（V5.2.2，研究截止日 2026-11-30），价格条件见下表，点“分析”进该股票的独立分析页；其中在赛博龟龟陪审团站内有收录报告的，表里另有“几份报告”外链。
         </p>
       )}
       <div class="tbl-wrap">
@@ -138,7 +138,7 @@ const gradeLabel = (gr: string) => (gr === 'A' ? 'A 优秀' : gr === 'B' ? 'B �
         {grade.brief}
       </p>
       <div class="analysis" set:html={mdToHtml(grade.detail)} />
-      <p class="lede">评价方法：且慢长赢方法（估值 / 拥挤度 / 风险三线，加质量与分红、分散度、仓位），持仓为 {fundGrades.cutoff} PCF Top20 快照；股息率与 ROE 等数据以当时可核实的为准，未核实项见评价正文。</p>
+      <p class="lede">评价方法：且慢长赢方法（估值 / 拥挤度 / 风险三线，加质量与分红、分散度、仓位），持仓为 2026-12-01 PCF Top20 快照；股息率与 ROE 等数据以当时可核实的为准，未核实项见评价正文。</p>
     </>
   )}
 
