@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-02",
+  "etf": "158906",
+  "name": "华宝均衡精选主动管理ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-12-02",
+  "navPerCU": 3055241.25,
+  "navPerShare": 1.0184,
+  "componentCount": 86,
+  "top": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "weightPct": 4.8568,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "600030",
+      "name": "中信证券",
+      "weightPct": 3.0365,
+      "quantity": 3600,
+      "flag": "允许"
+    },
+    {
+      "code": "603296",
+      "name": "华勤技术",
+      "weightPct": 2.9755,
+      "quantity": 1300,
+      "flag": "允许"
+    },
+    {
+      "code": "300059",
+      "name": "东方财富",
+      "weightPct": 2.9702,
+      "quantity": 4900,
+      "flag": "允许"
+    },
+    {
+      "code": "688018",
+      "name": "乐鑫科技",
+      "weightPct": 2.7166,
+      "quantity": 500,
+      "flag": "允许"
+    },
+    {
+      "code": "002602",
+      "name": "世纪华通",
+      "weightPct": 2.5663,
+      "quantity": 7200,
+      "flag": "允许"
+    },
+    {
+      "code": "688777",
+      "name": "中控技术",
+      "weightPct": 2.414,
+      "quantity": 1200,
+      "flag": "允许"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "weightPct": 2.2339,
+      "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "688037",
+      "name": "芯源微",
+      "weightPct": 2.0358,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "300033",
+      "name": "同花顺",
+      "weightPct": 1.9716,
+      "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "weightPct": 1.9497,
+      "quantity": 400,
+      "flag": "允许"
+    },
+    {
+      "code": "601899",
+      "name": "紫金矿业",
+      "weightPct": 1.9018,
+      "quantity": 2400,
+      "flag": "允许"
+    },
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "weightPct": 1.8574,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "688787",
+      "name": "海天瑞声",
+      "weightPct": 1.8167,
+      "quantity": 500,
+      "flag": "允许"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 1.7969,
+      "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "603859",
+      "name": "能科科技",
+      "weightPct": 1.6927,
+      "quantity": 1400,
+      "flag": "允许"
+    },
+    {
+      "code": "300803",
+      "name": "指南针",
+      "weightPct": 1.6529,
+      "quantity": 1100,
+      "flag": "允许"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 1.6468,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "688536",
+      "name": "思瑞浦",
+      "weightPct": 1.637,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "600600",
+      "name": "青岛啤酒",
+      "weightPct": 1.6278,
+      "quantity": 900,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890620261202.txt",
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "300803",
+        "name": "指南针",
+        "weightPct": 1.6529
+      },
+      {
+        "code": "688536",
+        "name": "思瑞浦",
+        "weightPct": 1.637
+      }
+    ],
+    "removed": [
+      {
+        "code": "300394",
+        "name": "天孚通信",
+        "weightPct": 1.9644
+      },
+      {
+        "code": "601166",
+        "name": "兴业银行",
+        "weightPct": 1.5847
+      }
+    ],
+    "weightChanged": []
+  }
+}

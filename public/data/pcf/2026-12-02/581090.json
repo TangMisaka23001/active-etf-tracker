@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-02",
+  "etf": "581090",
+  "name": "华泰柏瑞价值精选主动ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-02",
+  "navPerCU": 1001526.66,
+  "navPerShare": 1.0015,
+  "componentCount": 35,
+  "top": [
+    {
+      "code": "002128",
+      "name": "电投能源",
+      "weightPct": 3.696,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "002948",
+      "name": "青岛银行",
+      "weightPct": 3.6409,
+      "quantity": 5500,
+      "flag": "1"
+    },
+    {
+      "code": "002966",
+      "name": "苏州银行",
+      "weightPct": 3.5798,
+      "quantity": 3700,
+      "flag": "1"
+    },
+    {
+      "code": "000729",
+      "name": "燕京啤酒",
+      "weightPct": 3.4605,
+      "quantity": 3100,
+      "flag": "1"
+    },
+    {
+      "code": "000776",
+      "name": "广发证券",
+      "weightPct": 2.1362,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "000598",
+      "name": "兴蓉环境",
+      "weightPct": 2.0772,
+      "quantity": 2800,
+      "flag": "1"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "weightPct": 2.0764,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "002532",
+      "name": "天山铝业",
+      "weightPct": 2.0409,
+      "quantity": 2000,
+      "flag": "1"
+    },
+    {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "weightPct": 2.0277,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "000933",
+      "name": "神火股份",
+      "weightPct": 1.9653,
+      "quantity": 900,
+      "flag": "1"
+    },
+    {
+      "code": "000807",
+      "name": "云铝股份",
+      "weightPct": 1.9024,
+      "quantity": 900,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}

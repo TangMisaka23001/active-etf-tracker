@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-02",
+  "etf": "581050",
+  "name": "易方达品质均衡主动管理ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-02",
+  "navPerCU": 1996086.33,
+  "navPerShare": 0.998,
+  "componentCount": 41,
+  "top": [
+    {
+      "code": "000568",
+      "name": "泸州老窖",
+      "weightPct": 2.7764,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "001979",
+      "name": "招商蛇口",
+      "weightPct": 2.5995,
+      "quantity": 6900,
+      "flag": "1"
+    },
+    {
+      "code": "000100",
+      "name": "TCL科技",
+      "weightPct": 2.3856,
+      "quantity": 9900,
+      "flag": "1"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.2043,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002179",
+      "name": "中航光电",
+      "weightPct": 1.9591,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "000725",
+      "name": "京东方A",
+      "weightPct": 1.6868,
+      "quantity": 7400,
+      "flag": "1"
+    },
+    {
+      "code": "002916",
+      "name": "深南电路",
+      "weightPct": 1.2427,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "300573",
+      "name": "兴齐眼药",
+      "weightPct": 0.9757,
+      "quantity": 600,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": [
+      {
+        "code": "300750",
+        "name": "宁德时代",
+        "from": 3.3001,
+        "to": 2.2043,
+        "delta": -1.0958
+      },
+      {
+        "code": "002179",
+        "name": "中航光电",
+        "from": 1.4556,
+        "to": 1.9591,
+        "delta": 0.5035
+      }
+    ]
+  }
+}
