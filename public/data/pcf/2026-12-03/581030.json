@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-03",
+  "etf": "581030",
+  "name": "华夏质量甄选主动ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-03",
+  "navPerCU": 1974173.95,
+  "navPerShare": 0.9871,
+  "componentCount": 44,
+  "top": [
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 2.7037,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "weightPct": 2.6261,
+      "quantity": 2600,
+      "flag": "1"
+    },
+    {
+      "code": "300012",
+      "name": "华测检测",
+      "weightPct": 2.4967,
+      "quantity": 3100,
+      "flag": "1"
+    },
+    {
+      "code": "002064",
+      "name": "华峰化学",
+      "weightPct": 2.4727,
+      "quantity": 5400,
+      "flag": "1"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "weightPct": 2.4055,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "300832",
+      "name": "新产业",
+      "weightPct": 2.3953,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "002714",
+      "name": "牧原股份",
+      "weightPct": 2.3597,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "300274",
+      "name": "阳光电源",
+      "weightPct": 2.2572,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "000596",
+      "name": "古井贡酒",
+      "weightPct": 2.2085,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "002126",
+      "name": "银轮股份",
+      "weightPct": 2.1874,
+      "quantity": 1600,
+      "flag": "1"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.1558,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "300979",
+      "name": "华利集团",
+      "weightPct": 2.1045,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "002847",
+      "name": "盐津铺子",
+      "weightPct": 2.0254,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "002078",
+      "name": "太阳纸业",
+      "weightPct": 1.9758,
+      "quantity": 2900,
+      "flag": "1"
+    },
+    {
+      "code": "002027",
+      "name": "分众传媒",
+      "weightPct": 1.9349,
+      "quantity": 7100,
+      "flag": "1"
+    },
+    {
+      "code": "000951",
+      "name": "中国重汽",
+      "weightPct": 1.6695,
+      "quantity": 1800,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}
