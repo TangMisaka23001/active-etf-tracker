@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-08",
+  "etf": "581080",
+  "name": "招商价值智选主动ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-07",
+  "navPerCU": 1963336.39,
+  "navPerShare": 0.9817,
+  "componentCount": 239,
+  "top": [
+    {
+      "code": "002236",
+      "name": "大华股份",
+      "weightPct": 2.459,
+      "quantity": 3300,
+      "flag": "1"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "weightPct": 2.4159,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "002690",
+      "name": "美亚光电",
+      "weightPct": 1.5742,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "301109",
+      "name": "军信股份",
+      "weightPct": 1.4594,
+      "quantity": 1900,
+      "flag": "1"
+    },
+    {
+      "code": "000708",
+      "name": "中信特钢",
+      "weightPct": 1.4503,
+      "quantity": 2300,
+      "flag": "1"
+    },
+    {
+      "code": "002736",
+      "name": "国信证券",
+      "weightPct": 1.3832,
+      "quantity": 3100,
+      "flag": "1"
+    },
+    {
+      "code": "300529",
+      "name": "健帆生物",
+      "weightPct": 1.2728,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "002841",
+      "name": "视源股份",
+      "weightPct": 1.2255,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "002003",
+      "name": "伟星股份",
+      "weightPct": 1.1763,
+      "quantity": 1800,
+      "flag": "1"
+    },
+    {
+      "code": "000157",
+      "name": "中联重科",
+      "weightPct": 1.1342,
+      "quantity": 3800,
+      "flag": "1"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 0.9531,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002803",
+      "name": "吉宏股份",
+      "weightPct": 0.9497,
+      "quantity": 1500,
+      "flag": "1"
+    },
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 0.9372,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "002970",
+      "name": "锐明技术",
+      "weightPct": 0.9327,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "002832",
+      "name": "比音勒芬",
+      "weightPct": 0.8902,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "000581",
+      "name": "威孚高科",
+      "weightPct": 0.6866,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "002152",
+      "name": "广电运通",
+      "weightPct": 0.6653,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "002738",
+      "name": "中矿资源",
+      "weightPct": 0.6428,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "002624",
+      "name": "完美世界",
+      "weightPct": 0.6247,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "301029",
+      "name": "怡合达",
+      "weightPct": 0.6117,
+      "quantity": 500,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}

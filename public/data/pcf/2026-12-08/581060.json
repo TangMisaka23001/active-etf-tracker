@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-08",
+  "etf": "581060",
+  "name": "永赢景气均衡主动管理ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-07",
+  "navPerCU": 3146708.49,
+  "navPerShare": 1.0489,
+  "componentCount": 35,
+  "top": [
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "weightPct": 3.4885,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "300661",
+      "name": "圣邦股份",
+      "weightPct": 3.4725,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "000975",
+      "name": "山金国际",
+      "weightPct": 3.4061,
+      "quantity": 4600,
+      "flag": "1"
+    },
+    {
+      "code": "300054",
+      "name": "鼎龙股份",
+      "weightPct": 2.0625,
+      "quantity": 1000,
+      "flag": "1"
+    },
+    {
+      "code": "300236",
+      "name": "上海新阳",
+      "weightPct": 1.9197,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "001979",
+      "name": "招商蛇口",
+      "weightPct": 1.4535,
+      "quantity": 6300,
+      "flag": "1"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 1.3983,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "000733",
+      "name": "振华科技",
+      "weightPct": 1.0208,
+      "quantity": 900,
+      "flag": "1"
+    },
+    {
+      "code": "002602",
+      "name": "世纪华通",
+      "weightPct": 1.001,
+      "quantity": 3000,
+      "flag": "1"
+    },
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "weightPct": 0.8728,
+      "quantity": 1500,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "000733",
+        "name": "振华科技",
+        "weightPct": 1.0208
+      }
+    ],
+    "removed": [],
+    "weightChanged": []
+  }
+}
