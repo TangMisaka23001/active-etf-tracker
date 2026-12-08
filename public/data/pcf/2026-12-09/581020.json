@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-09",
+  "etf": "581020",
+  "name": "华安均衡慧选主动管理ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-08",
+  "navPerCU": 3005708.89,
+  "navPerShare": 1.0019,
+  "componentCount": 54,
+  "top": [
+    {
+      "code": "002422",
+      "name": "科伦药业",
+      "weightPct": 2.5208,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "300677",
+      "name": "英科医疗",
+      "weightPct": 2.47,
+      "quantity": 1600,
+      "flag": "1"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 2.1941,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "300832",
+      "name": "新产业",
+      "weightPct": 2.0744,
+      "quantity": 1000,
+      "flag": "1"
+    },
+    {
+      "code": "300759",
+      "name": "康龙化成",
+      "weightPct": 2.0518,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "300765",
+      "name": "石药创新",
+      "weightPct": 2.0078,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "002821",
+      "name": "凯莱英",
+      "weightPct": 1.8804,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "002001",
+      "name": "新和成",
+      "weightPct": 1.3981,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 1.2549,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002850",
+      "name": "科达利",
+      "weightPct": 0.9616,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "000951",
+      "name": "中国重汽",
+      "weightPct": 0.9332,
+      "quantity": 1500,
+      "flag": "1"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "weightPct": 0.93,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "300274",
+      "name": "阳光电源",
+      "weightPct": 0.89,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "300604",
+      "name": "长川科技",
+      "weightPct": 0.7524,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "002080",
+      "name": "中材科技",
+      "weightPct": 0.5481,
+      "quantity": 500,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": [
+      {
+        "code": "300760",
+        "name": "迈瑞医疗",
+        "from": 1.8599,
+        "to": 1.2549,
+        "delta": -0.605
+      }
+    ]
+  }
+}

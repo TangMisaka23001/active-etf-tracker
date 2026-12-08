@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-09",
+  "etf": "581070",
+  "name": "平安红利景气主动管理ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-08",
+  "navPerCU": 1016000.35,
+  "navPerShare": 1.016,
+  "componentCount": 59,
+  "top": [
+    {
+      "code": "000538",
+      "name": "云南白药",
+      "weightPct": 3.3874,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "002001",
+      "name": "新和成",
+      "weightPct": 1.9465,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "000425",
+      "name": "徐工机械",
+      "weightPct": 1.8612,
+      "quantity": 3100,
+      "flag": "1"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 1.8545,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002832",
+      "name": "比音勒芬",
+      "weightPct": 1.7787,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "weightPct": 1.7618,
+      "quantity": 500,
+      "flag": "1"
+    },
+    {
+      "code": "000719",
+      "name": "中原传媒",
+      "weightPct": 1.5024,
+      "quantity": 1200,
+      "flag": "1"
+    },
+    {
+      "code": "002170",
+      "name": "芭田股份",
+      "weightPct": 1.4646,
+      "quantity": 1600,
+      "flag": "1"
+    },
+    {
+      "code": "002444",
+      "name": "巨星科技",
+      "weightPct": 1.3258,
+      "quantity": 500,
+      "flag": "1"
+    },
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "weightPct": 1.2615,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "000921",
+      "name": "海信家电",
+      "weightPct": 1.1777,
+      "quantity": 500,
+      "flag": "1"
+    },
+    {
+      "code": "000951",
+      "name": "中国重汽",
+      "weightPct": 1.1043,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "002293",
+      "name": "罗莱生活",
+      "weightPct": 0.7748,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "weightPct": 0.7357,
+      "quantity": 1300,
+      "flag": "1"
+    },
+    {
+      "code": "002283",
+      "name": "天润工业",
+      "weightPct": 0.6983,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "300054",
+      "name": "鼎龙股份",
+      "weightPct": 0.6284,
+      "quantity": 100,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}

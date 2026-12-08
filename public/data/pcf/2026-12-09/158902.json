@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-09",
+  "etf": "158902",
+  "name": "大成红利智选主动管理ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-12-08",
+  "navPerCU": 987629.42,
+  "navPerShare": 0.9876,
+  "componentCount": 89,
+  "top": [
+    {
+      "code": "601919",
+      "name": "中远海控",
+      "weightPct": 3.855,
+      "quantity": 2100,
+      "flag": "允许"
+    },
+    {
+      "code": "600256",
+      "name": "广汇能源",
+      "weightPct": 2.9433,
+      "quantity": 4100,
+      "flag": "允许"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "weightPct": 2.3102,
+      "quantity": 800,
+      "flag": "允许"
+    },
+    {
+      "code": "601169",
+      "name": "北京银行",
+      "weightPct": 2.2007,
+      "quantity": 3500,
+      "flag": "允许"
+    },
+    {
+      "code": "601000",
+      "name": "唐山港",
+      "weightPct": 2.1425,
+      "quantity": 4000,
+      "flag": "允许"
+    },
+    {
+      "code": "601699",
+      "name": "潞安环能",
+      "weightPct": 2.0656,
+      "quantity": 1600,
+      "flag": "允许"
+    },
+    {
+      "code": "000651",
+      "name": "格力电器",
+      "weightPct": 2.0534,
+      "quantity": 500,
+      "flag": "允许"
+    },
+    {
+      "code": "601988",
+      "name": "中国银行",
+      "weightPct": 2.0242,
+      "quantity": 2800,
+      "flag": "允许"
+    },
+    {
+      "code": "603565",
+      "name": "中谷物流",
+      "weightPct": 1.9759,
+      "quantity": 1500,
+      "flag": "允许"
+    },
+    {
+      "code": "600546",
+      "name": "山煤国际",
+      "weightPct": 1.9574,
+      "quantity": 1800,
+      "flag": "允许"
+    },
+    {
+      "code": "601328",
+      "name": "交通银行",
+      "weightPct": 1.9513,
+      "quantity": 2200,
+      "flag": "允许"
+    },
+    {
+      "code": "601658",
+      "name": "邮储银行",
+      "weightPct": 1.9313,
+      "quantity": 3300,
+      "flag": "允许"
+    },
+    {
+      "code": "600398",
+      "name": "海澜之家",
+      "weightPct": 1.9027,
+      "quantity": 2700,
+      "flag": "允许"
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "weightPct": 1.7941,
+      "quantity": 1300,
+      "flag": "允许"
+    },
+    {
+      "code": "601077",
+      "name": "渝农商行",
+      "weightPct": 1.7871,
+      "quantity": 2500,
+      "flag": "允许"
+    },
+    {
+      "code": "000983",
+      "name": "山西焦煤",
+      "weightPct": 1.7521,
+      "quantity": 2800,
+      "flag": "允许"
+    },
+    {
+      "code": "601916",
+      "name": "浙商银行",
+      "weightPct": 1.7256,
+      "quantity": 5700,
+      "flag": "允许"
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "weightPct": 1.664,
+      "quantity": 2200,
+      "flag": "允许"
+    },
+    {
+      "code": "600901",
+      "name": "江苏金租",
+      "weightPct": 1.6464,
+      "quantity": 2000,
+      "flag": "允许"
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "weightPct": 1.6172,
+      "quantity": 1200,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890220261208.txt",
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}
