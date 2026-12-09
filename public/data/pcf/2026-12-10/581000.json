@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-10",
+  "etf": "581000",
+  "name": "摩根大盘成长主动ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-09",
+  "navPerCU": 2936161.9,
+  "navPerShare": 0.9787,
+  "componentCount": 58,
+  "top": [
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "weightPct": 6.1288,
+      "quantity": 2400,
+      "flag": "1"
+    },
+    {
+      "code": "300014",
+      "name": "亿纬锂能",
+      "weightPct": 5.8662,
+      "quantity": 4200,
+      "flag": "1"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 5.6809,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "002812",
+      "name": "恩捷股份",
+      "weightPct": 3.3505,
+      "quantity": 2400,
+      "flag": "1"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "weightPct": 3.3137,
+      "quantity": 1200,
+      "flag": "1"
+    },
+    {
+      "code": "002594",
+      "name": "比亚迪",
+      "weightPct": 3.2272,
+      "quantity": 1300,
+      "flag": "1"
+    },
+    {
+      "code": "300476",
+      "name": "胜宏科技",
+      "weightPct": 2.9913,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.0563,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "weightPct": 1.8924,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "weightPct": 1.8329,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "300274",
+      "name": "阳光电源",
+      "weightPct": 1.8282,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "000893",
+      "name": "亚钾国际",
+      "weightPct": 1.5043,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "002714",
+      "name": "牧原股份",
+      "weightPct": 1.342,
+      "quantity": 900,
+      "flag": "1"
+    },
+    {
+      "code": "002475",
+      "name": "立讯精密",
+      "weightPct": 1.2869,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "300498",
+      "name": "温氏股份",
+      "weightPct": 0.9889,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "002602",
+      "name": "世纪华通",
+      "weightPct": 0.9776,
+      "quantity": 2600,
+      "flag": "1"
+    },
+    {
+      "code": "300124",
+      "name": "汇川技术",
+      "weightPct": 0.9248,
+      "quantity": 500,
+      "flag": "1"
+    },
+    {
+      "code": "000807",
+      "name": "云铝股份",
+      "weightPct": 0.9099,
+      "quantity": 1300,
+      "flag": "1"
+    },
+    {
+      "code": "002916",
+      "name": "深南电路",
+      "weightPct": 0.781,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "001389",
+      "name": "广合科技",
+      "weightPct": 0.6049,
+      "quantity": 200,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}
