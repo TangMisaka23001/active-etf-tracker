@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-11",
+  "etf": "158908",
+  "name": "天弘均衡量化选股主动管理ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-12-11",
+  "navPerCU": 3007305.45,
+  "navPerShare": 1.0024,
+  "componentCount": 362,
+  "top": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "weightPct": 5.0727,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "weightPct": 2.5604,
+      "quantity": 1400,
+      "flag": "允许"
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "weightPct": 2.542,
+      "quantity": 1800,
+      "flag": "允许"
+    },
+    {
+      "code": "601899",
+      "name": "紫金矿业",
+      "weightPct": 2.1752,
+      "quantity": 2600,
+      "flag": "允许"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.0163,
+      "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 1.8511,
+      "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "weightPct": 1.8495,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "weightPct": 1.6084,
+      "quantity": 1400,
+      "flag": "允许"
+    },
+    {
+      "code": "600030",
+      "name": "中信证券",
+      "weightPct": 1.5245,
+      "quantity": 1800,
+      "flag": "允许"
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "weightPct": 1.5113,
+      "quantity": 1500,
+      "flag": "允许"
+    },
+    {
+      "code": "688041",
+      "name": "海光信息",
+      "weightPct": 1.4019,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 1.3752,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "601166",
+      "name": "兴业银行",
+      "weightPct": 1.3575,
+      "quantity": 2100,
+      "flag": "允许"
+    },
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 1.2302,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "weightPct": 1.2206,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "601668",
+      "name": "中国建筑",
+      "weightPct": 1.13,
+      "quantity": 7200,
+      "flag": "允许"
+    },
+    {
+      "code": "601138",
+      "name": "工业富联",
+      "weightPct": 1.1232,
+      "quantity": 900,
+      "flag": "允许"
+    },
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "weightPct": 1.0684,
+      "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "weightPct": 1.0576,
+      "quantity": 400,
+      "flag": "允许"
+    },
+    {
+      "code": "002028",
+      "name": "思源电气",
+      "weightPct": 1.029,
+      "quantity": 300,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890820261211.txt",
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "002028",
+        "name": "思源电气",
+        "weightPct": 1.029
+      }
+    ],
+    "removed": [
+      {
+        "code": "002371",
+        "name": "北方华创",
+        "weightPct": 1.7699
+      }
+    ],
+    "weightChanged": []
+  }
+}

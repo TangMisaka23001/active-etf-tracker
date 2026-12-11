@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-11",
+  "etf": "581010",
+  "name": "汇添富均衡策略智选主动管理ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-11",
+  "navPerCU": 5031280.19,
+  "navPerShare": 1.0063,
+  "componentCount": 473,
+  "top": [
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 3.6881,
+      "quantity": 2000,
+      "flag": "1"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 1.6439,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002594",
+      "name": "比亚迪",
+      "weightPct": 1.5892,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "000651",
+      "name": "格力电器",
+      "weightPct": 1.401,
+      "quantity": 1800,
+      "flag": "1"
+    },
+    {
+      "code": "000858",
+      "name": "五 粮 液",
+      "weightPct": 1.1025,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "002714",
+      "name": "牧原股份",
+      "weightPct": 0.8859,
+      "quantity": 1000,
+      "flag": "1"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 0.8035,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002422",
+      "name": "科伦药业",
+      "weightPct": 0.7367,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "weightPct": 0.7296,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "300759",
+      "name": "康龙化成",
+      "weightPct": 0.7147,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "300498",
+      "name": "温氏股份",
+      "weightPct": 0.6578,
+      "quantity": 1900,
+      "flag": "1"
+    },
+    {
+      "code": "300124",
+      "name": "汇川技术",
+      "weightPct": 0.6475,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "weightPct": 0.6266,
+      "quantity": 6500,
+      "flag": "1"
+    },
+    {
+      "code": "002050",
+      "name": "三花智控",
+      "weightPct": 0.6012,
+      "quantity": 900,
+      "flag": "1"
+    },
+    {
+      "code": "300059",
+      "name": "东方财富",
+      "weightPct": 0.5826,
+      "quantity": 1600,
+      "flag": "1"
+    },
+    {
+      "code": "000568",
+      "name": "泸州老窖",
+      "weightPct": 0.5507,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "002353",
+      "name": "杰瑞股份",
+      "weightPct": 0.4436,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 0.3677,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "002311",
+      "name": "海大集团",
+      "weightPct": 0.3035,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "weightPct": 0.2884,
+      "quantity": 1200,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-11",
+  "etf": "581020",
+  "name": "华安均衡慧选主动管理ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-11",
+  "navPerCU": 3028673.38,
+  "navPerShare": 1.0096,
+  "componentCount": 55,
+  "top": [
+    {
+      "code": "002422",
+      "name": "科伦药业",
+      "weightPct": 2.6005,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "300677",
+      "name": "英科医疗",
+      "weightPct": 2.5178,
+      "quantity": 1600,
+      "flag": "1"
+    },
+    {
+      "code": "300765",
+      "name": "石药创新",
+      "weightPct": 2.161,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 2.1444,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "300759",
+      "name": "康龙化成",
+      "weightPct": 2.0778,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "300832",
+      "name": "新产业",
+      "weightPct": 2.0118,
+      "quantity": 1000,
+      "flag": "1"
+    },
+    {
+      "code": "002821",
+      "name": "凯莱英",
+      "weightPct": 1.9037,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 1.8323,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "002001",
+      "name": "新和成",
+      "weightPct": 1.4156,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "weightPct": 1.0546,
+      "quantity": 900,
+      "flag": "1"
+    },
+    {
+      "code": "002850",
+      "name": "科达利",
+      "weightPct": 0.9639,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "300274",
+      "name": "阳光电源",
+      "weightPct": 0.8913,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "300604",
+      "name": "长川科技",
+      "weightPct": 0.7786,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "000951",
+      "name": "中国重汽",
+      "weightPct": 0.3746,
+      "quantity": 600,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [
+      {
+        "code": "002080",
+        "name": "中材科技",
+        "weightPct": 0.562
+      }
+    ],
+    "weightChanged": [
+      {
+        "code": "000951",
+        "name": "中国重汽",
+        "from": 0.9271,
+        "to": 0.3746,
+        "delta": -0.5525
+      }
+    ]
+  }
+}

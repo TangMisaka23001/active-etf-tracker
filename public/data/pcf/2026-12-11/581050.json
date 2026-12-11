@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-11",
+  "etf": "581050",
+  "name": "易方达品质均衡主动管理ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-11",
+  "navPerCU": 1993163.4,
+  "navPerShare": 0.9966,
+  "componentCount": 56,
+  "top": [
+    {
+      "code": "000568",
+      "name": "泸州老窖",
+      "weightPct": 3.2433,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "001979",
+      "name": "招商蛇口",
+      "weightPct": 2.7534,
+      "quantity": 7000,
+      "flag": "1"
+    },
+    {
+      "code": "000100",
+      "name": "TCL科技",
+      "weightPct": 2.4484,
+      "quantity": 10000,
+      "flag": "1"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 2.0748,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.0281,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "weightPct": 1.8416,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "000725",
+      "name": "京东方A",
+      "weightPct": 1.6481,
+      "quantity": 7500,
+      "flag": "1"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "weightPct": 1.5957,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "002916",
+      "name": "深南电路",
+      "weightPct": 1.1355,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "002179",
+      "name": "中航光电",
+      "weightPct": 1.0635,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "002244",
+      "name": "滨江集团",
+      "weightPct": 1.0536,
+      "quantity": 2300,
+      "flag": "1"
+    },
+    {
+      "code": "300573",
+      "name": "兴齐眼药",
+      "weightPct": 0.9871,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "300548",
+      "name": "长芯博创",
+      "weightPct": 0.6274,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "000088",
+      "name": "盐田港",
+      "weightPct": 0.2483,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "002241",
+      "name": "歌尔股份",
+      "weightPct": 0.2136,
+      "quantity": 200,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "300308",
+        "name": "中际旭创",
+        "weightPct": 2.0748
+      },
+      {
+        "code": "300502",
+        "name": "新易盛",
+        "weightPct": 1.8416
+      },
+      {
+        "code": "002463",
+        "name": "沪电股份",
+        "weightPct": 1.5957
+      },
+      {
+        "code": "300548",
+        "name": "长芯博创",
+        "weightPct": 0.6274
+      },
+      {
+        "code": "002241",
+        "name": "歌尔股份",
+        "weightPct": 0.2136
+      }
+    ],
+    "removed": [],
+    "weightChanged": [
+      {
+        "code": "002179",
+        "name": "中航光电",
+        "from": 1.9755,
+        "to": 1.0635,
+        "delta": -0.912
+      }
+    ]
+  }
+}

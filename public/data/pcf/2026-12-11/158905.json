@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-11",
+  "etf": "158905",
+  "name": "工银红利主动管理ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-12-11",
+  "navPerCU": 994426.04,
+  "navPerShare": 0.9944,
+  "componentCount": 44,
+  "top": [
+    {
+      "code": "000408",
+      "name": "藏格矿业",
+      "weightPct": 3.7662,
+      "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "600406",
+      "name": "国电南瑞",
+      "weightPct": 3.7439,
+      "quantity": 1500,
+      "flag": "允许"
+    },
+    {
+      "code": "600150",
+      "name": "中国船舶",
+      "weightPct": 3.2998,
+      "quantity": 900,
+      "flag": "允许"
+    },
+    {
+      "code": "600803",
+      "name": "新奥股份",
+      "weightPct": 3.1873,
+      "quantity": 1500,
+      "flag": "允许"
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "weightPct": 2.9896,
+      "quantity": 700,
+      "flag": "允许"
+    },
+    {
+      "code": "000039",
+      "name": "中集集团",
+      "weightPct": 2.9595,
+      "quantity": 3000,
+      "flag": "允许"
+    },
+    {
+      "code": "688411",
+      "name": "海博思创",
+      "weightPct": 2.9253,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "600256",
+      "name": "广汇能源",
+      "weightPct": 2.9002,
+      "quantity": 4000,
+      "flag": "允许"
+    },
+    {
+      "code": "600089",
+      "name": "特变电工",
+      "weightPct": 2.7453,
+      "quantity": 1500,
+      "flag": "允许"
+    },
+    {
+      "code": "600795",
+      "name": "国电电力",
+      "weightPct": 2.7,
+      "quantity": 5000,
+      "flag": "允许"
+    },
+    {
+      "code": "002352",
+      "name": "顺丰控股",
+      "weightPct": 2.6878,
+      "quantity": 800,
+      "flag": "允许"
+    },
+    {
+      "code": "600066",
+      "name": "宇通客车",
+      "weightPct": 2.576,
+      "quantity": 800,
+      "flag": "允许"
+    },
+    {
+      "code": "002001",
+      "name": "新和成",
+      "weightPct": 2.5361,
+      "quantity": 1000,
+      "flag": "允许"
+    },
+    {
+      "code": "601808",
+      "name": "中海油服",
+      "weightPct": 2.518,
+      "quantity": 2000,
+      "flag": "允许"
+    },
+    {
+      "code": "601857",
+      "name": "中国石油",
+      "weightPct": 2.4497,
+      "quantity": 2000,
+      "flag": "允许"
+    },
+    {
+      "code": "601877",
+      "name": "正泰电器",
+      "weightPct": 2.341,
+      "quantity": 1000,
+      "flag": "允许"
+    },
+    {
+      "code": "600901",
+      "name": "江苏金租",
+      "weightPct": 2.2526,
+      "quantity": 2800,
+      "flag": "允许"
+    },
+    {
+      "code": "600019",
+      "name": "宝钢股份",
+      "weightPct": 2.1974,
+      "quantity": 3600,
+      "flag": "允许"
+    },
+    {
+      "code": "600623",
+      "name": "华谊集团",
+      "weightPct": 2.152,
+      "quantity": 2500,
+      "flag": "允许"
+    },
+    {
+      "code": "000933",
+      "name": "神火股份",
+      "weightPct": 2.1419,
+      "quantity": 1000,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890520261211.txt",
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}

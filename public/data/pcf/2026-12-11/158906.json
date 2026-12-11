@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-11",
+  "etf": "158906",
+  "name": "华宝均衡精选主动管理ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-12-11",
+  "navPerCU": 3011176.13,
+  "navPerShare": 1.0037,
+  "componentCount": 85,
+  "top": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "weightPct": 5.0662,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 2.7468,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "688392",
+      "name": "骄成超声",
+      "weightPct": 2.686,
+      "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "600030",
+      "name": "中信证券",
+      "weightPct": 2.5375,
+      "quantity": 3000,
+      "flag": "允许"
+    },
+    {
+      "code": "300059",
+      "name": "东方财富",
+      "weightPct": 2.4944,
+      "quantity": 4100,
+      "flag": "允许"
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "weightPct": 2.438,
+      "quantity": 400,
+      "flag": "允许"
+    },
+    {
+      "code": "603296",
+      "name": "华勤技术",
+      "weightPct": 2.248,
+      "quantity": 1000,
+      "flag": "允许"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 2.1568,
+      "quantity": 700,
+      "flag": "允许"
+    },
+    {
+      "code": "300033",
+      "name": "同花顺",
+      "weightPct": 2.0157,
+      "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "601899",
+      "name": "紫金矿业",
+      "weightPct": 2.0053,
+      "quantity": 2400,
+      "flag": "允许"
+    },
+    {
+      "code": "600600",
+      "name": "青岛啤酒",
+      "weightPct": 1.9584,
+      "quantity": 1000,
+      "flag": "允许"
+    },
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "weightPct": 1.9551,
+      "quantity": 400,
+      "flag": "允许"
+    },
+    {
+      "code": "600988",
+      "name": "赤峰黄金",
+      "weightPct": 1.9202,
+      "quantity": 1400,
+      "flag": "允许"
+    },
+    {
+      "code": "300394",
+      "name": "天孚通信",
+      "weightPct": 1.8405,
+      "quantity": 400,
+      "flag": "允许"
+    },
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "weightPct": 1.8381,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "002602",
+      "name": "世纪华通",
+      "weightPct": 1.7591,
+      "quantity": 4700,
+      "flag": "允许"
+    },
+    {
+      "code": "688777",
+      "name": "中控技术",
+      "weightPct": 1.7545,
+      "quantity": 900,
+      "flag": "允许"
+    },
+    {
+      "code": "603019",
+      "name": "中科曙光",
+      "weightPct": 1.7041,
+      "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "688981",
+      "name": "中芯国际",
+      "weightPct": 1.687,
+      "quantity": 400,
+      "flag": "允许"
+    },
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "weightPct": 1.6293,
+      "quantity": 2600,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890620261211.txt",
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "300308",
+        "name": "中际旭创",
+        "weightPct": 2.7468
+      },
+      {
+        "code": "688392",
+        "name": "骄成超声",
+        "weightPct": 2.686
+      },
+      {
+        "code": "600988",
+        "name": "赤峰黄金",
+        "weightPct": 1.9202
+      },
+      {
+        "code": "603019",
+        "name": "中科曙光",
+        "weightPct": 1.7041
+      }
+    ],
+    "removed": [
+      {
+        "code": "688018",
+        "name": "乐鑫科技",
+        "weightPct": 2.5405
+      },
+      {
+        "code": "688787",
+        "name": "海天瑞声",
+        "weightPct": 1.8906
+      },
+      {
+        "code": "603859",
+        "name": "能科科技",
+        "weightPct": 1.5592
+      },
+      {
+        "code": "688318",
+        "name": "财富趋势",
+        "weightPct": 1.5577
+      }
+    ],
+    "weightChanged": [
+      {
+        "code": "300502",
+        "name": "新易盛",
+        "from": 1.7714,
+        "to": 2.438,
+        "delta": 0.6666
+      },
+      {
+        "code": "002602",
+        "name": "世纪华通",
+        "from": 2.653,
+        "to": 1.7591,
+        "delta": -0.8939
+      },
+      {
+        "code": "688777",
+        "name": "中控技术",
+        "from": 2.3566,
+        "to": 1.7545,
+        "delta": -0.6021
+      }
+    ]
+  }
+}
