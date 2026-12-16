@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-17",
+  "etf": "581080",
+  "name": "招商价值智选主动ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-16",
+  "navPerCU": 2046478.62,
+  "navPerShare": 1.0232,
+  "componentCount": 252,
+  "top": [
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "weightPct": 2.2748,
+      "quantity": 1300,
+      "flag": "1"
+    },
+    {
+      "code": "002236",
+      "name": "大华股份",
+      "weightPct": 1.4405,
+      "quantity": 2000,
+      "flag": "1"
+    },
+    {
+      "code": "301109",
+      "name": "军信股份",
+      "weightPct": 1.2992,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "300529",
+      "name": "健帆生物",
+      "weightPct": 1.1088,
+      "quantity": 1200,
+      "flag": "1"
+    },
+    {
+      "code": "002841",
+      "name": "视源股份",
+      "weightPct": 1.0479,
+      "quantity": 500,
+      "flag": "1"
+    },
+    {
+      "code": "000513",
+      "name": "丽珠集团",
+      "weightPct": 1.0364,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "002003",
+      "name": "伟星股份",
+      "weightPct": 0.9946,
+      "quantity": 1500,
+      "flag": "1"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 0.9253,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002803",
+      "name": "吉宏股份",
+      "weightPct": 0.9078,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 0.9077,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "000703",
+      "name": "恒逸石化",
+      "weightPct": 0.8356,
+      "quantity": 1500,
+      "flag": "1"
+    },
+    {
+      "code": "000581",
+      "name": "威孚高科",
+      "weightPct": 0.7907,
+      "quantity": 900,
+      "flag": "1"
+    },
+    {
+      "code": "002624",
+      "name": "完美世界",
+      "weightPct": 0.7248,
+      "quantity": 1600,
+      "flag": "1"
+    },
+    {
+      "code": "002938",
+      "name": "鹏鼎控股",
+      "weightPct": 0.6478,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "002738",
+      "name": "中矿资源",
+      "weightPct": 0.6464,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "000528",
+      "name": "柳工",
+      "weightPct": 0.6438,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "002832",
+      "name": "比音勒芬",
+      "weightPct": 0.6362,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "000967",
+      "name": "盈峰环境",
+      "weightPct": 0.6126,
+      "quantity": 2100,
+      "flag": "1"
+    },
+    {
+      "code": "300832",
+      "name": "新产业",
+      "weightPct": 0.5997,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002572",
+      "name": "索菲亚",
+      "weightPct": 0.5621,
+      "quantity": 1600,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}
