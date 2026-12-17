@@ -3,113 +3,113 @@
   "etf": "581050",
   "name": "易方达品质均衡主动管理ETF",
   "source": "sse_pcf",
-  "tradingDay": "2026-12-16",
-  "navPerCU": 1988987.5,
-  "navPerShare": 0.9945,
+  "tradingDay": "2026-12-17",
+  "navPerCU": 1983890.5,
+  "navPerShare": 0.9919,
   "componentCount": 56,
   "top": [
     {
       "code": "000568",
       "name": "泸州老窖",
-      "weightPct": 3.1776,
+      "weightPct": 3.1181,
       "quantity": 700,
       "flag": "1"
     },
     {
       "code": "001979",
       "name": "招商蛇口",
-      "weightPct": 2.7486,
+      "weightPct": 2.7063,
       "quantity": 7000,
       "flag": "1"
     },
     {
       "code": "000100",
       "name": "TCL科技",
-      "weightPct": 2.4284,
+      "weightPct": 2.4296,
       "quantity": 10000,
       "flag": "1"
     },
     {
       "code": "300308",
       "name": "中际旭创",
-      "weightPct": 2.1025,
+      "weightPct": 2.2431,
       "quantity": 100,
       "flag": "1"
     },
     {
       "code": "300750",
       "name": "宁德时代",
-      "weightPct": 2.0644,
+      "weightPct": 2.0783,
       "quantity": 200,
       "flag": "1"
     },
     {
       "code": "300502",
       "name": "新易盛",
-      "weightPct": 1.9005,
+      "weightPct": 2.0077,
       "quantity": 200,
       "flag": "1"
     },
     {
       "code": "000725",
       "name": "京东方A",
-      "weightPct": 1.6478,
+      "weightPct": 1.6445,
       "quantity": 7500,
       "flag": "1"
     },
     {
       "code": "002463",
       "name": "沪电股份",
-      "weightPct": 1.5652,
+      "weightPct": 1.6035,
       "quantity": 400,
       "flag": "1"
     },
     {
       "code": "002916",
       "name": "深南电路",
-      "weightPct": 1.1125,
+      "weightPct": 1.0801,
       "quantity": 100,
       "flag": "1"
     },
     {
       "code": "002179",
       "name": "中航光电",
-      "weightPct": 1.0576,
+      "weightPct": 1.0531,
       "quantity": 600,
       "flag": "1"
     },
     {
       "code": "002244",
       "name": "滨江集团",
-      "weightPct": 1.0442,
+      "weightPct": 1.0191,
       "quantity": 2300,
       "flag": "1"
     },
     {
       "code": "300573",
       "name": "兴齐眼药",
-      "weightPct": 1.013,
+      "weightPct": 0.9947,
       "quantity": 600,
       "flag": "1"
     },
     {
       "code": "300548",
       "name": "长芯博创",
-      "weightPct": 0.605,
+      "weightPct": 0.6297,
       "quantity": 100,
       "flag": "1"
     },
     {
       "code": "000088",
       "name": "盐田港",
-      "weightPct": 0.2655,
+      "weightPct": 0.2628,
       "quantity": 1100,
       "flag": "1"
     },
     {
       "code": "002241",
       "name": "歌尔股份",
-      "weightPct": 0.2187,
+      "weightPct": 0.2277,
       "quantity": 200,
       "flag": "1"
     }

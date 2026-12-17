@@ -3,157 +3,169 @@
   "etf": "158903",
   "name": "鹏华价值臻选主动管理ETF",
   "source": "szse_pcf_txt",
-  "tradingDay": "2026-12-16",
-  "navPerCU": 2003341.6,
-  "navPerShare": 1.0017,
+  "tradingDay": "2026-12-17",
+  "navPerCU": 1995676.41,
+  "navPerShare": 0.9978,
   "componentCount": 58,
   "top": [
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 4.6233,
+      "weightPct": 4.6365,
       "quantity": 1000,
       "flag": "允许"
     },
     {
       "code": "601318",
       "name": "中国平安",
-      "weightPct": 4.5331,
+      "weightPct": 4.5539,
       "quantity": 1700,
       "flag": "允许"
     },
     {
       "code": "600036",
       "name": "招商银行",
-      "weightPct": 4.4142,
+      "weightPct": 4.4448,
       "quantity": 2100,
       "flag": "允许"
     },
     {
       "code": "601939",
       "name": "建设银行",
-      "weightPct": 3.2749,
+      "weightPct": 3.2618,
       "quantity": 5700,
       "flag": "允许"
     },
     {
       "code": "601288",
       "name": "农业银行",
-      "weightPct": 2.7479,
+      "weightPct": 2.7509,
       "quantity": 7500,
       "flag": "允许"
     },
     {
       "code": "601166",
       "name": "兴业银行",
-      "weightPct": 2.6849,
+      "weightPct": 2.7022,
       "quantity": 2800,
       "flag": "允许"
     },
     {
       "code": "002142",
       "name": "宁波银行",
-      "weightPct": 2.4725,
+      "weightPct": 2.4258,
       "quantity": 1400,
       "flag": "允许"
     },
     {
       "code": "600030",
       "name": "中信证券",
-      "weightPct": 2.2642,
+      "weightPct": 2.272,
       "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "601328",
       "name": "交通银行",
-      "weightPct": 2.0839,
+      "weightPct": 2.0772,
       "quantity": 4900,
-      "flag": "允许"
-    },
-    {
-      "code": "600887",
-      "name": "伊利股份",
-      "weightPct": 2.0402,
-      "quantity": 1200,
       "flag": "允许"
     },
     {
       "code": "601601",
       "name": "中国太保",
-      "weightPct": 2.0324,
+      "weightPct": 2.0519,
       "quantity": 1300,
+      "flag": "允许"
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "weightPct": 2.0071,
+      "quantity": 1200,
       "flag": "允许"
     },
     {
       "code": "600919",
       "name": "江苏银行",
-      "weightPct": 1.96,
+      "weightPct": 1.9617,
       "quantity": 2900,
       "flag": "允许"
     },
     {
       "code": "601225",
       "name": "陕西煤业",
-      "weightPct": 1.8806,
+      "weightPct": 1.9021,
       "quantity": 1300,
       "flag": "允许"
     },
     {
       "code": "000725",
       "name": "京东方A",
-      "weightPct": 1.8674,
+      "weightPct": 1.8702,
       "quantity": 8600,
       "flag": "允许"
     },
     {
       "code": "000776",
       "name": "广发证券",
-      "weightPct": 1.7161,
+      "weightPct": 1.711,
       "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "601985",
       "name": "中国核电",
-      "weightPct": 1.6547,
+      "weightPct": 1.6526,
       "quantity": 3400,
       "flag": "允许"
     },
     {
       "code": "002078",
       "name": "太阳纸业",
-      "weightPct": 1.6314,
+      "weightPct": 1.6077,
       "quantity": 2300,
       "flag": "允许"
     },
     {
       "code": "600642",
       "name": "申能股份",
-      "weightPct": 1.5957,
+      "weightPct": 1.5906,
       "quantity": 3200,
       "flag": "允许"
     },
     {
       "code": "601211",
       "name": "国泰海通",
-      "weightPct": 1.5724,
+      "weightPct": 1.5753,
       "quantity": 2100,
       "flag": "允许"
     },
     {
-      "code": "600941",
-      "name": "中国移动",
-      "weightPct": 1.5552,
-      "quantity": 300,
+      "code": "002714",
+      "name": "牧原股份",
+      "weightPct": 1.5156,
+      "quantity": 700,
       "flag": "允许"
     }
   ],
-  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890320261216.txt",
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890320261217.txt",
   "status": "ok",
   "changes": {
-    "added": [],
-    "removed": [],
+    "added": [
+      {
+        "code": "002714",
+        "name": "牧原股份",
+        "weightPct": 1.5156
+      }
+    ],
+    "removed": [
+      {
+        "code": "600941",
+        "name": "中国移动",
+        "weightPct": 1.561
+      }
+    ],
     "weightChanged": []
   }
 }

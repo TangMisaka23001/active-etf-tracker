@@ -3,157 +3,169 @@
   "etf": "158900",
   "name": "南方均衡配置主动管理ETF",
   "source": "szse_pcf_txt",
-  "tradingDay": "2026-12-16",
-  "navPerCU": 1986787.01,
-  "navPerShare": 0.9934,
-  "componentCount": 80,
+  "tradingDay": "2026-12-17",
+  "navPerCU": 1989392.5,
+  "navPerShare": 0.9947,
+  "componentCount": 78,
   "top": [
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 2.7971,
+      "weightPct": 2.7907,
       "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "weightPct": 2.271,
+      "quantity": 900,
       "flag": "允许"
     },
     {
       "code": "601288",
       "name": "农业银行",
-      "weightPct": 2.2536,
+      "weightPct": 2.2445,
       "quantity": 6100,
       "flag": "允许"
     },
     {
       "code": "601398",
       "name": "工商银行",
-      "weightPct": 2.2512,
+      "weightPct": 2.2278,
       "quantity": 5100,
       "flag": "允许"
     },
     {
       "code": "601328",
       "name": "交通银行",
-      "weightPct": 2.2299,
+      "weightPct": 2.2113,
       "quantity": 5200,
+      "flag": "允许"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "weightPct": 2.2017,
+      "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "601939",
       "name": "建设银行",
-      "weightPct": 2.2014,
+      "weightPct": 2.1814,
       "quantity": 3800,
       "flag": "允许"
     },
     {
       "code": "601988",
       "name": "中国银行",
-      "weightPct": 2.1969,
+      "weightPct": 2.1747,
       "quantity": 6400,
-      "flag": "允许"
-    },
-    {
-      "code": "601225",
-      "name": "陕西煤业",
-      "weightPct": 2.188,
-      "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "600900",
       "name": "长江电力",
-      "weightPct": 2.1612,
+      "weightPct": 2.1372,
       "quantity": 1400,
       "flag": "允许"
     },
     {
       "code": "600901",
       "name": "江苏金租",
-      "weightPct": 2.1368,
+      "weightPct": 2.1286,
       "quantity": 5300,
       "flag": "允许"
     },
     {
       "code": "601919",
       "name": "中远海控",
-      "weightPct": 2.085,
+      "weightPct": 2.0919,
       "quantity": 2400,
       "flag": "允许"
     },
     {
-      "code": "601088",
-      "name": "中国神华",
-      "weightPct": 2.0278,
-      "quantity": 800,
-      "flag": "允许"
-    },
-    {
-      "code": "688347",
-      "name": "华虹宏力",
-      "weightPct": 1.8618,
-      "quantity": 200,
-      "flag": "允许"
-    },
-    {
       "code": "600887",
-      "name": "伊利股份",
-      "weightPct": 1.7143,
+      "name": "XD伊利股",
+      "weightPct": 1.6779,
       "quantity": 1000,
-      "flag": "允许"
-    },
-    {
-      "code": "603129",
-      "name": "春风动力",
-      "weightPct": 1.7117,
-      "quantity": 100,
       "flag": "允许"
     },
     {
       "code": "600398",
       "name": "海澜之家",
-      "weightPct": 1.6583,
-      "quantity": 4700,
+      "weightPct": 1.6745,
+      "quantity": 4800,
+      "flag": "允许"
+    },
+    {
+      "code": "603129",
+      "name": "春风动力",
+      "weightPct": 1.6644,
+      "quantity": 100,
       "flag": "允许"
     },
     {
       "code": "600177",
       "name": "雅戈尔",
-      "weightPct": 1.6565,
+      "weightPct": 1.6424,
+      "quantity": 3400,
+      "flag": "允许"
+    },
+    {
+      "code": "000895",
+      "name": "双汇发展",
+      "weightPct": 1.6178,
+      "quantity": 1200,
+      "flag": "允许"
+    },
+    {
+      "code": "601998",
+      "name": "中信银行",
+      "weightPct": 1.5792,
       "quantity": 3400,
       "flag": "允许"
     },
     {
       "code": "000651",
       "name": "格力电器",
-      "weightPct": 1.5953,
+      "weightPct": 1.5776,
       "quantity": 800,
-      "flag": "允许"
-    },
-    {
-      "code": "601998",
-      "name": "中信银行",
-      "weightPct": 1.5693,
-      "quantity": 3400,
-      "flag": "允许"
-    },
-    {
-      "code": "600941",
-      "name": "中国移动",
-      "weightPct": 1.5681,
-      "quantity": 300,
       "flag": "允许"
     },
     {
       "code": "600919",
       "name": "江苏银行",
-      "weightPct": 1.5675,
+      "weightPct": 1.5608,
       "quantity": 2300,
+      "flag": "允许"
+    },
+    {
+      "code": "600941",
+      "name": "中国移动",
+      "weightPct": 1.5553,
+      "quantity": 300,
       "flag": "允许"
     }
   ],
-  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890020261216.txt",
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890020261217.txt",
   "status": "ok",
   "changes": {
-    "added": [],
-    "removed": [],
+    "added": [
+      {
+        "code": "000895",
+        "name": "双汇发展",
+        "weightPct": 1.6178
+      }
+    ],
+    "removed": [
+      {
+        "code": "688347",
+        "name": "华虹宏力",
+        "weightPct": 1.9499
+      }
+    ],
     "weightChanged": []
   }
 }

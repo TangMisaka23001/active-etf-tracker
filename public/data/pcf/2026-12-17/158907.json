@@ -3,157 +3,187 @@
   "etf": "158907",
   "name": "国泰鑫汇均衡收益主动ETF",
   "source": "szse_pcf_txt",
-  "tradingDay": "2026-12-16",
-  "navPerCU": 3057019.94,
-  "navPerShare": 1.019,
+  "tradingDay": "2026-12-17",
+  "navPerCU": 3066122.05,
+  "navPerShare": 1.022,
   "componentCount": 58,
   "top": [
     {
       "code": "600519",
       "name": "贵州茅台",
-      "weightPct": 4.9526,
+      "weightPct": 4.9313,
       "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 4.4811,
+      "quantity": 300,
       "flag": "允许"
     },
     {
       "code": "603259",
       "name": "药明康德",
-      "weightPct": 3.9385,
+      "weightPct": 3.932,
       "quantity": 800,
       "flag": "允许"
     },
     {
       "code": "601318",
       "name": "中国平安",
-      "weightPct": 3.8444,
-      "quantity": 2200,
-      "flag": "允许"
-    },
-    {
-      "code": "002371",
-      "name": "北方华创",
-      "weightPct": 3.6343,
-      "quantity": 200,
+      "weightPct": 3.6615,
+      "quantity": 2100,
       "flag": "允许"
     },
     {
       "code": "002602",
       "name": "世纪华通",
-      "weightPct": 3.5396,
+      "weightPct": 3.4387,
       "quantity": 9900,
       "flag": "允许"
     },
     {
       "code": "600030",
       "name": "中信证券",
-      "weightPct": 3.3798,
+      "weightPct": 3.3684,
       "quantity": 4100,
       "flag": "允许"
     },
     {
       "code": "600036",
       "name": "招商银行",
-      "weightPct": 3.0305,
+      "weightPct": 3.0308,
       "quantity": 2200,
       "flag": "允许"
     },
     {
       "code": "600309",
       "name": "万华化学",
-      "weightPct": 2.964,
+      "weightPct": 2.912,
       "quantity": 1300,
-      "flag": "允许"
-    },
-    {
-      "code": "002475",
-      "name": "立讯精密",
-      "weightPct": 2.9472,
-      "quantity": 1900,
-      "flag": "允许"
-    },
-    {
-      "code": "300308",
-      "name": "中际旭创",
-      "weightPct": 2.9113,
-      "quantity": 200,
       "flag": "允许"
     },
     {
       "code": "601398",
       "name": "工商银行",
-      "weightPct": 2.8114,
+      "weightPct": 2.7775,
       "quantity": 9800,
       "flag": "允许"
     },
     {
-      "code": "000333",
-      "name": "美的集团",
-      "weightPct": 2.4238,
-      "quantity": 800,
+      "code": "002475",
+      "name": "立讯精密",
+      "weightPct": 2.7107,
+      "quantity": 1700,
+      "flag": "允许"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.697,
+      "quantity": 400,
       "flag": "允许"
     },
     {
       "code": "600031",
       "name": "三一重工",
-      "weightPct": 2.4007,
+      "weightPct": 2.3535,
       "quantity": 4100,
       "flag": "允许"
     },
     {
       "code": "300693",
       "name": "盛弘股份",
-      "weightPct": 2.3482,
+      "weightPct": 2.3348,
       "quantity": 2200,
+      "flag": "允许"
+    },
+    {
+      "code": "002008",
+      "name": "大族激光",
+      "weightPct": 2.1929,
+      "quantity": 1300,
       "flag": "允许"
     },
     {
       "code": "688012",
       "name": "中微公司",
-      "weightPct": 2.2178,
+      "weightPct": 2.192,
       "quantity": 248,
       "flag": "允许"
     },
     {
       "code": "601688",
       "name": "华泰证券",
-      "weightPct": 2.193,
+      "weightPct": 2.1891,
       "quantity": 4000,
-      "flag": "允许"
-    },
-    {
-      "code": "002008",
-      "name": "大族激光",
-      "weightPct": 2.1871,
-      "quantity": 1300,
-      "flag": "允许"
-    },
-    {
-      "code": "000400",
-      "name": "许继电气",
-      "weightPct": 2.159,
-      "quantity": 2500,
       "flag": "允许"
     },
     {
       "code": "600183",
       "name": "生益科技",
-      "weightPct": 2.1125,
+      "weightPct": 2.1747,
       "quantity": 1000,
       "flag": "允许"
     },
     {
-      "code": "600900",
-      "name": "长江电力",
-      "weightPct": 2.1069,
-      "quantity": 2100,
+      "code": "002463",
+      "name": "沪电股份",
+      "weightPct": 2.1559,
+      "quantity": 800,
+      "flag": "允许"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 2.1125,
+      "quantity": 700,
+      "flag": "允许"
+    },
+    {
+      "code": "000400",
+      "name": "许继电气",
+      "weightPct": 2.1085,
+      "quantity": 2500,
       "flag": "允许"
     }
   ],
-  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890720261216.txt",
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890720261217.txt",
   "status": "ok",
   "changes": {
-    "added": [],
-    "removed": [],
-    "weightChanged": []
+    "added": [
+      {
+        "code": "300750",
+        "name": "宁德时代",
+        "weightPct": 2.697
+      },
+      {
+        "code": "002463",
+        "name": "沪电股份",
+        "weightPct": 2.1559
+      }
+    ],
+    "removed": [
+      {
+        "code": "002371",
+        "name": "北方华创",
+        "weightPct": 3.7156
+      },
+      {
+        "code": "600900",
+        "name": "长江电力",
+        "weightPct": 2.1027
+      }
+    ],
+    "weightChanged": [
+      {
+        "code": "300308",
+        "name": "中际旭创",
+        "from": 2.9179,
+        "to": 4.4811,
+        "delta": 1.5632
+      }
+    ]
   }
 }

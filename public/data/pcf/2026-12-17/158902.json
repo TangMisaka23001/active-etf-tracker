@@ -3,157 +3,169 @@
   "etf": "158902",
   "name": "大成红利智选主动管理ETF",
   "source": "szse_pcf_txt",
-  "tradingDay": "2026-12-16",
-  "navPerCU": 1000719.07,
-  "navPerShare": 1.0007,
+  "tradingDay": "2026-12-17",
+  "navPerCU": 994676.35,
+  "navPerShare": 0.9947,
   "componentCount": 89,
   "top": [
     {
       "code": "600256",
       "name": "广汇能源",
-      "weightPct": 2.1936,
+      "weightPct": 2.2182,
       "quantity": 2800,
       "flag": "允许"
     },
     {
       "code": "601919",
       "name": "中远海控",
-      "weightPct": 2.0697,
+      "weightPct": 2.0919,
       "quantity": 1200,
       "flag": "允许"
     },
     {
       "code": "601169",
       "name": "北京银行",
-      "weightPct": 2.0083,
+      "weightPct": 2.0205,
       "quantity": 3300,
       "flag": "允许"
     },
     {
       "code": "600039",
       "name": "四川路桥",
-      "weightPct": 1.9858,
+      "weightPct": 1.9955,
       "quantity": 2300,
       "flag": "允许"
     },
     {
       "code": "000651",
       "name": "格力电器",
-      "weightPct": 1.9796,
+      "weightPct": 1.972,
       "quantity": 500,
       "flag": "允许"
     },
     {
       "code": "603565",
       "name": "中谷物流",
-      "weightPct": 1.9366,
+      "weightPct": 1.9092,
       "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "601000",
       "name": "唐山港",
-      "weightPct": 1.9189,
+      "weightPct": 1.9045,
       "quantity": 3700,
-      "flag": "允许"
-    },
-    {
-      "code": "601098",
-      "name": "中南传媒",
-      "weightPct": 1.8914,
-      "quantity": 1600,
       "flag": "允许"
     },
     {
       "code": "601658",
       "name": "邮储银行",
-      "weightPct": 1.8856,
+      "weightPct": 1.8834,
       "quantity": 3400,
+      "flag": "允许"
+    },
+    {
+      "code": "601098",
+      "name": "中南传媒",
+      "weightPct": 1.874,
+      "quantity": 1600,
       "flag": "允许"
     },
     {
       "code": "601328",
       "name": "交通银行",
-      "weightPct": 1.8731,
+      "weightPct": 1.8712,
       "quantity": 2200,
       "flag": "允许"
     },
     {
       "code": "002867",
       "name": "周大生",
-      "weightPct": 1.8453,
+      "weightPct": 1.8326,
       "quantity": 1400,
       "flag": "允许"
     },
     {
       "code": "600398",
       "name": "海澜之家",
-      "weightPct": 1.8213,
+      "weightPct": 1.8141,
       "quantity": 2600,
       "flag": "允许"
     },
     {
       "code": "000983",
       "name": "山西焦煤",
-      "weightPct": 1.7851,
+      "weightPct": 1.7875,
       "quantity": 2800,
       "flag": "允许"
     },
     {
       "code": "000001",
       "name": "平安银行",
-      "weightPct": 1.7762,
+      "weightPct": 1.7765,
       "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "600919",
       "name": "江苏银行",
-      "weightPct": 1.7589,
+      "weightPct": 1.7644,
       "quantity": 1300,
-      "flag": "允许"
-    },
-    {
-      "code": "600177",
-      "name": "雅戈尔",
-      "weightPct": 1.7411,
-      "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "601225",
       "name": "陕西煤业",
-      "weightPct": 1.7376,
+      "weightPct": 1.7614,
       "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "600177",
+      "name": "雅戈尔",
+      "weightPct": 1.7391,
+      "quantity": 1800,
       "flag": "允许"
     },
     {
       "code": "601988",
       "name": "中国银行",
-      "weightPct": 1.7038,
+      "weightPct": 1.699,
       "quantity": 2500,
+      "flag": "允许"
+    },
+    {
+      "code": "600348",
+      "name": "华阳股份",
+      "weightPct": 1.691,
+      "quantity": 2000,
       "flag": "允许"
     },
     {
       "code": "600901",
       "name": "江苏金租",
-      "weightPct": 1.6809,
+      "weightPct": 1.6869,
       "quantity": 2100,
-      "flag": "允许"
-    },
-    {
-      "code": "601916",
-      "name": "浙商银行",
-      "weightPct": 1.6788,
-      "quantity": 5600,
       "flag": "允许"
     }
   ],
-  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890220261216.txt",
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890220261217.txt",
   "status": "ok",
   "changes": {
-    "added": [],
-    "removed": [],
+    "added": [
+      {
+        "code": "600348",
+        "name": "华阳股份",
+        "weightPct": 1.691
+      }
+    ],
+    "removed": [
+      {
+        "code": "601916",
+        "name": "浙商银行",
+        "weightPct": 1.6844
+      }
+    ],
     "weightChanged": []
   }
 }

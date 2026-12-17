@@ -3,93 +3,105 @@
   "etf": "581090",
   "name": "华泰柏瑞价值精选主动ETF",
   "source": "sse_pcf",
-  "tradingDay": "2026-12-16",
-  "navPerCU": 1010876.23,
-  "navPerShare": 1.0109,
+  "tradingDay": "2026-12-17",
+  "navPerCU": 1005508.51,
+  "navPerShare": 1.0055,
   "componentCount": 35,
   "top": [
     {
-      "code": "000729",
-      "name": "燕京啤酒",
-      "weightPct": 3.7065,
-      "quantity": 2900,
+      "code": "002128",
+      "name": "电投能源",
+      "weightPct": 3.6883,
+      "quantity": 1400,
       "flag": "1"
     },
     {
-      "code": "002128",
-      "name": "电投能源",
-      "weightPct": 3.6978,
-      "quantity": 1400,
+      "code": "000729",
+      "name": "燕京啤酒",
+      "weightPct": 3.6282,
+      "quantity": 2900,
       "flag": "1"
     },
     {
       "code": "002948",
       "name": "青岛银行",
-      "weightPct": 3.6889,
-      "quantity": 5500,
+      "weightPct": 3.625,
+      "quantity": 5400,
       "flag": "1"
     },
     {
       "code": "002966",
       "name": "苏州银行",
-      "weightPct": 3.5394,
+      "weightPct": 3.5031,
       "quantity": 3700,
       "flag": "1"
     },
     {
       "code": "000423",
       "name": "东阿阿胶",
-      "weightPct": 2.1744,
+      "weightPct": 2.1331,
       "quantity": 400,
       "flag": "1"
     },
     {
-      "code": "000598",
-      "name": "兴蓉环境",
-      "weightPct": 2.1245,
-      "quantity": 2800,
+      "code": "000425",
+      "name": "徐工机械",
+      "weightPct": 2.1201,
+      "quantity": 3400,
       "flag": "1"
     },
     {
       "code": "002142",
       "name": "宁波银行",
-      "weightPct": 2.0946,
+      "weightPct": 2.1112,
       "quantity": 600,
-      "flag": "1"
-    },
-    {
-      "code": "002532",
-      "name": "天山铝业",
-      "weightPct": 2.0121,
-      "quantity": 2000,
-      "flag": "1"
-    },
-    {
-      "code": "000807",
-      "name": "云铝股份",
-      "weightPct": 1.9993,
-      "quantity": 1000,
       "flag": "1"
     },
     {
       "code": "000776",
       "name": "广发证券",
-      "weightPct": 1.8993,
+      "weightPct": 2.0895,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "000598",
+      "name": "兴蓉环境",
+      "weightPct": 2.0569,
+      "quantity": 2700,
+      "flag": "1"
+    },
+    {
+      "code": "000807",
+      "name": "云铝股份",
+      "weightPct": 2,
       "quantity": 1000,
       "flag": "1"
     },
     {
       "code": "000933",
       "name": "神火股份",
-      "weightPct": 1.899,
+      "weightPct": 1.9002,
       "quantity": 900,
       "flag": "1"
     }
   ],
   "status": "ok",
   "changes": {
-    "added": [],
-    "removed": [],
+    "added": [
+      {
+        "code": "000425",
+        "name": "徐工机械",
+        "weightPct": 2.1201
+      }
+    ],
+    "removed": [
+      {
+        "code": "002532",
+        "name": "天山铝业",
+        "weightPct": 2.0121
+      }
+    ],
     "weightChanged": []
   }
 }

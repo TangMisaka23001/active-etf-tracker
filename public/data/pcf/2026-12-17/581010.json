@@ -3,156 +3,168 @@
   "etf": "581010",
   "name": "汇添富均衡策略智选主动管理ETF",
   "source": "sse_pcf",
-  "tradingDay": "2026-12-16",
-  "navPerCU": 5040019.48,
-  "navPerShare": 1.008,
+  "tradingDay": "2026-12-17",
+  "navPerCU": 5036538.55,
+  "navPerShare": 1.0073,
   "componentCount": 473,
   "top": [
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 3.7571,
+      "weightPct": 3.6779,
       "quantity": 2000,
-      "flag": "1"
-    },
-    {
-      "code": "002594",
-      "name": "比亚迪",
-      "weightPct": 1.6731,
-      "quantity": 1100,
       "flag": "1"
     },
     {
       "code": "300308",
       "name": "中际旭创",
-      "weightPct": 1.6594,
+      "weightPct": 1.7671,
       "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002594",
+      "name": "比亚迪",
+      "weightPct": 1.6361,
+      "quantity": 1100,
       "flag": "1"
     },
     {
       "code": "000651",
       "name": "格力电器",
-      "weightPct": 1.4321,
+      "weightPct": 1.416,
       "quantity": 1800,
       "flag": "1"
     },
     {
       "code": "000858",
       "name": "五 粮 液",
-      "weightPct": 1.0821,
+      "weightPct": 1.0646,
       "quantity": 700,
       "flag": "1"
     },
     {
       "code": "002714",
       "name": "牧原股份",
-      "weightPct": 0.871,
+      "weightPct": 0.8603,
       "quantity": 1000,
       "flag": "1"
     },
     {
       "code": "300750",
       "name": "宁德时代",
-      "weightPct": 0.8147,
+      "weightPct": 0.8187,
       "quantity": 200,
       "flag": "1"
     },
     {
       "code": "300502",
       "name": "新易盛",
-      "weightPct": 0.75,
+      "weightPct": 0.7908,
       "quantity": 200,
       "flag": "1"
     },
     {
       "code": "300759",
       "name": "康龙化成",
-      "weightPct": 0.6983,
+      "weightPct": 0.7297,
       "quantity": 800,
       "flag": "1"
     },
     {
       "code": "002422",
       "name": "科伦药业",
-      "weightPct": 0.6978,
+      "weightPct": 0.6973,
       "quantity": 800,
       "flag": "1"
     },
     {
       "code": "300124",
       "name": "汇川技术",
-      "weightPct": 0.674,
+      "weightPct": 0.6895,
       "quantity": 600,
       "flag": "1"
     },
     {
       "code": "300498",
       "name": "温氏股份",
-      "weightPct": 0.6526,
+      "weightPct": 0.6417,
       "quantity": 1900,
-      "flag": "1"
-    },
-    {
-      "code": "003816",
-      "name": "中国广核",
-      "weightPct": 0.6307,
-      "quantity": 6500,
       "flag": "1"
     },
     {
       "code": "002050",
       "name": "三花智控",
-      "weightPct": 0.6114,
+      "weightPct": 0.6395,
       "quantity": 900,
+      "flag": "1"
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "weightPct": 0.6233,
+      "quantity": 6500,
       "flag": "1"
     },
     {
       "code": "300059",
       "name": "东方财富",
-      "weightPct": 0.5771,
+      "weightPct": 0.5737,
       "quantity": 1600,
       "flag": "1"
     },
     {
       "code": "000568",
       "name": "泸州老窖",
-      "weightPct": 0.5374,
+      "weightPct": 0.5264,
       "quantity": 300,
       "flag": "1"
     },
     {
       "code": "002353",
       "name": "杰瑞股份",
-      "weightPct": 0.4445,
+      "weightPct": 0.4462,
       "quantity": 300,
       "flag": "1"
     },
     {
       "code": "300760",
       "name": "迈瑞医疗",
-      "weightPct": 0.3686,
+      "weightPct": 0.3659,
       "quantity": 100,
-      "flag": "1"
-    },
-    {
-      "code": "002311",
-      "name": "海大集团",
-      "weightPct": 0.3023,
-      "quantity": 300,
       "flag": "1"
     },
     {
       "code": "300394",
       "name": "天孚通信",
-      "weightPct": 0.2853,
+      "weightPct": 0.3035,
       "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "002472",
+      "name": "双环传动",
+      "weightPct": 0.2965,
+      "quantity": 300,
       "flag": "1"
     }
   ],
   "status": "ok",
   "changes": {
-    "added": [],
-    "removed": [],
+    "added": [
+      {
+        "code": "002472",
+        "name": "双环传动",
+        "weightPct": 0.2965
+      }
+    ],
+    "removed": [
+      {
+        "code": "002311",
+        "name": "海大集团",
+        "weightPct": 0.3023
+      }
+    ],
     "weightChanged": []
   }
 }
