@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-18",
+  "etf": "158903",
+  "name": "鹏华价值臻选主动管理ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-12-18",
+  "navPerCU": 1988305.51,
+  "navPerShare": 0.9942,
+  "componentCount": 77,
+  "top": [
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "weightPct": 4.8605,
+      "quantity": 1800,
+      "flag": "允许"
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "weightPct": 4.5183,
+      "quantity": 2100,
+      "flag": "允许"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 4.2232,
+      "quantity": 900,
+      "flag": "允许"
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "weightPct": 2.614,
+      "quantity": 4500,
+      "flag": "允许"
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "weightPct": 2.5982,
+      "quantity": 7000,
+      "flag": "允许"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "weightPct": 2.5801,
+      "quantity": 1500,
+      "flag": "允许"
+    },
+    {
+      "code": "601166",
+      "name": "兴业银行",
+      "weightPct": 2.5264,
+      "quantity": 2600,
+      "flag": "允许"
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "weightPct": 2.387,
+      "quantity": 1400,
+      "flag": "允许"
+    },
+    {
+      "code": "601328",
+      "name": "交通银行",
+      "weightPct": 2.2951,
+      "quantity": 5300,
+      "flag": "允许"
+    },
+    {
+      "code": "600030",
+      "name": "中信证券",
+      "weightPct": 2.2768,
+      "quantity": 1800,
+      "flag": "允许"
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "weightPct": 2.1566,
+      "quantity": 3200,
+      "flag": "允许"
+    },
+    {
+      "code": "000725",
+      "name": "京东方A",
+      "weightPct": 2.0858,
+      "quantity": 9600,
+      "flag": "允许"
+    },
+    {
+      "code": "601601",
+      "name": "中国太保",
+      "weightPct": 1.8728,
+      "quantity": 1200,
+      "flag": "允许"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "weightPct": 1.7768,
+      "quantity": 1200,
+      "flag": "允许"
+    },
+    {
+      "code": "601211",
+      "name": "国泰海通",
+      "weightPct": 1.5748,
+      "quantity": 2100,
+      "flag": "允许"
+    },
+    {
+      "code": "600941",
+      "name": "中国移动",
+      "weightPct": 1.5619,
+      "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "600642",
+      "name": "申能股份",
+      "weightPct": 1.542,
+      "quantity": 3100,
+      "flag": "允许"
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "weightPct": 1.5387,
+      "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "weightPct": 1.4568,
+      "quantity": 1500,
+      "flag": "允许"
+    },
+    {
+      "code": "601919",
+      "name": "中远海控",
+      "weightPct": 1.4275,
+      "quantity": 1600,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890320261218.txt",
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "600941",
+        "name": "中国移动",
+        "weightPct": 1.5619
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "weightPct": 1.5387
+      },
+      {
+        "code": "000338",
+        "name": "潍柴动力",
+        "weightPct": 1.4568
+      },
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "weightPct": 1.4275
+      }
+    ],
+    "removed": [
+      {
+        "code": "000776",
+        "name": "广发证券",
+        "weightPct": 1.711
+      },
+      {
+        "code": "601985",
+        "name": "中国核电",
+        "weightPct": 1.6526
+      },
+      {
+        "code": "002078",
+        "name": "太阳纸业",
+        "weightPct": 1.6077
+      },
+      {
+        "code": "002714",
+        "name": "牧原股份",
+        "weightPct": 1.5156
+      }
+    ],
+    "weightChanged": [
+      {
+        "code": "601939",
+        "name": "建设银行",
+        "from": 3.2618,
+        "to": 2.614,
+        "delta": -0.6478
+      }
+    ]
+  }
+}

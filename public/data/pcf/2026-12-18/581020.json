@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-18",
+  "etf": "581020",
+  "name": "华安均衡慧选主动管理ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-18",
+  "navPerCU": 3002372.91,
+  "navPerShare": 1.0008,
+  "componentCount": 54,
+  "top": [
+    {
+      "code": "002422",
+      "name": "科伦药业",
+      "weightPct": 2.4455,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 2.1573,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "300759",
+      "name": "康龙化成",
+      "weightPct": 2.1356,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "300765",
+      "name": "石药创新",
+      "weightPct": 2.018,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "300832",
+      "name": "新产业",
+      "weightPct": 2.0031,
+      "quantity": 1000,
+      "flag": "1"
+    },
+    {
+      "code": "002821",
+      "name": "凯莱英",
+      "weightPct": 1.912,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "300677",
+      "name": "英科医疗",
+      "weightPct": 1.8258,
+      "quantity": 1200,
+      "flag": "1"
+    },
+    {
+      "code": "002850",
+      "name": "科达利",
+      "weightPct": 1.6107,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "002001",
+      "name": "新和成",
+      "weightPct": 1.4246,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 1.21,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "weightPct": 0.9465,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "300604",
+      "name": "长川科技",
+      "weightPct": 0.7211,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "300274",
+      "name": "阳光电源",
+      "weightPct": 0.4442,
+      "quantity": 200,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": [
+      {
+        "code": "002850",
+        "name": "科达利",
+        "from": 1.0817,
+        "to": 1.6107,
+        "delta": 0.529
+      },
+      {
+        "code": "300760",
+        "name": "迈瑞医疗",
+        "from": 1.8288,
+        "to": 1.21,
+        "delta": -0.6188
+      }
+    ]
+  }
+}
