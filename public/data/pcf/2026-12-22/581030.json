@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-22",
+  "etf": "581030",
+  "name": "华夏质量甄选主动ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-21",
+  "navPerCU": 2034494.74,
+  "navPerShare": 1.0172,
+  "componentCount": 45,
+  "top": [
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "weightPct": 2.5627,
+      "quantity": 2700,
+      "flag": "1"
+    },
+    {
+      "code": "002064",
+      "name": "华峰化学",
+      "weightPct": 2.5189,
+      "quantity": 5400,
+      "flag": "1"
+    },
+    {
+      "code": "300012",
+      "name": "华测检测",
+      "weightPct": 2.5065,
+      "quantity": 3100,
+      "flag": "1"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "weightPct": 2.4601,
+      "quantity": 1400,
+      "flag": "1"
+    },
+    {
+      "code": "300832",
+      "name": "新产业",
+      "weightPct": 2.3912,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "002714",
+      "name": "牧原股份",
+      "weightPct": 2.2871,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "300979",
+      "name": "华利集团",
+      "weightPct": 2.1816,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "002847",
+      "name": "盐津铺子",
+      "weightPct": 2.1389,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "000596",
+      "name": "古井贡酒",
+      "weightPct": 2.1018,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "300893",
+      "name": "松原安全",
+      "weightPct": 2.0479,
+      "quantity": 2400,
+      "flag": "1"
+    },
+    {
+      "code": "002126",
+      "name": "银轮股份",
+      "weightPct": 2.0471,
+      "quantity": 1600,
+      "flag": "1"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.0182,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002078",
+      "name": "太阳纸业",
+      "weightPct": 2.0013,
+      "quantity": 2900,
+      "flag": "1"
+    },
+    {
+      "code": "002027",
+      "name": "分众传媒",
+      "weightPct": 1.9683,
+      "quantity": 7100,
+      "flag": "1"
+    },
+    {
+      "code": "300274",
+      "name": "阳光电源",
+      "weightPct": 1.9526,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "002270",
+      "name": "华明装备",
+      "weightPct": 1.9416,
+      "quantity": 1900,
+      "flag": "1"
+    },
+    {
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "weightPct": 1.7901,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "000951",
+      "name": "中国重汽",
+      "weightPct": 1.7244,
+      "quantity": 1800,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "300893",
+        "name": "松原安全",
+        "weightPct": 2.0479
+      }
+    ],
+    "removed": [
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "weightPct": 0.6572
+      }
+    ],
+    "weightChanged": [
+      {
+        "code": "002270",
+        "name": "华明装备",
+        "from": 1.0174,
+        "to": 1.9416,
+        "delta": 0.9242
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-22",
+  "etf": "158901",
+  "name": "富国价值优选量化选股主动管理ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-12-21",
+  "navPerCU": 3002864.56,
+  "navPerShare": 1.001,
+  "componentCount": 297,
+  "top": [
+    {
+      "code": "000651",
+      "name": "格力电器",
+      "weightPct": 3.3984,
+      "quantity": 2600,
+      "flag": "允许"
+    },
+    {
+      "code": "601398",
+      "name": "工商银行",
+      "weightPct": 2.6122,
+      "quantity": 9100,
+      "flag": "允许"
+    },
+    {
+      "code": "601166",
+      "name": "兴业银行",
+      "weightPct": 2.5749,
+      "quantity": 4000,
+      "flag": "允许"
+    },
+    {
+      "code": "601988",
+      "name": "中国银行",
+      "weightPct": 2.1355,
+      "quantity": 9500,
+      "flag": "允许"
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "weightPct": 2.0635,
+      "quantity": 8500,
+      "flag": "允许"
+    },
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "weightPct": 1.9712,
+      "quantity": 1100,
+      "flag": "允许"
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "weightPct": 1.8888,
+      "quantity": 4300,
+      "flag": "允许"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 1.8402,
+      "quantity": 600,
+      "flag": "允许"
+    },
+    {
+      "code": "601600",
+      "name": "中国铝业",
+      "weightPct": 1.6732,
+      "quantity": 6500,
+      "flag": "允许"
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "weightPct": 1.5031,
+      "quantity": 900,
+      "flag": "允许"
+    },
+    {
+      "code": "601009",
+      "name": "南京银行",
+      "weightPct": 1.4826,
+      "quantity": 3500,
+      "flag": "允许"
+    },
+    {
+      "code": "600926",
+      "name": "杭州银行",
+      "weightPct": 1.3939,
+      "quantity": 2400,
+      "flag": "允许"
+    },
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "weightPct": 1.3719,
+      "quantity": 3500,
+      "flag": "允许"
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "weightPct": 1.3463,
+      "quantity": 1200,
+      "flag": "允许"
+    },
+    {
+      "code": "601838",
+      "name": "成都银行",
+      "weightPct": 1.1634,
+      "quantity": 1700,
+      "flag": "允许"
+    },
+    {
+      "code": "600901",
+      "name": "江苏金租",
+      "weightPct": 1.1629,
+      "quantity": 4500,
+      "flag": "允许"
+    },
+    {
+      "code": "601156",
+      "name": "东航物流",
+      "weightPct": 1.1136,
+      "quantity": 1600,
+      "flag": "允许"
+    },
+    {
+      "code": "600938",
+      "name": "中国海油",
+      "weightPct": 1.0872,
+      "quantity": 1100,
+      "flag": "允许"
+    },
+    {
+      "code": "601577",
+      "name": "长沙银行",
+      "weightPct": 1.0678,
+      "quantity": 3200,
+      "flag": "允许"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "weightPct": 1.0546,
+      "quantity": 1100,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890120261221.txt",
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}
