@@ -4223,201 +4223,201 @@
       "date": "2026-12-22",
       "etfs": {
         "158900": {
-          "price": 0.992,
-          "prevClose": 0.994,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 280942,
-          "turnover": 2794,
-          "changePct": -0.2,
-          "source": "tencent"
-        },
-        "158901": {
-          "price": 0.991,
-          "prevClose": 0.99,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 534212,
-          "turnover": 5287,
-          "changePct": 0.1,
-          "source": "tencent"
-        },
-        "158902": {
-          "price": 0.986,
+          "price": 0.985,
           "prevClose": 0.992,
           "open": null,
           "high": null,
           "low": null,
-          "volume": 204067,
-          "turnover": 2019,
-          "changePct": -0.6,
+          "volume": 712036,
+          "turnover": 7030,
+          "changePct": -0.71,
           "source": "tencent"
         },
-        "158903": {
-          "price": 0.984,
-          "prevClose": 0.987,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 559305,
-          "turnover": 5502,
-          "changePct": -0.3,
-          "source": "tencent"
-        },
-        "158905": {
-          "price": 1,
-          "prevClose": 1.002,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 359355,
-          "turnover": 3598,
-          "changePct": -0.2,
-          "source": "tencent"
-        },
-        "158906": {
-          "price": 0.999,
-          "prevClose": 0.995,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 684120,
-          "turnover": 6830,
-          "changePct": 0.4,
-          "source": "tencent"
-        },
-        "158907": {
-          "price": 1.022,
-          "prevClose": 1.022,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 1230244,
-          "turnover": 12587,
-          "changePct": 0,
-          "source": "tencent"
-        },
-        "158908": {
-          "price": 0.994,
+        "158901": {
+          "price": 0.991,
           "prevClose": 0.991,
           "open": null,
           "high": null,
           "low": null,
-          "volume": 547564,
-          "turnover": 5436,
-          "changePct": 0.3,
+          "volume": 643271,
+          "turnover": 6368,
+          "changePct": 0,
           "source": "tencent"
         },
-        "158909": {
+        "158902": {
           "price": 0.991,
-          "prevClose": 0.99,
+          "prevClose": 0.986,
           "open": null,
           "high": null,
           "low": null,
-          "volume": 212622,
-          "turnover": 2106,
-          "changePct": 0.1,
+          "volume": 376934,
+          "turnover": 3729,
+          "changePct": 0.51,
           "source": "tencent"
         },
-        "581000": {
-          "price": 0.987,
-          "prevClose": 0.985,
+        "158903": {
+          "price": 0.991,
+          "prevClose": 0.984,
           "open": null,
           "high": null,
           "low": null,
-          "volume": 586475,
-          "turnover": 5794,
-          "changePct": 0.2,
+          "volume": 788098,
+          "turnover": 7767,
+          "changePct": 0.71,
           "source": "tencent"
         },
-        "581010": {
-          "price": 1.006,
-          "prevClose": 1.004,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 850410,
-          "turnover": 8542,
-          "changePct": 0.2,
-          "source": "tencent"
-        },
-        "581020": {
-          "price": 1,
-          "prevClose": 0.997,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 634263,
-          "turnover": 6324,
-          "changePct": 0.3,
-          "source": "tencent"
-        },
-        "581030": {
-          "price": 1.019,
-          "prevClose": 1.017,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 896397,
-          "turnover": 9085,
-          "changePct": 0.2,
-          "source": "tencent"
-        },
-        "581050": {
-          "price": 0.987,
-          "prevClose": 0.989,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 692008,
-          "turnover": 6832,
-          "changePct": -0.2,
-          "source": "tencent"
-        },
-        "581060": {
-          "price": 1.047,
-          "prevClose": 1.045,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 547922,
-          "turnover": 5720,
-          "changePct": 0.19,
-          "source": "tencent"
-        },
-        "581070": {
-          "price": 1.013,
-          "prevClose": 1.016,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 127698,
-          "turnover": 1293,
-          "changePct": -0.3,
-          "source": "tencent"
-        },
-        "581080": {
-          "price": 1.017,
-          "prevClose": 1.008,
-          "open": null,
-          "high": null,
-          "low": null,
-          "volume": 532106,
-          "turnover": 5397,
-          "changePct": 0.89,
-          "source": "tencent"
-        },
-        "581090": {
-          "price": 0.996,
+        "158905": {
+          "price": 1.004,
           "prevClose": 1,
           "open": null,
           "high": null,
           "low": null,
-          "volume": 374783,
-          "turnover": 3736,
-          "changePct": -0.4,
+          "volume": 563801,
+          "turnover": 5656,
+          "changePct": 0.4,
+          "source": "tencent"
+        },
+        "158906": {
+          "price": 0.984,
+          "prevClose": 0.999,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 834443,
+          "turnover": 8266,
+          "changePct": -1.5,
+          "source": "tencent"
+        },
+        "158907": {
+          "price": 1.006,
+          "prevClose": 1.022,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 1497654,
+          "turnover": 15172,
+          "changePct": -1.57,
+          "source": "tencent"
+        },
+        "158908": {
+          "price": 0.983,
+          "prevClose": 0.994,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 745039,
+          "turnover": 7345,
+          "changePct": -1.11,
+          "source": "tencent"
+        },
+        "158909": {
+          "price": 0.993,
+          "prevClose": 0.991,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 165525,
+          "turnover": 1641,
+          "changePct": 0.2,
+          "source": "tencent"
+        },
+        "581000": {
+          "price": 0.955,
+          "prevClose": 0.987,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 1086533,
+          "turnover": 10545,
+          "changePct": -3.24,
+          "source": "tencent"
+        },
+        "581010": {
+          "price": 1.001,
+          "prevClose": 1.006,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 594775,
+          "turnover": 5963,
+          "changePct": -0.5,
+          "source": "tencent"
+        },
+        "581020": {
+          "price": 1.003,
+          "prevClose": 1,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 968092,
+          "turnover": 9680,
+          "changePct": 0.3,
+          "source": "tencent"
+        },
+        "581030": {
+          "price": 1.024,
+          "prevClose": 1.019,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 1236885,
+          "turnover": 12648,
+          "changePct": 0.49,
+          "source": "tencent"
+        },
+        "581050": {
+          "price": 0.985,
+          "prevClose": 0.987,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 901237,
+          "turnover": 8880,
+          "changePct": -0.2,
+          "source": "tencent"
+        },
+        "581060": {
+          "price": 1.042,
+          "prevClose": 1.047,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 454831,
+          "turnover": 4747,
+          "changePct": -0.48,
+          "source": "tencent"
+        },
+        "581070": {
+          "price": 1.017,
+          "prevClose": 1.013,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 194886,
+          "turnover": 1977,
+          "changePct": 0.39,
+          "source": "tencent"
+        },
+        "581080": {
+          "price": 1.016,
+          "prevClose": 1.017,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 427188,
+          "turnover": 4337,
+          "changePct": -0.1,
+          "source": "tencent"
+        },
+        "581090": {
+          "price": 1.006,
+          "prevClose": 0.996,
+          "open": null,
+          "high": null,
+          "low": null,
+          "volume": 619613,
+          "turnover": 6200,
+          "changePct": 1,
           "source": "tencent"
         }
       },
@@ -4425,71 +4425,71 @@
         "158900": {
           "status": "ok",
           "source": "szse_pcf_txt",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 80,
-          "navPerShare": 0.9956,
+          "navPerShare": 0.9913,
           "error": null
         },
         "158901": {
           "status": "ok",
           "source": "szse_pcf_txt",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 297,
-          "navPerShare": 1.001,
+          "navPerShare": 0.9983,
           "error": null
         },
         "158902": {
           "status": "ok",
           "source": "szse_pcf_txt",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 89,
-          "navPerShare": 0.9942,
+          "navPerShare": 0.988,
           "error": null
         },
         "158903": {
           "status": "ok",
           "source": "szse_pcf_txt",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 61,
-          "navPerShare": 0.9972,
+          "navPerShare": 0.9931,
           "error": null
         },
         "158905": {
           "status": "ok",
           "source": "szse_pcf_txt",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 44,
-          "navPerShare": 1.0029,
+          "navPerShare": 1.0014,
           "error": null
         },
         "158906": {
           "status": "ok",
           "source": "szse_pcf_txt",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 86,
-          "navPerShare": 1.0039,
+          "navPerShare": 1.0047,
           "error": null
         },
         "158907": {
           "status": "ok",
           "source": "szse_pcf_txt",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 58,
-          "navPerShare": 1.023,
+          "navPerShare": 1.0216,
           "error": null
         },
         "158908": {
           "status": "ok",
           "source": "szse_pcf_txt",
-          "tradingDay": "2026-12-21",
-          "componentCount": 284,
-          "navPerShare": 0.9987,
+          "tradingDay": "2026-12-22",
+          "componentCount": 248,
+          "navPerShare": 0.9996,
           "error": null
         },
         "158909": {
           "status": "ok",
           "source": "szse_pcf_txt",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 102,
           "navPerShare": 0.9892,
           "error": null
@@ -4497,112 +4497,112 @@
         "581000": {
           "status": "ok",
           "source": "sse_pcf",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 55,
-          "navPerShare": 0.9865,
+          "navPerShare": 0.9855,
           "error": null
         },
         "581010": {
           "status": "ok",
           "source": "sse_pcf",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 473,
-          "navPerShare": 1.0047,
+          "navPerShare": 1.0035,
           "error": null
         },
         "581020": {
           "status": "ok",
           "source": "sse_pcf",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 52,
-          "navPerShare": 1.0074,
+          "navPerShare": 1.0069,
           "error": null
         },
         "581030": {
           "status": "ok",
           "source": "sse_pcf",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 45,
-          "navPerShare": 1.0172,
+          "navPerShare": 1.0184,
           "error": null
         },
         "581050": {
           "status": "ok",
           "source": "sse_pcf",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 56,
-          "navPerShare": 0.9903,
+          "navPerShare": 0.9855,
           "error": null
         },
         "581060": {
           "status": "ok",
           "source": "sse_pcf",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 35,
-          "navPerShare": 1.0607,
+          "navPerShare": 1.0566,
           "error": null
         },
         "581070": {
           "status": "ok",
           "source": "sse_pcf",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 68,
-          "navPerShare": 1.0172,
+          "navPerShare": 1.012,
           "error": null
         },
         "581080": {
           "status": "ok",
           "source": "sse_pcf",
-          "tradingDay": "2026-12-21",
-          "componentCount": 252,
-          "navPerShare": 1.0107,
+          "tradingDay": "2026-12-22",
+          "componentCount": 244,
+          "navPerShare": 1.0177,
           "error": null
         },
         "581090": {
           "status": "ok",
           "source": "sse_pcf",
-          "tradingDay": "2026-12-21",
+          "tradingDay": "2026-12-22",
           "componentCount": 35,
-          "navPerShare": 1.002,
+          "navPerShare": 0.9968,
           "error": null
         }
       },
       "shares": {
         "581000": {
-          "shares10k": 172401.75,
-          "date": "2026-12-21"
+          "shares10k": 174201.75,
+          "date": "2026-12-22"
         },
         "581010": {
-          "shares10k": 144004.62,
-          "date": "2026-12-21"
+          "shares10k": 145004.62,
+          "date": "2026-12-22"
         },
         "581020": {
-          "shares10k": 99210.1,
-          "date": "2026-12-21"
+          "shares10k": 97410.1,
+          "date": "2026-12-22"
         },
         "581030": {
-          "shares10k": 97004.07,
-          "date": "2026-12-21"
+          "shares10k": 95604.07,
+          "date": "2026-12-22"
         },
         "581050": {
-          "shares10k": 153601.13,
-          "date": "2026-12-21"
+          "shares10k": 151801.13,
+          "date": "2026-12-22"
         },
         "581060": {
-          "shares10k": 82110.39,
-          "date": "2026-12-21"
+          "shares10k": 80910.39,
+          "date": "2026-12-22"
         },
         "581070": {
           "shares10k": 125408.89,
-          "date": "2026-12-21"
+          "date": "2026-12-22"
         },
         "581080": {
-          "shares10k": 98203.36,
-          "date": "2026-12-21"
+          "shares10k": 97003.36,
+          "date": "2026-12-22"
         },
         "581090": {
-          "shares10k": 92603.4,
-          "date": "2026-12-21"
+          "shares10k": 91403.4,
+          "date": "2026-12-22"
         }
       }
     }

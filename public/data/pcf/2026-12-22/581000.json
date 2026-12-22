@@ -3,148 +3,148 @@
   "etf": "581000",
   "name": "摩根大盘成长主动ETF",
   "source": "sse_pcf",
-  "tradingDay": "2026-12-21",
-  "navPerCU": 2959462.84,
-  "navPerShare": 0.9865,
+  "tradingDay": "2026-12-22",
+  "navPerCU": 2956626.2,
+  "navPerShare": 0.9855,
   "componentCount": 55,
   "top": [
     {
       "code": "002384",
       "name": "东山精密",
-      "weightPct": 6.3595,
+      "weightPct": 6.3486,
       "quantity": 2400,
       "flag": "1"
     },
     {
       "code": "300308",
       "name": "中际旭创",
-      "weightPct": 6.1092,
+      "weightPct": 6.0282,
       "quantity": 400,
       "flag": "1"
     },
     {
       "code": "300014",
       "name": "亿纬锂能",
-      "weightPct": 5.6554,
+      "weightPct": 5.8327,
       "quantity": 4200,
       "flag": "1"
     },
     {
       "code": "002812",
       "name": "恩捷股份",
-      "weightPct": 3.3233,
+      "weightPct": 3.3987,
       "quantity": 2400,
-      "flag": "1"
-    },
-    {
-      "code": "002463",
-      "name": "沪电股份",
-      "weightPct": 3.3107,
-      "quantity": 1200,
-      "flag": "1"
-    },
-    {
-      "code": "002594",
-      "name": "比亚迪",
-      "weightPct": 3.2704,
-      "quantity": 1300,
-      "flag": "1"
-    },
-    {
-      "code": "300476",
-      "name": "胜宏科技",
-      "weightPct": 3.0621,
-      "quantity": 700,
       "flag": "1"
     },
     {
       "code": "300502",
       "name": "新易盛",
-      "weightPct": 2.6693,
-      "quantity": 400,
+      "weightPct": 3.3061,
+      "quantity": 500,
+      "flag": "1"
+    },
+    {
+      "code": "002594",
+      "name": "比亚迪",
+      "weightPct": 3.3056,
+      "quantity": 1300,
+      "flag": "1"
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "weightPct": 3.2737,
+      "quantity": 1200,
+      "flag": "1"
+    },
+    {
+      "code": "300476",
+      "name": "胜宏科技",
+      "weightPct": 3.0433,
+      "quantity": 700,
       "flag": "1"
     },
     {
       "code": "300750",
       "name": "宁德时代",
-      "weightPct": 2.0811,
+      "weightPct": 2.1186,
       "quantity": 300,
       "flag": "1"
     },
     {
       "code": "002371",
       "name": "北方华创",
-      "weightPct": 1.8807,
+      "weightPct": 1.8706,
       "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "002475",
+      "name": "立讯精密",
+      "weightPct": 1.8524,
+      "quantity": 1100,
       "flag": "1"
     },
     {
       "code": "300274",
       "name": "阳光电源",
-      "weightPct": 1.7898,
+      "weightPct": 1.8278,
       "quantity": 800,
       "flag": "1"
     },
     {
       "code": "000893",
       "name": "亚钾国际",
-      "weightPct": 1.5422,
+      "weightPct": 1.5266,
       "quantity": 1400,
       "flag": "1"
     },
     {
       "code": "300604",
       "name": "长川科技",
-      "weightPct": 1.4694,
+      "weightPct": 1.4266,
       "quantity": 200,
-      "flag": "1"
-    },
-    {
-      "code": "002475",
-      "name": "立讯精密",
-      "weightPct": 1.3246,
-      "quantity": 800,
       "flag": "1"
     },
     {
       "code": "300394",
       "name": "天孚通信",
-      "weightPct": 1.0205,
+      "weightPct": 1.0319,
       "quantity": 200,
       "flag": "1"
     },
     {
       "code": "300124",
       "name": "汇川技术",
-      "weightPct": 0.9566,
+      "weightPct": 0.97,
       "quantity": 500,
       "flag": "1"
     },
     {
       "code": "002602",
       "name": "世纪华通",
-      "weightPct": 0.9225,
+      "weightPct": 0.9436,
       "quantity": 2600,
-      "flag": "1"
-    },
-    {
-      "code": "000792",
-      "name": "盐湖股份",
-      "weightPct": 0.8917,
-      "quantity": 1100,
       "flag": "1"
     },
     {
       "code": "000807",
       "name": "云铝股份",
-      "weightPct": 0.8882,
+      "weightPct": 0.8869,
       "quantity": 1300,
+      "flag": "1"
+    },
+    {
+      "code": "000792",
+      "name": "盐湖股份",
+      "weightPct": 0.8832,
+      "quantity": 1100,
       "flag": "1"
     },
     {
       "code": "002916",
       "name": "深南电路",
-      "weightPct": 0.7344,
+      "weightPct": 0.7199,
       "quantity": 100,
       "flag": "1"
     }
@@ -153,6 +153,21 @@
   "changes": {
     "added": [],
     "removed": [],
-    "weightChanged": []
+    "weightChanged": [
+      {
+        "code": "300502",
+        "name": "新易盛",
+        "from": 2.7093,
+        "to": 3.3061,
+        "delta": 0.5968
+      },
+      {
+        "code": "002475",
+        "name": "立讯精密",
+        "from": 1.3111,
+        "to": 1.8524,
+        "delta": 0.5413
+      }
+    ]
   }
 }
