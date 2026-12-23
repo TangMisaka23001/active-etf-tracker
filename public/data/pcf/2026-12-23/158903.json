@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-23",
+  "etf": "158903",
+  "name": "鹏华价值臻选主动管理ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-12-23",
+  "navPerCU": 2003198.79,
+  "navPerShare": 1.0016,
+  "componentCount": 61,
+  "top": [
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "weightPct": 5.2072,
+      "quantity": 1900,
+      "flag": "允许"
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "weightPct": 4.8235,
+      "quantity": 2200,
+      "flag": "允许"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 4.2538,
+      "quantity": 900,
+      "flag": "允许"
+    },
+    {
+      "code": "600887",
+      "name": "伊利股份",
+      "weightPct": 3.03,
+      "quantity": 1800,
+      "flag": "允许"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "weightPct": 3.011,
+      "quantity": 1700,
+      "flag": "允许"
+    },
+    {
+      "code": "601328",
+      "name": "交通银行",
+      "weightPct": 2.5421,
+      "quantity": 5800,
+      "flag": "允许"
+    },
+    {
+      "code": "601166",
+      "name": "兴业银行",
+      "weightPct": 2.4898,
+      "quantity": 2500,
+      "flag": "允许"
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "weightPct": 2.4743,
+      "quantity": 6600,
+      "flag": "允许"
+    },
+    {
+      "code": "600919",
+      "name": "江苏银行",
+      "weightPct": 2.4243,
+      "quantity": 3600,
+      "flag": "允许"
+    },
+    {
+      "code": "600030",
+      "name": "中信证券",
+      "weightPct": 2.3826,
+      "quantity": 1900,
+      "flag": "允许"
+    },
+    {
+      "code": "000725",
+      "name": "京东方A",
+      "weightPct": 2.2752,
+      "quantity": 10800,
+      "flag": "允许"
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "weightPct": 1.9875,
+      "quantity": 3400,
+      "flag": "允许"
+    },
+    {
+      "code": "601601",
+      "name": "中国太保",
+      "weightPct": 1.8822,
+      "quantity": 1200,
+      "flag": "允许"
+    },
+    {
+      "code": "003816",
+      "name": "中国广核",
+      "weightPct": 1.741,
+      "quantity": 7500,
+      "flag": "允许"
+    },
+    {
+      "code": "000100",
+      "name": "TCL科技",
+      "weightPct": 1.7251,
+      "quantity": 7400,
+      "flag": "允许"
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "weightPct": 1.6188,
+      "quantity": 1100,
+      "flag": "允许"
+    },
+    {
+      "code": "601211",
+      "name": "国泰海通",
+      "weightPct": 1.583,
+      "quantity": 2100,
+      "flag": "允许"
+    },
+    {
+      "code": "600941",
+      "name": "中国移动",
+      "weightPct": 1.5819,
+      "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "601919",
+      "name": "中远海控",
+      "weightPct": 1.5598,
+      "quantity": 1700,
+      "flag": "允许"
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "weightPct": 1.5566,
+      "quantity": 600,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890320261223.txt",
+  "status": "ok",
+  "changes": {
+    "added": [
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "weightPct": 1.5566
+      }
+    ],
+    "removed": [
+      {
+        "code": "600642",
+        "name": "申能股份",
+        "weightPct": 1.5452
+      }
+    ],
+    "weightChanged": []
+  }
+}
