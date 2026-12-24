@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-24",
+  "etf": "158907",
+  "name": "国泰鑫汇均衡收益主动ETF",
+  "source": "szse_pcf_txt",
+  "tradingDay": "2026-12-24",
+  "navPerCU": 2978872.99,
+  "navPerShare": 0.993,
+  "componentCount": 57,
+  "top": [
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "weightPct": 5.1253,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "weightPct": 4.2126,
+      "quantity": 800,
+      "flag": "允许"
+    },
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "weightPct": 3.828,
+      "quantity": 2100,
+      "flag": "允许"
+    },
+    {
+      "code": "002602",
+      "name": "世纪华通",
+      "weightPct": 3.5162,
+      "quantity": 9900,
+      "flag": "允许"
+    },
+    {
+      "code": "600030",
+      "name": "中信证券",
+      "weightPct": 3.4533,
+      "quantity": 4100,
+      "flag": "允许"
+    },
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "weightPct": 3.4443,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "weightPct": 3.2348,
+      "quantity": 2200,
+      "flag": "允许"
+    },
+    {
+      "code": "600309",
+      "name": "万华化学",
+      "weightPct": 2.9183,
+      "quantity": 1300,
+      "flag": "允许"
+    },
+    {
+      "code": "601398",
+      "name": "工商银行",
+      "weightPct": 2.9049,
+      "quantity": 9800,
+      "flag": "允许"
+    },
+    {
+      "code": "002475",
+      "name": "立讯精密",
+      "weightPct": 2.7695,
+      "quantity": 1700,
+      "flag": "允许"
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "weightPct": 2.5352,
+      "quantity": 200,
+      "flag": "允许"
+    },
+    {
+      "code": "600031",
+      "name": "三一重工",
+      "weightPct": 2.4719,
+      "quantity": 4100,
+      "flag": "允许"
+    },
+    {
+      "code": "300693",
+      "name": "盛弘股份",
+      "weightPct": 2.3426,
+      "quantity": 2200,
+      "flag": "允许"
+    },
+    {
+      "code": "601688",
+      "name": "华泰证券",
+      "weightPct": 2.2398,
+      "quantity": 4000,
+      "flag": "允许"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 2.2164,
+      "quantity": 700,
+      "flag": "允许"
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "weightPct": 2.1798,
+      "quantity": 2100,
+      "flag": "允许"
+    },
+    {
+      "code": "000400",
+      "name": "许继电气",
+      "weightPct": 2.1493,
+      "quantity": 2500,
+      "flag": "允许"
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "weightPct": 2.107,
+      "quantity": 248,
+      "flag": "允许"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.0787,
+      "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "688120",
+      "name": "华海清科",
+      "weightPct": 2.0568,
+      "quantity": 289,
+      "flag": "允许"
+    }
+  ],
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890720261224.txt",
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": []
+  }
+}
