@@ -3,163 +3,173 @@
   "etf": "158903",
   "name": "鹏华价值臻选主动管理ETF",
   "source": "szse_pcf_txt",
-  "tradingDay": "2026-12-29",
-  "navPerCU": 2024178.89,
-  "navPerShare": 1.0121,
+  "tradingDay": "2026-12-30",
+  "navPerCU": 2031610.25,
+  "navPerShare": 1.0158,
   "componentCount": 61,
   "top": [
     {
       "code": "601318",
       "name": "中国平安",
-      "weightPct": 5.1936,
+      "weightPct": 5.2578,
       "quantity": 1900,
       "flag": "允许"
     },
     {
       "code": "600036",
       "name": "招商银行",
-      "weightPct": 4.8637,
+      "weightPct": 4.9044,
       "quantity": 2200,
       "flag": "允许"
     },
     {
       "code": "000333",
       "name": "美的集团",
-      "weightPct": 4.231,
+      "weightPct": 4.2178,
       "quantity": 900,
       "flag": "允许"
     },
     {
       "code": "002142",
       "name": "宁波银行",
-      "weightPct": 3.0495,
+      "weightPct": 3.0542,
       "quantity": 1700,
       "flag": "允许"
     },
     {
       "code": "600887",
       "name": "伊利股份",
-      "weightPct": 2.8639,
+      "weightPct": 2.9028,
       "quantity": 1700,
-      "flag": "允许"
-    },
-    {
-      "code": "601288",
-      "name": "农业银行",
-      "weightPct": 2.5237,
-      "quantity": 6600,
       "flag": "允许"
     },
     {
       "code": "601328",
       "name": "交通银行",
-      "weightPct": 2.5175,
+      "weightPct": 2.5756,
       "quantity": 5700,
+      "flag": "允许"
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "weightPct": 2.5632,
+      "quantity": 6600,
       "flag": "允许"
     },
     {
       "code": "601166",
       "name": "兴业银行",
-      "weightPct": 2.4874,
+      "weightPct": 2.5374,
       "quantity": 2500,
       "flag": "允许"
     },
     {
       "code": "600919",
       "name": "江苏银行",
-      "weightPct": 2.4419,
+      "weightPct": 2.4507,
       "quantity": 3600,
       "flag": "允许"
     },
     {
       "code": "600030",
       "name": "中信证券",
-      "weightPct": 2.402,
+      "weightPct": 2.3895,
       "quantity": 1900,
       "flag": "允许"
     },
     {
       "code": "000725",
       "name": "京东方A",
-      "weightPct": 2.2249,
+      "weightPct": 2.1636,
       "quantity": 10800,
       "flag": "允许"
     },
     {
       "code": "601939",
       "name": "建设银行",
-      "weightPct": 1.972,
+      "weightPct": 1.9815,
       "quantity": 3400,
       "flag": "允许"
     },
     {
       "code": "601601",
       "name": "中国太保",
-      "weightPct": 1.8959,
+      "weightPct": 1.9392,
       "quantity": 1200,
       "flag": "允许"
     },
     {
       "code": "003816",
       "name": "中国广核",
-      "weightPct": 1.7896,
+      "weightPct": 1.8052,
       "quantity": 7500,
       "flag": "允许"
     },
     {
       "code": "000100",
       "name": "TCL科技",
-      "weightPct": 1.6634,
+      "weightPct": 1.6391,
       "quantity": 7400,
-      "flag": "允许"
-    },
-    {
-      "code": "601919",
-      "name": "中远海控",
-      "weightPct": 1.5831,
-      "quantity": 1700,
-      "flag": "允许"
-    },
-    {
-      "code": "600000",
-      "name": "浦发银行",
-      "weightPct": 1.5728,
-      "quantity": 2800,
       "flag": "允许"
     },
     {
       "code": "601225",
       "name": "陕西煤业",
-      "weightPct": 1.5662,
+      "weightPct": 1.6232,
       "quantity": 1100,
       "flag": "允许"
     },
     {
-      "code": "601211",
-      "name": "国泰海通",
-      "weightPct": 1.5655,
-      "quantity": 2100,
+      "code": "600000",
+      "name": "浦发银行",
+      "weightPct": 1.6194,
+      "quantity": 2800,
+      "flag": "允许"
+    },
+    {
+      "code": "601919",
+      "name": "中远海控",
+      "weightPct": 1.6125,
+      "quantity": 1700,
       "flag": "允许"
     },
     {
       "code": "600941",
       "name": "中国移动",
-      "weightPct": 1.5553,
+      "weightPct": 1.578,
       "quantity": 300,
+      "flag": "允许"
+    },
+    {
+      "code": "601088",
+      "name": "中国神华",
+      "weightPct": 1.5602,
+      "quantity": 600,
       "flag": "允许"
     }
   ],
-  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890320261229.txt",
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890320261230.txt",
   "status": "ok",
   "changes": {
     "added": [
       {
         "code": "600000",
         "name": "浦发银行",
-        "weightPct": 1.5728
+        "weightPct": 1.6194
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "weightPct": 1.5602
       }
     ],
     "removed": [
+      {
+        "code": "601211",
+        "name": "国泰海通",
+        "weightPct": 1.567
+      },
       {
         "code": "002028",
         "name": "思源电气",

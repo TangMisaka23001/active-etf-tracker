@@ -3,173 +3,163 @@
   "etf": "158905",
   "name": "工银红利主动管理ETF",
   "source": "szse_pcf_txt",
-  "tradingDay": "2026-12-29",
-  "navPerCU": 1009531.15,
-  "navPerShare": 1.0095,
+  "tradingDay": "2026-12-30",
+  "navPerCU": 1007640.89,
+  "navPerShare": 1.0076,
   "componentCount": 44,
   "top": [
     {
       "code": "000408",
       "name": "藏格矿业",
-      "weightPct": 3.7675,
+      "weightPct": 3.8002,
       "quantity": 600,
       "flag": "允许"
     },
     {
       "code": "600406",
       "name": "国电南瑞",
-      "weightPct": 3.6997,
-      "quantity": 1500,
-      "flag": "允许"
-    },
-    {
-      "code": "600036",
-      "name": "招商银行",
-      "weightPct": 3.5462,
-      "quantity": 800,
-      "flag": "允许"
-    },
-    {
-      "code": "600803",
-      "name": "新奥股份",
-      "weightPct": 3.3535,
+      "weightPct": 3.7454,
       "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "600150",
       "name": "中国船舶",
-      "weightPct": 3.2834,
+      "weightPct": 3.4164,
       "quantity": 900,
+      "flag": "允许"
+    },
+    {
+      "code": "600803",
+      "name": "新奥股份",
+      "weightPct": 3.4149,
+      "quantity": 1500,
       "flag": "允许"
     },
     {
       "code": "600256",
       "name": "广汇能源",
-      "weightPct": 3.2015,
+      "weightPct": 3.1837,
       "quantity": 4000,
       "flag": "允许"
     },
     {
       "code": "000039",
       "name": "中集集团",
-      "weightPct": 3.0965,
+      "weightPct": 3.1737,
       "quantity": 3000,
       "flag": "允许"
     },
     {
-      "code": "000333",
-      "name": "美的集团",
-      "weightPct": 2.8278,
-      "quantity": 300,
+      "code": "600036",
+      "name": "招商银行",
+      "weightPct": 3.1463,
+      "quantity": 700,
       "flag": "允许"
     },
     {
       "code": "002352",
       "name": "顺丰控股",
-      "weightPct": 2.7363,
-      "quantity": 800,
-      "flag": "允许"
-    },
-    {
-      "code": "600066",
-      "name": "宇通客车",
-      "weightPct": 2.7149,
+      "weightPct": 2.7788,
       "quantity": 800,
       "flag": "允许"
     },
     {
       "code": "600795",
       "name": "国电电力",
-      "weightPct": 2.6795,
+      "weightPct": 2.7341,
       "quantity": 5000,
+      "flag": "允许"
+    },
+    {
+      "code": "600066",
+      "name": "宇通客车",
+      "weightPct": 2.7184,
+      "quantity": 800,
       "flag": "允许"
     },
     {
       "code": "002001",
       "name": "新和成",
-      "weightPct": 2.6012,
+      "weightPct": 2.6478,
       "quantity": 1000,
       "flag": "允许"
     },
     {
       "code": "600089",
       "name": "特变电工",
-      "weightPct": 2.5854,
+      "weightPct": 2.62,
       "quantity": 1500,
-      "flag": "允许"
-    },
-    {
-      "code": "601808",
-      "name": "中海油服",
-      "weightPct": 2.5378,
-      "quantity": 2000,
       "flag": "允许"
     },
     {
       "code": "601857",
       "name": "中国石油",
-      "weightPct": 2.5358,
+      "weightPct": 2.5843,
+      "quantity": 2000,
+      "flag": "允许"
+    },
+    {
+      "code": "601808",
+      "name": "中海油服",
+      "weightPct": 2.5624,
       "quantity": 2000,
       "flag": "允许"
     },
     {
       "code": "688411",
       "name": "海博思创",
-      "weightPct": 2.4869,
+      "weightPct": 2.4513,
       "quantity": 200,
       "flag": "允许"
     },
     {
       "code": "601877",
       "name": "正泰电器",
-      "weightPct": 2.2595,
+      "weightPct": 2.3173,
       "quantity": 1000,
       "flag": "允许"
     },
     {
       "code": "600901",
       "name": "江苏金租",
-      "weightPct": 2.2299,
+      "weightPct": 2.2341,
       "quantity": 2800,
-      "flag": "允许"
-    },
-    {
-      "code": "603939",
-      "name": "益丰药房",
-      "weightPct": 2.2196,
-      "quantity": 800,
       "flag": "允许"
     },
     {
       "code": "600019",
       "name": "宝钢股份",
-      "weightPct": 2.1146,
+      "weightPct": 2.2008,
       "quantity": 3600,
+      "flag": "允许"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "weightPct": 2.1421,
+      "quantity": 100,
+      "flag": "允许"
+    },
+    {
+      "code": "603225",
+      "name": "新凤鸣",
+      "weightPct": 2.09,
+      "quantity": 1300,
       "flag": "允许"
     }
   ],
-  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890520261229.txt",
+  "sourceUrl": "https://reportdocs.static.szse.cn/files/text/etf/ETF15890520261230.txt",
   "status": "ok",
   "changes": {
     "added": [
       {
-        "code": "000333",
-        "name": "美的集团",
-        "weightPct": 2.8278
-      },
-      {
-        "code": "603939",
-        "name": "益丰药房",
-        "weightPct": 2.2196
+        "code": "603225",
+        "name": "新凤鸣",
+        "weightPct": 2.09
       }
     ],
     "removed": [
-      {
-        "code": "300750",
-        "name": "宁德时代",
-        "weightPct": 2.0747
-      },
       {
         "code": "601766",
         "name": "中国中车",
