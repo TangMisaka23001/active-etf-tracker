@@ -72,6 +72,14 @@ import hygonMd from '../../../analysis/688041-hygon.md?raw';
 import kelunMd from '../../../analysis/002422-kelun.md?raw';
 import shekouMd from '../../../analysis/001979-shekou.md?raw';
 import huafeng_chemicalMd from '../../../analysis/002064-huafeng-chemical.md?raw';
+import jiangsu_financial_leasingMd from '../../../analysis/600901-jiangsu-financial-leasing.md?raw';
+import snibeMd from '../../../analysis/300832-snibe.md?raw';
+import ping_an_bankMd from '../../../analysis/000001-ping-an-bank.md?raw';
+import tcl_techMd from '../../../analysis/000100-tcl-tech.md?raw';
+import yanjing_beerMd from '../../../analysis/000729-yanjing-beer.md?raw';
+import sangforMd from '../../../analysis/300454-sangfor.md?raw';
+import dahuaMd from '../../../analysis/002236-dahua.md?raw';
+import zhonggu_logisticsMd from '../../../analysis/603565-zhonggu-logistics.md?raw';
 const reportByCode: Record<string, string> = {
   '000333': mideaMd,
   '300750': catlMd,
@@ -139,6 +147,14 @@ const reportByCode: Record<string, string> = {
   '002422': kelunMd,
   '001979': shekouMd,
   '002064': huafeng_chemicalMd,
+  '600901': jiangsu_financial_leasingMd,
+  '300832': snibeMd,
+  '000001': ping_an_bankMd,
+  '000100': tcl_techMd,
+  '000729': yanjing_beerMd,
+  '300454': sangforMd,
+  '002236': dahuaMd,
+  '603565': zhonggu_logisticsMd,
 };
 const fileName: Record<string, string> = {
   '000333': '000333-midea.md',
@@ -207,6 +223,14 @@ const fileName: Record<string, string> = {
   '002422': '002422-kelun.md',
   '001979': '001979-shekou.md',
   '002064': '002064-huafeng-chemical.md',
+  '600901': '600901-jiangsu-financial-leasing.md',
+  '300832': '300832-snibe.md',
+  '000001': '000001-ping-an-bank.md',
+  '000100': '000100-tcl-tech.md',
+  '000729': '000729-yanjing-beer.md',
+  '300454': '300454-sangfor.md',
+  '002236': '002236-dahua.md',
+  '603565': '603565-zhonggu-logistics.md',
 };
 
 export function getStaticPaths() {
@@ -221,14 +245,14 @@ const base = import.meta.env.BASE_URL;
 
 <Layout title={`${stock.name}（${stock.code}）· 持仓与龟龟方法分析`}>
   <p>
-    <a href={`${base}stocks`}>← 回到名单里的 67 只</a> · <a href={base}>18 只总榜</a>
+    <a href={`${base}stocks`}>← 回到名单里的 75 只</a> · <a href={base}>18 只总榜</a>
   </p>
   <h1>
     {stock.name}（{stock.code}）
   </h1>
   <p class="lede">
     {stock.fundCount} 只基金持有，合计权重 {stock.totalWeightPct.toFixed(2)}%（各基金 PCF
-    篮子占比相加，仅用于看重叠程度）。持仓来自 2026-12-01 PCF Top20 快照，是申赎篮子估算，不等同基金精确持仓。
+    篮子占比相加，仅用于看重叠程度）。持仓来自 2026-12-31 PCF Top20 快照，是申赎篮子估算，不等同基金精确持仓。
   </p>
   <p>
     经营基准：<strong>{v.op}</strong>；
@@ -291,7 +315,7 @@ const base = import.meta.env.BASE_URL;
     </div>
   )}
 
-  <h2>龟龟方法分析（V5.2.2，研究截止日 2026-11-30）</h2>
+  <h2>龟龟方法分析（V5.2.2，研究截止日 2026-12-31）</h2>
   <div class="analysis" set:html={mdToHtml(stripTitle(reportByCode[stock.code]))} />
   <p>
     完整报告原文（Markdown）：{' '}

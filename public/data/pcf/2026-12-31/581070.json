@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-31",
+  "etf": "581070",
+  "name": "平安红利景气主动管理ETF",
+  "source": "sse_pcf",
+  "tradingDay": "2026-12-31",
+  "navPerCU": 1042883.53,
+  "navPerShare": 1.0429,
+  "componentCount": 71,
+  "top": [
+    {
+      "code": "000538",
+      "name": "云南白药",
+      "weightPct": 3.3639,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "002001",
+      "name": "新和成",
+      "weightPct": 2.0466,
+      "quantity": 800,
+      "flag": "1"
+    },
+    {
+      "code": "000425",
+      "name": "徐工机械",
+      "weightPct": 2.0421,
+      "quantity": 3100,
+      "flag": "1"
+    },
+    {
+      "code": "002832",
+      "name": "比音勒芬",
+      "weightPct": 1.902,
+      "quantity": 600,
+      "flag": "1"
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "weightPct": 1.8259,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "002142",
+      "name": "宁波银行",
+      "weightPct": 1.75,
+      "quantity": 500,
+      "flag": "1"
+    },
+    {
+      "code": "002170",
+      "name": "芭田股份",
+      "weightPct": 1.7116,
+      "quantity": 1700,
+      "flag": "1"
+    },
+    {
+      "code": "000719",
+      "name": "中原传媒",
+      "weightPct": 1.5637,
+      "quantity": 1200,
+      "flag": "1"
+    },
+    {
+      "code": "002444",
+      "name": "巨星科技",
+      "weightPct": 1.2978,
+      "quantity": 500,
+      "flag": "1"
+    },
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "weightPct": 1.2921,
+      "quantity": 700,
+      "flag": "1"
+    },
+    {
+      "code": "000921",
+      "name": "海信家电",
+      "weightPct": 1.2724,
+      "quantity": 500,
+      "flag": "1"
+    },
+    {
+      "code": "002283",
+      "name": "天润工业",
+      "weightPct": 0.7151,
+      "quantity": 1100,
+      "flag": "1"
+    },
+    {
+      "code": "000988",
+      "name": "华工科技",
+      "weightPct": 0.5608,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "002293",
+      "name": "罗莱生活",
+      "weightPct": 0.4963,
+      "quantity": 400,
+      "flag": "1"
+    },
+    {
+      "code": "300811",
+      "name": "铂科新材",
+      "weightPct": 0.4932,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "300181",
+      "name": "佐力药业",
+      "weightPct": 0.3515,
+      "quantity": 300,
+      "flag": "1"
+    },
+    {
+      "code": "000951",
+      "name": "中国重汽",
+      "weightPct": 0.2168,
+      "quantity": 100,
+      "flag": "1"
+    },
+    {
+      "code": "300201",
+      "name": "海伦哲",
+      "weightPct": 0.1912,
+      "quantity": 200,
+      "flag": "1"
+    },
+    {
+      "code": "000690",
+      "name": "宝新能源",
+      "weightPct": 0.0528,
+      "quantity": 100,
+      "flag": "1"
+    }
+  ],
+  "status": "ok",
+  "changes": {
+    "added": [],
+    "removed": [],
+    "weightChanged": [
+      {
+        "code": "000951",
+        "name": "中国重汽",
+        "from": 1.2662,
+        "to": 0.2168,
+        "delta": -1.0494
+      }
+    ]
+  }
+}

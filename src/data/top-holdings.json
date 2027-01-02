@@ -1,71 +1,83 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-31",
   "stocks": [
     {
       "code": "000333",
       "name": "美的集团",
-      "fundCount": 10,
-      "totalWeightPct": 26.3,
+      "fundCount": 12,
+      "totalWeightPct": 29.53,
       "holders": [
         {
           "etfCode": "158903",
           "etfShort": "鹏华价值臻选",
           "manager": "鹏华基金",
-          "weightPct": 4.6037
+          "weightPct": 4.1162
         },
         {
           "etfCode": "581010",
           "etfShort": "汇添富均衡智选",
           "manager": "汇添富基金",
-          "weightPct": 3.8358
-        },
-        {
-          "etfCode": "158905",
-          "etfShort": "工银红利",
-          "manager": "工银瑞信基金",
-          "weightPct": 2.8095
-        },
-        {
-          "etfCode": "158901",
-          "etfShort": "富国价值优选",
-          "manager": "富国基金",
-          "weightPct": 2.7493
-        },
-        {
-          "etfCode": "158909",
-          "etfShort": "建信均衡优选",
-          "manager": "建信基金",
-          "weightPct": 2.4217
+          "weightPct": 3.779
         },
         {
           "etfCode": "158900",
           "etfShort": "南方均衡配置",
           "manager": "南方基金",
-          "weightPct": 2.2851
+          "weightPct": 2.8545
         },
         {
-          "etfCode": "581020",
-          "etfShort": "华安均衡慧选",
-          "manager": "华安基金",
-          "weightPct": 2.1585
+          "etfCode": "158905",
+          "etfShort": "工银红利",
+          "manager": "工银瑞信基金",
+          "weightPct": 2.768
         },
         {
-          "etfCode": "581070",
-          "etfShort": "平安红利景气",
-          "manager": "平安基金",
-          "weightPct": 1.8414
-        },
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.8113
+          "etfCode": "158909",
+          "etfShort": "建信均衡优选",
+          "manager": "建信基金",
+          "weightPct": 2.5131
         },
         {
           "etfCode": "158906",
           "etfShort": "华宝均衡精选",
           "manager": "华宝基金",
-          "weightPct": 1.7828
+          "weightPct": 2.2585
+        },
+        {
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 2.2136
+        },
+        {
+          "etfCode": "581020",
+          "etfShort": "华安均衡慧选",
+          "manager": "华安基金",
+          "weightPct": 2.1802
+        },
+        {
+          "etfCode": "158901",
+          "etfShort": "富国价值优选",
+          "manager": "富国基金",
+          "weightPct": 2.171
+        },
+        {
+          "etfCode": "158908",
+          "etfShort": "天弘均衡量化",
+          "manager": "天弘基金",
+          "weightPct": 1.9187
+        },
+        {
+          "etfCode": "581070",
+          "etfShort": "平安红利景气",
+          "manager": "平安基金",
+          "weightPct": 1.8259
+        },
+        {
+          "etfCode": "581080",
+          "etfShort": "招商价值智选",
+          "manager": "招商基金",
+          "weightPct": 0.9312
         }
       ],
       "turtleTurtle": null
@@ -73,56 +85,50 @@
     {
       "code": "300750",
       "name": "宁德时代",
-      "fundCount": 8,
-      "totalWeightPct": 17.01,
+      "fundCount": 7,
+      "totalWeightPct": 13.31,
       "holders": [
+        {
+          "etfCode": "581000",
+          "etfShort": "摩根大盘成长",
+          "manager": "摩根基金",
+          "weightPct": 3.1345
+        },
         {
           "etfCode": "581050",
           "etfShort": "易方达品质均衡",
           "manager": "易方达基金",
-          "weightPct": 3.3001
+          "weightPct": 2.1804
         },
         {
           "etfCode": "158907",
           "etfShort": "国泰鑫汇均衡",
           "manager": "国泰基金",
-          "weightPct": 2.7519
-        },
-        {
-          "etfCode": "158905",
-          "etfShort": "工银红利",
-          "manager": "工银瑞信基金",
-          "weightPct": 2.2133
+          "weightPct": 2.1647
         },
         {
           "etfCode": "581030",
           "etfShort": "华夏质量甄选",
           "manager": "华夏基金",
-          "weightPct": 2.2069
+          "weightPct": 2.1018
         },
         {
           "etfCode": "158908",
           "etfShort": "天弘均衡量化",
           "manager": "天弘基金",
-          "weightPct": 2.1404
-        },
-        {
-          "etfCode": "581000",
-          "etfShort": "摩根大盘成长",
-          "manager": "摩根基金",
-          "weightPct": 2.0919
+          "weightPct": 1.4594
         },
         {
           "etfCode": "158901",
           "etfShort": "富国价值优选",
           "manager": "富国基金",
-          "weightPct": 1.4439
+          "weightPct": 1.4154
         },
         {
           "etfCode": "581010",
           "etfShort": "汇添富均衡智选",
           "manager": "汇添富基金",
-          "weightPct": 0.8634
+          "weightPct": 0.8567
         }
       ],
       "turtleTurtle": {
@@ -134,138 +140,173 @@
     {
       "code": "300308",
       "name": "中际旭创",
-      "fundCount": 7,
-      "totalWeightPct": 22.43,
+      "fundCount": 6,
+      "totalWeightPct": 15.47,
       "holders": [
         {
           "etfCode": "581000",
           "etfShort": "摩根大盘成长",
           "manager": "摩根基金",
-          "weightPct": 6.7843
-        },
-        {
-          "etfCode": "158909",
-          "etfShort": "建信均衡优选",
-          "manager": "建信基金",
-          "weightPct": 3.4803
-        },
-        {
-          "etfCode": "158907",
-          "etfShort": "国泰鑫汇均衡",
-          "manager": "国泰基金",
-          "weightPct": 3.3468
-        },
-        {
-          "etfCode": "581060",
-          "etfShort": "永赢景气均衡",
-          "manager": "永赢基金",
-          "weightPct": 3.2744
-        },
-        {
-          "etfCode": "581010",
-          "etfShort": "汇添富均衡智选",
-          "manager": "汇添富基金",
-          "weightPct": 2.1
-        },
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.7353
+          "weightPct": 5.3476
         },
         {
           "etfCode": "158906",
           "etfShort": "华宝均衡精选",
           "manager": "华宝基金",
-          "weightPct": 1.7081
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "000338",
-      "name": "潍柴动力",
-      "fundCount": 6,
-      "totalWeightPct": 11.69,
-      "holders": [
-        {
-          "etfCode": "581080",
-          "etfShort": "招商价值智选",
-          "manager": "招商基金",
-          "weightPct": 3.8922
-        },
-        {
-          "etfCode": "581030",
-          "etfShort": "华夏质量甄选",
-          "manager": "华夏基金",
-          "weightPct": 2.6683
-        },
-        {
-          "etfCode": "158903",
-          "etfShort": "鹏华价值臻选",
-          "manager": "鹏华基金",
-          "weightPct": 1.5179
-        },
-        {
-          "etfCode": "581070",
-          "etfShort": "平安红利景气",
-          "manager": "平安基金",
-          "weightPct": 1.4166
-        },
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.1944
-        },
-        {
-          "etfCode": "581060",
-          "etfShort": "永赢景气均衡",
-          "manager": "永赢基金",
-          "weightPct": 1.0017
-        }
-      ],
-      "turtleTurtle": {
-        "companyUrl": "https://turtle-turtle.com/companies/000338-sz/",
-        "reportCount": 3,
-        "v522ReportUrl": null
-      }
-    },
-    {
-      "code": "600036",
-      "name": "招商银行",
-      "fundCount": 5,
-      "totalWeightPct": 15.06,
-      "holders": [
-        {
-          "etfCode": "158903",
-          "etfShort": "鹏华价值臻选",
-          "manager": "鹏华基金",
-          "weightPct": 4.3849
-        },
-        {
-          "etfCode": "158905",
-          "etfShort": "工银红利",
-          "manager": "工银瑞信基金",
-          "weightPct": 3.3981
+          "weightPct": 2.501
         },
         {
           "etfCode": "158907",
           "etfShort": "国泰鑫汇均衡",
           "manager": "国泰基金",
-          "weightPct": 3.3008
+          "weightPct": 2.4512
+        },
+        {
+          "etfCode": "581050",
+          "etfShort": "易方达品质均衡",
+          "manager": "易方达基金",
+          "weightPct": 1.8599
+        },
+        {
+          "etfCode": "158900",
+          "etfShort": "南方均衡配置",
+          "manager": "南方基金",
+          "weightPct": 1.8439
+        },
+        {
+          "etfCode": "581010",
+          "etfShort": "汇添富均衡智选",
+          "manager": "汇添富基金",
+          "weightPct": 1.4616
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "fundCount": 6,
+      "totalWeightPct": 13.84,
+      "holders": [
+        {
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 3.4848
+        },
+        {
+          "etfCode": "581060",
+          "etfShort": "永赢景气均衡",
+          "manager": "永赢基金",
+          "weightPct": 3.2378
+        },
+        {
+          "etfCode": "581000",
+          "etfShort": "摩根大盘成长",
+          "manager": "摩根基金",
+          "weightPct": 1.8431
+        },
+        {
+          "etfCode": "158906",
+          "etfShort": "华宝均衡精选",
+          "manager": "华宝基金",
+          "weightPct": 1.7777
         },
         {
           "etfCode": "158908",
           "etfShort": "天弘均衡量化",
           "manager": "天弘基金",
-          "weightPct": 2.4645
+          "weightPct": 1.762
         },
         {
           "etfCode": "158909",
           "etfShort": "建信均衡优选",
           "manager": "建信基金",
-          "weightPct": 1.5103
+          "weightPct": 1.7309
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "fundCount": 6,
+      "totalWeightPct": 11.92,
+      "holders": [
+        {
+          "etfCode": "581000",
+          "etfShort": "摩根大盘成长",
+          "manager": "摩根基金",
+          "weightPct": 4.5136
+        },
+        {
+          "etfCode": "158906",
+          "etfShort": "华宝均衡精选",
+          "manager": "华宝基金",
+          "weightPct": 2.1075
+        },
+        {
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 2.0656
+        },
+        {
+          "etfCode": "581050",
+          "etfShort": "易方达品质均衡",
+          "manager": "易方达基金",
+          "weightPct": 1.5699
+        },
+        {
+          "etfCode": "158908",
+          "etfShort": "天弘均衡量化",
+          "manager": "天弘基金",
+          "weightPct": 1.0444
+        },
+        {
+          "etfCode": "581010",
+          "etfShort": "汇添富均衡智选",
+          "manager": "汇添富基金",
+          "weightPct": 0.6168
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "fundCount": 5,
+      "totalWeightPct": 15.86,
+      "holders": [
+        {
+          "etfCode": "158903",
+          "etfShort": "鹏华价值臻选",
+          "manager": "鹏华基金",
+          "weightPct": 4.7947
+        },
+        {
+          "etfCode": "158905",
+          "etfShort": "工银红利",
+          "manager": "工银瑞信基金",
+          "weightPct": 3.5174
+        },
+        {
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 3.3151
+        },
+        {
+          "etfCode": "158908",
+          "etfShort": "天弘均衡量化",
+          "manager": "天弘基金",
+          "weightPct": 2.5906
+        },
+        {
+          "etfCode": "158909",
+          "etfShort": "建信均衡优选",
+          "manager": "建信基金",
+          "weightPct": 1.6466
         }
       ],
       "turtleTurtle": null
@@ -274,115 +315,37 @@
       "code": "600030",
       "name": "中信证券",
       "fundCount": 5,
-      "totalWeightPct": 12.38,
+      "totalWeightPct": 12.01,
       "holders": [
         {
           "etfCode": "158907",
           "etfShort": "国泰鑫汇均衡",
           "manager": "国泰基金",
-          "weightPct": 3.388
+          "weightPct": 3.5402
         },
         {
           "etfCode": "158906",
           "etfShort": "华宝均衡精选",
           "manager": "华宝基金",
-          "weightPct": 3.0365
+          "weightPct": 2.643
         },
         {
           "etfCode": "158903",
           "etfShort": "鹏华价值臻选",
           "manager": "鹏华基金",
-          "weightPct": 2.3523
+          "weightPct": 2.3728
         },
         {
           "etfCode": "158909",
           "etfShort": "建信均衡优选",
           "manager": "建信基金",
-          "weightPct": 1.9764
+          "weightPct": 1.9728
         },
         {
           "etfCode": "158908",
           "etfShort": "天弘均衡量化",
           "manager": "天弘基金",
-          "weightPct": 1.6282
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "300502",
-      "name": "新易盛",
-      "fundCount": 5,
-      "totalWeightPct": 10.91,
-      "holders": [
-        {
-          "etfCode": "158907",
-          "etfShort": "国泰鑫汇均衡",
-          "manager": "国泰基金",
-          "weightPct": 3.7795
-        },
-        {
-          "etfCode": "158906",
-          "etfShort": "华宝均衡精选",
-          "manager": "华宝基金",
-          "weightPct": 2.3147
-        },
-        {
-          "etfCode": "581000",
-          "etfShort": "摩根大盘成长",
-          "manager": "摩根基金",
-          "weightPct": 2.2985
-        },
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.5678
-        },
-        {
-          "etfCode": "581010",
-          "etfShort": "汇添富均衡智选",
-          "manager": "汇添富基金",
-          "weightPct": 0.9486
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "601288",
-      "name": "农业银行",
-      "fundCount": 5,
-      "totalWeightPct": 9.92,
-      "holders": [
-        {
-          "etfCode": "158903",
-          "etfShort": "鹏华价值臻选",
-          "manager": "鹏华基金",
-          "weightPct": 2.868
-        },
-        {
-          "etfCode": "158900",
-          "etfShort": "南方均衡配置",
-          "manager": "南方基金",
-          "weightPct": 2.1259
-        },
-        {
-          "etfCode": "158901",
-          "etfShort": "富国价值优选",
-          "manager": "富国基金",
-          "weightPct": 2.0299
-        },
-        {
-          "etfCode": "158902",
-          "etfShort": "大成红利智选",
-          "manager": "大成基金",
-          "weightPct": 1.7198
-        },
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.1785
+          "weightPct": 1.4844
         }
       ],
       "turtleTurtle": null
@@ -391,37 +354,37 @@
       "code": "600887",
       "name": "伊利股份",
       "fundCount": 5,
-      "totalWeightPct": 7.52,
+      "totalWeightPct": 9.49,
       "holders": [
         {
           "etfCode": "158903",
           "etfShort": "鹏华价值臻选",
           "manager": "鹏华基金",
-          "weightPct": 1.9358
+          "weightPct": 2.8657
         },
         {
           "etfCode": "158909",
           "etfShort": "建信均衡优选",
           "manager": "建信基金",
-          "weightPct": 1.485
-        },
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.4809
+          "weightPct": 1.9683
         },
         {
           "etfCode": "158900",
           "etfShort": "南方均衡配置",
           "manager": "南方基金",
-          "weightPct": 1.4413
+          "weightPct": 1.7535
+        },
+        {
+          "etfCode": "158908",
+          "etfShort": "天弘均衡量化",
+          "manager": "天弘基金",
+          "weightPct": 1.5323
         },
         {
           "etfCode": "158901",
           "etfShort": "富国价值优选",
           "manager": "富国基金",
-          "weightPct": 1.1774
+          "weightPct": 1.3717
         }
       ],
       "turtleTurtle": {
@@ -431,34 +394,67 @@
       }
     },
     {
-      "code": "601318",
-      "name": "中国平安",
+      "code": "600519",
+      "name": "贵州茅台",
       "fundCount": 4,
-      "totalWeightPct": 13.34,
+      "totalWeightPct": 21.2,
       "holders": [
         {
-          "etfCode": "158903",
-          "etfShort": "鹏华价值臻选",
-          "manager": "鹏华基金",
-          "weightPct": 4.7171
-        },
-        {
-          "etfCode": "158907",
-          "etfShort": "国泰鑫汇均衡",
-          "manager": "国泰基金",
-          "weightPct": 3.6846
+          "etfCode": "158906",
+          "etfShort": "华宝均衡精选",
+          "manager": "华宝基金",
+          "weightPct": 5.3751
         },
         {
           "etfCode": "158908",
           "etfShort": "天弘均衡量化",
           "manager": "天弘基金",
-          "weightPct": 2.7293
+          "weightPct": 5.3276
+        },
+        {
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 5.2681
+        },
+        {
+          "etfCode": "158909",
+          "etfShort": "建信均衡优选",
+          "manager": "建信基金",
+          "weightPct": 5.2333
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "fundCount": 4,
+      "totalWeightPct": 13.89,
+      "holders": [
+        {
+          "etfCode": "158903",
+          "etfShort": "鹏华价值臻选",
+          "manager": "鹏华基金",
+          "weightPct": 4.9559
+        },
+        {
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 3.9977
+        },
+        {
+          "etfCode": "158908",
+          "etfShort": "天弘均衡量化",
+          "manager": "天弘基金",
+          "weightPct": 2.6952
         },
         {
           "etfCode": "158901",
           "etfShort": "富国价值优选",
           "manager": "富国基金",
-          "weightPct": 2.2094
+          "weightPct": 2.2404
         }
       ],
       "turtleTurtle": {
@@ -468,67 +464,34 @@
       }
     },
     {
-      "code": "002371",
-      "name": "北方华创",
-      "fundCount": 4,
-      "totalWeightPct": 11.03,
-      "holders": [
-        {
-          "etfCode": "581000",
-          "etfShort": "摩根大盘成长",
-          "manager": "摩根基金",
-          "weightPct": 3.6977
-        },
-        {
-          "etfCode": "581060",
-          "etfShort": "永赢景气均衡",
-          "manager": "永赢基金",
-          "weightPct": 3.5693
-        },
-        {
-          "etfCode": "158909",
-          "etfShort": "建信均衡优选",
-          "manager": "建信基金",
-          "weightPct": 1.8969
-        },
-        {
-          "etfCode": "158906",
-          "etfShort": "华宝均衡精选",
-          "manager": "华宝基金",
-          "weightPct": 1.8619
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
       "code": "601398",
       "name": "工商银行",
       "fundCount": 4,
-      "totalWeightPct": 9.21,
+      "totalWeightPct": 9.68,
       "holders": [
         {
           "etfCode": "158907",
           "etfShort": "国泰鑫汇均衡",
           "manager": "国泰基金",
-          "weightPct": 2.7733
+          "weightPct": 2.9304
         },
         {
           "etfCode": "158901",
           "etfShort": "富国价值优选",
           "manager": "富国基金",
-          "weightPct": 2.6727
+          "weightPct": 2.7274
         },
         {
           "etfCode": "158900",
           "etfShort": "南方均衡配置",
           "manager": "南方基金",
-          "weightPct": 2.0881
+          "weightPct": 2.2944
         },
         {
           "etfCode": "158909",
           "etfShort": "建信均衡优选",
           "manager": "建信基金",
-          "weightPct": 1.6774
+          "weightPct": 1.7229
         }
       ],
       "turtleTurtle": null
@@ -537,358 +500,258 @@
       "code": "601166",
       "name": "兴业银行",
       "fundCount": 4,
-      "totalWeightPct": 8.49,
+      "totalWeightPct": 8.19,
       "holders": [
-        {
-          "etfCode": "158903",
-          "etfShort": "鹏华价值臻选",
-          "manager": "鹏华基金",
-          "weightPct": 2.7262
-        },
         {
           "etfCode": "158901",
           "etfShort": "富国价值优选",
           "manager": "富国基金",
-          "weightPct": 2.5196
+          "weightPct": 2.797
+        },
+        {
+          "etfCode": "158903",
+          "etfShort": "鹏华价值臻选",
+          "manager": "鹏华基金",
+          "weightPct": 2.4552
         },
         {
           "etfCode": "158900",
           "etfShort": "南方均衡配置",
           "manager": "南方基金",
-          "weightPct": 1.6432
+          "weightPct": 1.6345
         },
         {
           "etfCode": "158908",
           "etfShort": "天弘均衡量化",
           "manager": "天弘基金",
-          "weightPct": 1.5961
+          "weightPct": 1.3047
         }
       ],
       "turtleTurtle": null
     },
     {
-      "code": "600919",
-      "name": "江苏银行",
+      "code": "600900",
+      "name": "长江电力",
       "fundCount": 4,
-      "totalWeightPct": 7.99,
+      "totalWeightPct": 8.07,
       "holders": [
-        {
-          "etfCode": "158901",
-          "etfShort": "富国价值优选",
-          "manager": "富国基金",
-          "weightPct": 2.5037
-        },
-        {
-          "etfCode": "158903",
-          "etfShort": "鹏华价值臻选",
-          "manager": "鹏华基金",
-          "weightPct": 1.954
-        },
-        {
-          "etfCode": "158902",
-          "etfShort": "大成红利智选",
-          "manager": "大成基金",
-          "weightPct": 1.7907
-        },
         {
           "etfCode": "158900",
           "etfShort": "南方均衡配置",
           "manager": "南方基金",
-          "weightPct": 1.7391
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "002714",
-      "name": "牧原股份",
-      "fundCount": 4,
-      "totalWeightPct": 6.32,
-      "holders": [
+          "weightPct": 2.2058
+        },
         {
-          "etfCode": "581030",
-          "etfShort": "华夏质量甄选",
-          "manager": "华夏基金",
-          "weightPct": 2.3422
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 2.1992
         },
         {
           "etfCode": "158909",
           "etfShort": "建信均衡优选",
           "manager": "建信基金",
-          "weightPct": 1.9327
+          "weightPct": 2.1847
+        },
+        {
+          "etfCode": "158908",
+          "etfShort": "天弘均衡量化",
+          "manager": "天弘基金",
+          "weightPct": 1.4827
+        }
+      ],
+      "turtleTurtle": {
+        "companyUrl": "https://turtle-turtle.com/companies/600900-sh/",
+        "reportCount": 1,
+        "v522ReportUrl": "https://turtle-turtle.com/reports/company-600900-sh-v522-zcode/"
+      }
+    },
+    {
+      "code": "002602",
+      "name": "世纪华通",
+      "fundCount": 4,
+      "totalWeightPct": 7.6,
+      "holders": [
+        {
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 3.4792
+        },
+        {
+          "etfCode": "158906",
+          "etfShort": "华宝均衡精选",
+          "manager": "华宝基金",
+          "weightPct": 1.6853
+        },
+        {
+          "etfCode": "581060",
+          "etfShort": "永赢景气均衡",
+          "manager": "永赢基金",
+          "weightPct": 1.4564
         },
         {
           "etfCode": "581000",
           "etfShort": "摩根大盘成长",
           "manager": "摩根基金",
-          "weightPct": 1.211
+          "weightPct": 0.9798
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "601225",
+      "name": "陕西煤业",
+      "fundCount": 4,
+      "totalWeightPct": 6.85,
+      "holders": [
+        {
+          "etfCode": "158900",
+          "etfShort": "南方均衡配置",
+          "manager": "南方基金",
+          "weightPct": 2.2792
         },
         {
-          "etfCode": "581010",
-          "etfShort": "汇添富均衡智选",
-          "manager": "汇添富基金",
-          "weightPct": 0.833
+          "etfCode": "158902",
+          "etfShort": "大成红利智选",
+          "manager": "大成基金",
+          "weightPct": 1.78
+        },
+        {
+          "etfCode": "158903",
+          "etfShort": "鹏华价值臻选",
+          "manager": "鹏华基金",
+          "weightPct": 1.6068
+        },
+        {
+          "etfCode": "158901",
+          "etfShort": "富国价值优选",
+          "manager": "富国基金",
+          "weightPct": 1.1886
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "fundCount": 4,
+      "totalWeightPct": 6.48,
+      "holders": [
+        {
+          "etfCode": "581030",
+          "etfShort": "华夏质量甄选",
+          "manager": "华夏基金",
+          "weightPct": 2.5305
+        },
+        {
+          "etfCode": "158906",
+          "etfShort": "华宝均衡精选",
+          "manager": "华宝基金",
+          "weightPct": 1.7389
+        },
+        {
+          "etfCode": "581070",
+          "etfShort": "平安红利景气",
+          "manager": "平安基金",
+          "weightPct": 1.2921
+        },
+        {
+          "etfCode": "581060",
+          "etfShort": "永赢景气均衡",
+          "manager": "永赢基金",
+          "weightPct": 0.9208
         }
       ],
       "turtleTurtle": {
-        "companyUrl": "https://turtle-turtle.com/companies/002714-sz/",
-        "reportCount": 1,
-        "v522ReportUrl": "https://turtle-turtle.com/reports/company-002714-sz-v522-zcode/"
+        "companyUrl": "https://turtle-turtle.com/companies/000338-sz/",
+        "reportCount": 3,
+        "v522ReportUrl": null
       }
     },
     {
       "code": "300760",
       "name": "迈瑞医疗",
       "fundCount": 4,
-      "totalWeightPct": 5.41,
+      "totalWeightPct": 4.9,
       "holders": [
-        {
-          "etfCode": "581030",
-          "etfShort": "华夏质量甄选",
-          "manager": "华夏基金",
-          "weightPct": 2.7006
-        },
         {
           "etfCode": "581020",
           "etfShort": "华安均衡慧选",
           "manager": "华安基金",
-          "weightPct": 1.189
+          "weightPct": 1.8182
         },
         {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.1641
+          "etfCode": "581030",
+          "etfShort": "华夏质量甄选",
+          "manager": "华夏基金",
+          "weightPct": 1.804
+        },
+        {
+          "etfCode": "581080",
+          "etfShort": "招商价值智选",
+          "manager": "招商基金",
+          "weightPct": 0.9061
         },
         {
           "etfCode": "581010",
           "etfShort": "汇添富均衡智选",
           "manager": "汇添富基金",
-          "weightPct": 0.3522
+          "weightPct": 0.3677
         }
       ],
       "turtleTurtle": null
     },
     {
-      "code": "600519",
-      "name": "贵州茅台",
+      "code": "601288",
+      "name": "农业银行",
       "fundCount": 3,
-      "totalWeightPct": 14.09,
-      "holders": [
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 4.7786
-        },
-        {
-          "etfCode": "158906",
-          "etfShort": "华宝均衡精选",
-          "manager": "华宝基金",
-          "weightPct": 4.7036
-        },
-        {
-          "etfCode": "158907",
-          "etfShort": "国泰鑫汇均衡",
-          "manager": "国泰基金",
-          "weightPct": 4.6081
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "603259",
-      "name": "药明康德",
-      "fundCount": 3,
-      "totalWeightPct": 7.35,
-      "holders": [
-        {
-          "etfCode": "158907",
-          "etfShort": "国泰鑫汇均衡",
-          "manager": "国泰基金",
-          "weightPct": 3.8613
-        },
-        {
-          "etfCode": "158906",
-          "etfShort": "华宝均衡精选",
-          "manager": "华宝基金",
-          "weightPct": 1.9707
-        },
-        {
-          "etfCode": "158900",
-          "etfShort": "南方均衡配置",
-          "manager": "南方基金",
-          "weightPct": 1.5155
-        }
-      ],
-      "turtleTurtle": {
-        "companyUrl": "https://turtle-turtle.com/companies/603259-sh/",
-        "reportCount": 3,
-        "v522ReportUrl": "https://turtle-turtle.com/reports/company-603259-sh-v522-zcode/"
-      }
-    },
-    {
-      "code": "002463",
-      "name": "沪电股份",
-      "fundCount": 3,
-      "totalWeightPct": 7.03,
-      "holders": [
-        {
-          "etfCode": "581000",
-          "etfShort": "摩根大盘成长",
-          "manager": "摩根基金",
-          "weightPct": 3.362
-        },
-        {
-          "etfCode": "158907",
-          "etfShort": "国泰鑫汇均衡",
-          "manager": "国泰基金",
-          "weightPct": 2.4124
-        },
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.2508
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "601939",
-      "name": "建设银行",
-      "fundCount": 3,
-      "totalWeightPct": 6.74,
+      "totalWeightPct": 7.04,
       "holders": [
         {
           "etfCode": "158903",
           "etfShort": "鹏华价值臻选",
           "manager": "鹏华基金",
-          "weightPct": 3.4949
+          "weightPct": 2.4759
         },
         {
           "etfCode": "158900",
           "etfShort": "南方均衡配置",
           "manager": "南方基金",
-          "weightPct": 2.0695
+          "weightPct": 2.3804
         },
         {
           "etfCode": "158901",
           "etfShort": "富国价值优选",
           "manager": "富国基金",
-          "weightPct": 1.1798
+          "weightPct": 2.1877
         }
       ],
       "turtleTurtle": null
-    },
-    {
-      "code": "002602",
-      "name": "世纪华通",
-      "fundCount": 3,
-      "totalWeightPct": 6.73,
-      "holders": [
-        {
-          "etfCode": "158907",
-          "etfShort": "国泰鑫汇均衡",
-          "manager": "国泰基金",
-          "weightPct": 3.2631
-        },
-        {
-          "etfCode": "158906",
-          "etfShort": "华宝均衡精选",
-          "manager": "华宝基金",
-          "weightPct": 2.5512
-        },
-        {
-          "etfCode": "581000",
-          "etfShort": "摩根大盘成长",
-          "manager": "摩根基金",
-          "weightPct": 0.9148
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "601988",
-      "name": "中国银行",
-      "fundCount": 3,
-      "totalWeightPct": 6.57,
-      "holders": [
-        {
-          "etfCode": "158901",
-          "etfShort": "富国价值优选",
-          "manager": "富国基金",
-          "weightPct": 2.4054
-        },
-        {
-          "etfCode": "158900",
-          "etfShort": "南方均衡配置",
-          "manager": "南方基金",
-          "weightPct": 2.0873
-        },
-        {
-          "etfCode": "158902",
-          "etfShort": "大成红利智选",
-          "manager": "大成基金",
-          "weightPct": 2.075
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "002415",
-      "name": "海康威视",
-      "fundCount": 3,
-      "totalWeightPct": 6.55,
-      "holders": [
-        {
-          "etfCode": "581080",
-          "etfShort": "招商价值智选",
-          "manager": "招商基金",
-          "weightPct": 3.103
-        },
-        {
-          "etfCode": "581030",
-          "etfShort": "华夏质量甄选",
-          "manager": "华夏基金",
-          "weightPct": 2.4182
-        },
-        {
-          "etfCode": "581020",
-          "etfShort": "华安均衡慧选",
-          "manager": "华安基金",
-          "weightPct": 1.0267
-        }
-      ],
-      "turtleTurtle": {
-        "companyUrl": "https://turtle-turtle.com/companies/002415-sz/",
-        "reportCount": 5,
-        "v522ReportUrl": "https://turtle-turtle.com/reports/company-002415-sz-v522-zcode/"
-      }
     },
     {
       "code": "000651",
       "name": "格力电器",
       "fundCount": 3,
-      "totalWeightPct": 6.44,
+      "totalWeightPct": 6.86,
       "holders": [
         {
           "etfCode": "158901",
           "etfShort": "富国价值优选",
           "manager": "富国基金",
-          "weightPct": 2.9036
+          "weightPct": 3.4991
         },
         {
           "etfCode": "158902",
           "etfShort": "大成红利智选",
           "manager": "大成基金",
-          "weightPct": 2.0331
+          "weightPct": 1.9408
         },
         {
           "etfCode": "581010",
           "etfShort": "汇添富均衡智选",
           "manager": "汇添富基金",
-          "weightPct": 1.4995
+          "weightPct": 1.4157
         }
       ],
       "turtleTurtle": {
@@ -901,25 +764,52 @@
       "code": "002142",
       "name": "宁波银行",
       "fundCount": 3,
-      "totalWeightPct": 6.15,
+      "totalWeightPct": 6.83,
       "holders": [
         {
           "etfCode": "158903",
           "etfShort": "鹏华价值臻选",
           "manager": "鹏华基金",
-          "weightPct": 2.3809
+          "weightPct": 2.9739
         },
         {
           "etfCode": "581090",
           "etfShort": "华泰柏瑞价值精选",
           "manager": "华泰柏瑞基金",
-          "weightPct": 2.0639
+          "weightPct": 2.1064
         },
         {
           "etfCode": "581070",
           "etfShort": "平安红利景气",
           "manager": "平安基金",
-          "weightPct": 1.7005
+          "weightPct": 1.75
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "601328",
+      "name": "交通银行",
+      "fundCount": 3,
+      "totalWeightPct": 6.76,
+      "holders": [
+        {
+          "etfCode": "158903",
+          "etfShort": "鹏华价值臻选",
+          "manager": "鹏华基金",
+          "weightPct": 2.4734
+        },
+        {
+          "etfCode": "158900",
+          "etfShort": "南方均衡配置",
+          "manager": "南方基金",
+          "weightPct": 2.3472
+        },
+        {
+          "etfCode": "158902",
+          "etfShort": "大成红利智选",
+          "manager": "大成基金",
+          "weightPct": 1.9389
         }
       ],
       "turtleTurtle": null
@@ -928,25 +818,25 @@
       "code": "002001",
       "name": "新和成",
       "fundCount": 3,
-      "totalWeightPct": 5.93,
+      "totalWeightPct": 6.25,
       "holders": [
         {
           "etfCode": "158905",
           "etfShort": "工银红利",
           "manager": "工银瑞信基金",
-          "weightPct": 2.5259
+          "weightPct": 2.6292
         },
         {
           "etfCode": "581070",
           "etfShort": "平安红利景气",
           "manager": "平安基金",
-          "weightPct": 1.9865
+          "weightPct": 2.0466
         },
         {
           "etfCode": "581020",
           "etfShort": "华安均衡慧选",
           "manager": "华安基金",
-          "weightPct": 1.4138
+          "weightPct": 1.571
         }
       ],
       "turtleTurtle": {
@@ -956,245 +846,28 @@
       }
     },
     {
-      "code": "000725",
-      "name": "京东方A",
-      "fundCount": 3,
-      "totalWeightPct": 5.74,
-      "holders": [
-        {
-          "etfCode": "158903",
-          "etfShort": "鹏华价值臻选",
-          "manager": "鹏华基金",
-          "weightPct": 2.0356
-        },
-        {
-          "etfCode": "158909",
-          "etfShort": "建信均衡优选",
-          "manager": "建信基金",
-          "weightPct": 1.93
-        },
-        {
-          "etfCode": "581050",
-          "etfShort": "易方达品质均衡",
-          "manager": "易方达基金",
-          "weightPct": 1.7709
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "601225",
-      "name": "陕西煤业",
-      "fundCount": 3,
-      "totalWeightPct": 5.57,
-      "holders": [
-        {
-          "etfCode": "158902",
-          "etfShort": "大成红利智选",
-          "manager": "大成基金",
-          "weightPct": 2.2072
-        },
-        {
-          "etfCode": "158903",
-          "etfShort": "鹏华价值臻选",
-          "manager": "鹏华基金",
-          "weightPct": 1.7545
-        },
-        {
-          "etfCode": "158900",
-          "etfShort": "南方均衡配置",
-          "manager": "南方基金",
-          "weightPct": 1.6077
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "600900",
-      "name": "长江电力",
-      "fundCount": 3,
-      "totalWeightPct": 5.54,
-      "holders": [
-        {
-          "etfCode": "158909",
-          "etfShort": "建信均衡优选",
-          "manager": "建信基金",
-          "weightPct": 2.1307
-        },
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.7201
-        },
-        {
-          "etfCode": "158900",
-          "etfShort": "南方均衡配置",
-          "manager": "南方基金",
-          "weightPct": 1.685
-        }
-      ],
-      "turtleTurtle": {
-        "companyUrl": "https://turtle-turtle.com/companies/600900-sh/",
-        "reportCount": 1,
-        "v522ReportUrl": "https://turtle-turtle.com/reports/company-600900-sh-v522-zcode/"
-      }
-    },
-    {
-      "code": "601899",
-      "name": "紫金矿业",
-      "fundCount": 3,
-      "totalWeightPct": 5.26,
-      "holders": [
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 2.111
-        },
-        {
-          "etfCode": "158906",
-          "etfShort": "华宝均衡精选",
-          "manager": "华宝基金",
-          "weightPct": 1.918
-        },
-        {
-          "etfCode": "158900",
-          "etfShort": "南方均衡配置",
-          "manager": "南方基金",
-          "weightPct": 1.2292
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "300274",
-      "name": "阳光电源",
-      "fundCount": 3,
-      "totalWeightPct": 4.38,
-      "holders": [
-        {
-          "etfCode": "581030",
-          "etfShort": "华夏质量甄选",
-          "manager": "华夏基金",
-          "weightPct": 2.3532
-        },
-        {
-          "etfCode": "581020",
-          "etfShort": "华安均衡慧选",
-          "manager": "华安基金",
-          "weightPct": 1.0361
-        },
-        {
-          "etfCode": "581000",
-          "etfShort": "摩根大盘成长",
-          "manager": "摩根基金",
-          "weightPct": 0.9914
-        }
-      ],
-      "turtleTurtle": {
-        "companyUrl": "https://turtle-turtle.com/companies/300274-sz/",
-        "reportCount": 1,
-        "v522ReportUrl": "https://turtle-turtle.com/reports/company-300274-sz-v522-zcode/"
-      }
-    },
-    {
-      "code": "601998",
-      "name": "中信银行",
-      "fundCount": 3,
-      "totalWeightPct": 4.31,
-      "holders": [
-        {
-          "etfCode": "158900",
-          "etfShort": "南方均衡配置",
-          "manager": "南方基金",
-          "weightPct": 1.667
-        },
-        {
-          "etfCode": "158902",
-          "etfShort": "大成红利智选",
-          "manager": "大成基金",
-          "weightPct": 1.5257
-        },
-        {
-          "etfCode": "158901",
-          "etfShort": "富国价值优选",
-          "manager": "富国基金",
-          "weightPct": 1.1142
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "000951",
-      "name": "中国重汽",
-      "fundCount": 3,
-      "totalWeightPct": 3.9,
-      "holders": [
-        {
-          "etfCode": "581030",
-          "etfShort": "华夏质量甄选",
-          "manager": "华夏基金",
-          "weightPct": 1.7683
-        },
-        {
-          "etfCode": "581070",
-          "etfShort": "平安红利景气",
-          "manager": "平安基金",
-          "weightPct": 1.1623
-        },
-        {
-          "etfCode": "581020",
-          "etfShort": "华安均衡慧选",
-          "manager": "华安基金",
-          "weightPct": 0.9732
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "600066",
-      "name": "宇通客车",
-      "fundCount": 2,
-      "totalWeightPct": 5.06,
-      "holders": [
-        {
-          "etfCode": "158909",
-          "etfShort": "建信均衡优选",
-          "manager": "建信基金",
-          "weightPct": 2.5938
-        },
-        {
-          "etfCode": "158905",
-          "etfShort": "工银红利",
-          "manager": "工银瑞信基金",
-          "weightPct": 2.469
-        }
-      ],
-      "turtleTurtle": {
-        "companyUrl": "https://turtle-turtle.com/companies/600066-sh/",
-        "reportCount": 5,
-        "v522ReportUrl": null
-      },
-      "retained": true
-    },
-    {
       "code": "601919",
       "name": "中远海控",
-      "fundCount": 2,
-      "totalWeightPct": 5.04,
+      "fundCount": 3,
+      "totalWeightPct": 6.17,
       "holders": [
-        {
-          "etfCode": "158902",
-          "etfShort": "大成红利智选",
-          "manager": "大成基金",
-          "weightPct": 3.7402
-        },
         {
           "etfCode": "158900",
           "etfShort": "南方均衡配置",
           "manager": "南方基金",
-          "weightPct": 1.2973
+          "weightPct": 2.3208
+        },
+        {
+          "etfCode": "158902",
+          "etfShort": "大成红利智选",
+          "manager": "大成基金",
+          "weightPct": 2.2656
+        },
+        {
+          "etfCode": "158903",
+          "etfShort": "鹏华价值臻选",
+          "manager": "鹏华基金",
+          "weightPct": 1.5803
         }
       ],
       "turtleTurtle": {
@@ -1204,22 +877,269 @@
       }
     },
     {
-      "code": "600256",
-      "name": "广汇能源",
-      "fundCount": 2,
-      "totalWeightPct": 4.99,
+      "code": "600919",
+      "name": "江苏银行",
+      "fundCount": 3,
+      "totalWeightPct": 6.06,
       "holders": [
         {
-          "etfCode": "158905",
-          "etfShort": "工银红利",
-          "manager": "工银瑞信基金",
-          "weightPct": 2.622
+          "etfCode": "158903",
+          "etfShort": "鹏华价值臻选",
+          "manager": "鹏华基金",
+          "weightPct": 2.3634
+        },
+        {
+          "etfCode": "158901",
+          "etfShort": "富国价值优选",
+          "manager": "富国基金",
+          "weightPct": 1.9588
         },
         {
           "etfCode": "158902",
           "etfShort": "大成红利智选",
           "manager": "大成基金",
-          "weightPct": 2.3715
+          "weightPct": 1.7333
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "601988",
+      "name": "中国银行",
+      "fundCount": 3,
+      "totalWeightPct": 5.92,
+      "holders": [
+        {
+          "etfCode": "158900",
+          "etfShort": "南方均衡配置",
+          "manager": "南方基金",
+          "weightPct": 2.2451
+        },
+        {
+          "etfCode": "158901",
+          "etfShort": "富国价值优选",
+          "manager": "富国基金",
+          "weightPct": 1.9667
+        },
+        {
+          "etfCode": "158902",
+          "etfShort": "大成红利智选",
+          "manager": "大成基金",
+          "weightPct": 1.7123
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "fundCount": 3,
+      "totalWeightPct": 5.82,
+      "holders": [
+        {
+          "etfCode": "581030",
+          "etfShort": "华夏质量甄选",
+          "manager": "华夏基金",
+          "weightPct": 2.539
+        },
+        {
+          "etfCode": "581080",
+          "etfShort": "招商价值智选",
+          "manager": "招商基金",
+          "weightPct": 2.186
+        },
+        {
+          "etfCode": "581020",
+          "etfShort": "华安均衡慧选",
+          "manager": "华安基金",
+          "weightPct": 1.0967
+        }
+      ],
+      "turtleTurtle": {
+        "companyUrl": "https://turtle-turtle.com/companies/002415-sz/",
+        "reportCount": 5,
+        "v522ReportUrl": "https://turtle-turtle.com/reports/company-002415-sz-v522-zcode/"
+      }
+    },
+    {
+      "code": "600901",
+      "name": "江苏金租",
+      "fundCount": 3,
+      "totalWeightPct": 5.47,
+      "holders": [
+        {
+          "etfCode": "158905",
+          "etfShort": "工银红利",
+          "manager": "工银瑞信基金",
+          "weightPct": 2.1547
+        },
+        {
+          "etfCode": "158900",
+          "etfShort": "南方均衡配置",
+          "manager": "南方基金",
+          "weightPct": 2.103
+        },
+        {
+          "etfCode": "158901",
+          "etfShort": "富国价值优选",
+          "manager": "富国基金",
+          "weightPct": 1.2157
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "300832",
+      "name": "新产业",
+      "fundCount": 3,
+      "totalWeightPct": 5.06,
+      "holders": [
+        {
+          "etfCode": "581030",
+          "etfShort": "华夏质量甄选",
+          "manager": "华夏基金",
+          "weightPct": 2.4219
+        },
+        {
+          "etfCode": "581020",
+          "etfShort": "华安均衡慧选",
+          "manager": "华安基金",
+          "weightPct": 2.0341
+        },
+        {
+          "etfCode": "581080",
+          "etfShort": "招商价值智选",
+          "manager": "招商基金",
+          "weightPct": 0.6082
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "002714",
+      "name": "牧原股份",
+      "fundCount": 3,
+      "totalWeightPct": 5.01,
+      "holders": [
+        {
+          "etfCode": "581030",
+          "etfShort": "华夏质量甄选",
+          "manager": "华夏基金",
+          "weightPct": 2.2279
+        },
+        {
+          "etfCode": "158909",
+          "etfShort": "建信均衡优选",
+          "manager": "建信基金",
+          "weightPct": 1.9555
+        },
+        {
+          "etfCode": "581010",
+          "etfShort": "汇添富均衡智选",
+          "manager": "汇添富基金",
+          "weightPct": 0.8256
+        }
+      ],
+      "turtleTurtle": {
+        "companyUrl": "https://turtle-turtle.com/companies/002714-sz/",
+        "reportCount": 1,
+        "v522ReportUrl": "https://turtle-turtle.com/reports/company-002714-sz-v522-zcode/"
+      }
+    },
+    {
+      "code": "000001",
+      "name": "平安银行",
+      "fundCount": 3,
+      "totalWeightPct": 3.57,
+      "holders": [
+        {
+          "etfCode": "158902",
+          "etfShort": "大成红利智选",
+          "manager": "大成基金",
+          "weightPct": 1.7972
+        },
+        {
+          "etfCode": "158901",
+          "etfShort": "富国价值优选",
+          "manager": "富国基金",
+          "weightPct": 1.4801
+        },
+        {
+          "etfCode": "581010",
+          "etfShort": "汇添富均衡智选",
+          "manager": "汇添富基金",
+          "weightPct": 0.2934
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "fundCount": 2,
+      "totalWeightPct": 6.6,
+      "holders": [
+        {
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 4.3674
+        },
+        {
+          "etfCode": "158906",
+          "etfShort": "华宝均衡精选",
+          "manager": "华宝基金",
+          "weightPct": 2.228
+        }
+      ],
+      "turtleTurtle": {
+        "companyUrl": "https://turtle-turtle.com/companies/603259-sh/",
+        "reportCount": 3,
+        "v522ReportUrl": "https://turtle-turtle.com/reports/company-603259-sh-v522-zcode/"
+      }
+    },
+    {
+      "code": "600066",
+      "name": "宇通客车",
+      "fundCount": 2,
+      "totalWeightPct": 5.77,
+      "holders": [
+        {
+          "etfCode": "158909",
+          "etfShort": "建信均衡优选",
+          "manager": "建信基金",
+          "weightPct": 3.0285
+        },
+        {
+          "etfCode": "158905",
+          "etfShort": "工银红利",
+          "manager": "工银瑞信基金",
+          "weightPct": 2.737
+        }
+      ],
+      "turtleTurtle": {
+        "companyUrl": "https://turtle-turtle.com/companies/600066-sh/",
+        "reportCount": 5,
+        "v522ReportUrl": null
+      }
+    },
+    {
+      "code": "600256",
+      "name": "广汇能源",
+      "fundCount": 2,
+      "totalWeightPct": 5.51,
+      "holders": [
+        {
+          "etfCode": "158905",
+          "etfShort": "工银红利",
+          "manager": "工银瑞信基金",
+          "weightPct": 3.184
+        },
+        {
+          "etfCode": "158902",
+          "etfShort": "大成红利智选",
+          "manager": "大成基金",
+          "weightPct": 2.324
         }
       ],
       "turtleTurtle": null
@@ -1228,19 +1148,19 @@
       "code": "002594",
       "name": "比亚迪",
       "fundCount": 2,
-      "totalWeightPct": 4.46,
+      "totalWeightPct": 5.38,
       "holders": [
         {
           "etfCode": "581000",
           "etfShort": "摩根大盘成长",
           "manager": "摩根基金",
-          "weightPct": 2.6636
+          "weightPct": 3.6779
         },
         {
           "etfCode": "581010",
           "etfShort": "汇添富均衡智选",
           "manager": "汇添富基金",
-          "weightPct": 1.7989
+          "weightPct": 1.7012
         }
       ],
       "turtleTurtle": {
@@ -1250,44 +1170,130 @@
       }
     },
     {
-      "code": "601328",
-      "name": "交通银行",
+      "code": "001979",
+      "name": "招商蛇口",
       "fundCount": 2,
-      "totalWeightPct": 4.26,
+      "totalWeightPct": 4.87,
       "holders": [
         {
-          "etfCode": "158903",
-          "etfShort": "鹏华价值臻选",
-          "manager": "鹏华基金",
-          "weightPct": 2.1369
+          "etfCode": "581050",
+          "etfShort": "易方达品质均衡",
+          "manager": "易方达基金",
+          "weightPct": 2.7683
         },
         {
-          "etfCode": "158900",
-          "etfShort": "南方均衡配置",
-          "manager": "南方基金",
-          "weightPct": 2.1214
+          "etfCode": "581060",
+          "etfShort": "永赢景气均衡",
+          "manager": "永赢基金",
+          "weightPct": 2.0974
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "601899",
+      "name": "紫金矿业",
+      "fundCount": 2,
+      "totalWeightPct": 4.43,
+      "holders": [
+        {
+          "etfCode": "158906",
+          "etfShort": "华宝均衡精选",
+          "manager": "华宝基金",
+          "weightPct": 2.2254
+        },
+        {
+          "etfCode": "158908",
+          "etfShort": "天弘均衡量化",
+          "manager": "天弘基金",
+          "weightPct": 2.2058
         }
       ],
       "turtleTurtle": null,
       "retained": true
     },
     {
-      "code": "601211",
-      "name": "国泰海通",
+      "code": "002463",
+      "name": "沪电股份",
       "fundCount": 2,
-      "totalWeightPct": 4.2,
+      "totalWeightPct": 4.32,
       "holders": [
         {
-          "etfCode": "158909",
-          "etfShort": "建信均衡优选",
-          "manager": "建信基金",
-          "weightPct": 2.4803
+          "etfCode": "581000",
+          "etfShort": "摩根大盘成长",
+          "manager": "摩根基金",
+          "weightPct": 2.9481
+        },
+        {
+          "etfCode": "581050",
+          "etfShort": "易方达品质均衡",
+          "manager": "易方达基金",
+          "weightPct": 1.3671
+        }
+      ],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "000425",
+      "name": "徐工机械",
+      "fundCount": 2,
+      "totalWeightPct": 4.22,
+      "holders": [
+        {
+          "etfCode": "581090",
+          "etfShort": "华泰柏瑞价值精选",
+          "manager": "华泰柏瑞基金",
+          "weightPct": 2.1806
+        },
+        {
+          "etfCode": "581070",
+          "etfShort": "平安红利景气",
+          "manager": "平安基金",
+          "weightPct": 2.0421
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "601857",
+      "name": "中国石油",
+      "fundCount": 2,
+      "totalWeightPct": 4.18,
+      "holders": [
+        {
+          "etfCode": "158905",
+          "etfShort": "工银红利",
+          "manager": "工银瑞信基金",
+          "weightPct": 2.539
+        },
+        {
+          "etfCode": "158900",
+          "etfShort": "南方均衡配置",
+          "manager": "南方基金",
+          "weightPct": 1.6365
+        }
+      ],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "601939",
+      "name": "建设银行",
+      "fundCount": 2,
+      "totalWeightPct": 4.17,
+      "holders": [
+        {
+          "etfCode": "158900",
+          "etfShort": "南方均衡配置",
+          "manager": "南方基金",
+          "weightPct": 2.2397
         },
         {
           "etfCode": "158903",
           "etfShort": "鹏华价值臻选",
           "manager": "鹏华基金",
-          "weightPct": 1.722
+          "weightPct": 1.9264
         }
       ],
       "turtleTurtle": null,
@@ -1297,19 +1303,19 @@
       "code": "002475",
       "name": "立讯精密",
       "fundCount": 2,
-      "totalWeightPct": 4.19,
+      "totalWeightPct": 4.15,
       "holders": [
         {
           "etfCode": "158907",
           "etfShort": "国泰鑫汇均衡",
           "manager": "国泰基金",
-          "weightPct": 2.8877
+          "weightPct": 2.7953
         },
         {
           "etfCode": "581000",
           "etfShort": "摩根大盘成长",
           "manager": "摩根基金",
-          "weightPct": 1.3008
+          "weightPct": 1.3517
         }
       ],
       "turtleTurtle": {
@@ -1320,128 +1326,22 @@
       "retained": true
     },
     {
-      "code": "688012",
-      "name": "中微公司",
+      "code": "000100",
+      "name": "TCL科技",
       "fundCount": 2,
-      "totalWeightPct": 4.1,
+      "totalWeightPct": 3.92,
       "holders": [
         {
-          "etfCode": "158907",
-          "etfShort": "国泰鑫汇均衡",
-          "manager": "国泰基金",
-          "weightPct": 2.2304
+          "etfCode": "581050",
+          "etfShort": "易方达品质均衡",
+          "manager": "易方达基金",
+          "weightPct": 2.2955
         },
         {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.8653
-        }
-      ],
-      "turtleTurtle": null,
-      "retained": true
-    },
-    {
-      "code": "688041",
-      "name": "海光信息",
-      "fundCount": 2,
-      "totalWeightPct": 3.91,
-      "holders": [
-        {
-          "etfCode": "158909",
-          "etfShort": "建信均衡优选",
-          "manager": "建信基金",
-          "weightPct": 2.6119
-        },
-        {
-          "etfCode": "158908",
-          "etfShort": "天弘均衡量化",
-          "manager": "天弘基金",
-          "weightPct": 1.3023
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "002422",
-      "name": "科伦药业",
-      "fundCount": 2,
-      "totalWeightPct": 3.76,
-      "holders": [
-        {
-          "etfCode": "581020",
-          "etfShort": "华安均衡慧选",
-          "manager": "华安基金",
-          "weightPct": 3.1419
-        },
-        {
-          "etfCode": "581010",
-          "etfShort": "汇添富均衡智选",
-          "manager": "汇添富基金",
-          "weightPct": 0.6204
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "601088",
-      "name": "中国神华",
-      "fundCount": 2,
-      "totalWeightPct": 3.73,
-      "holders": [
-        {
-          "etfCode": "158900",
-          "etfShort": "南方均衡配置",
-          "manager": "南方基金",
-          "weightPct": 2.237
-        },
-        {
-          "etfCode": "158901",
-          "etfShort": "富国价值优选",
-          "manager": "富国基金",
-          "weightPct": 1.4952
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "300759",
-      "name": "康龙化成",
-      "fundCount": 2,
-      "totalWeightPct": 3.67,
-      "holders": [
-        {
-          "etfCode": "581020",
-          "etfShort": "华安均衡慧选",
-          "manager": "华安基金",
-          "weightPct": 3.0422
-        },
-        {
-          "etfCode": "581010",
-          "etfShort": "汇添富均衡智选",
-          "manager": "汇添富基金",
-          "weightPct": 0.6307
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "300059",
-      "name": "东方财富",
-      "fundCount": 2,
-      "totalWeightPct": 3.58,
-      "holders": [
-        {
-          "etfCode": "158906",
-          "etfShort": "华宝均衡精选",
-          "manager": "华宝基金",
-          "weightPct": 2.9818
-        },
-        {
-          "etfCode": "581010",
-          "etfShort": "汇添富均衡智选",
-          "manager": "汇添富基金",
-          "weightPct": 0.5985
+          "etfCode": "158903",
+          "etfShort": "鹏华价值臻选",
+          "manager": "鹏华基金",
+          "weightPct": 1.6289
         }
       ],
       "turtleTurtle": null
@@ -1450,59 +1350,232 @@
       "code": "000568",
       "name": "泸州老窖",
       "fundCount": 2,
-      "totalWeightPct": 3.25,
+      "totalWeightPct": 3.86,
       "holders": [
         {
           "etfCode": "581050",
           "etfShort": "易方达品质均衡",
           "manager": "易方达基金",
-          "weightPct": 2.7802
+          "weightPct": 3.3004
         },
         {
           "etfCode": "581010",
           "etfShort": "汇添富均衡智选",
           "manager": "汇添富基金",
-          "weightPct": 0.4676
+          "weightPct": 0.5558
         }
       ],
       "turtleTurtle": null
     },
     {
-      "code": "002821",
-      "name": "凯莱英",
+      "code": "300677",
+      "name": "英科医疗",
       "fundCount": 2,
-      "totalWeightPct": 2.87,
+      "totalWeightPct": 3.79,
       "holders": [
+        {
+          "etfCode": "158907",
+          "etfShort": "国泰鑫汇均衡",
+          "manager": "国泰基金",
+          "weightPct": 2.0673
+        },
         {
           "etfCode": "581020",
           "etfShort": "华安均衡慧选",
           "manager": "华安基金",
-          "weightPct": 2.5633
+          "weightPct": 1.7213
+        }
+      ],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "000725",
+      "name": "京东方A",
+      "fundCount": 2,
+      "totalWeightPct": 3.75,
+      "holders": [
+        {
+          "etfCode": "158903",
+          "etfShort": "鹏华价值臻选",
+          "manager": "鹏华基金",
+          "weightPct": 2.1838
         },
         {
-          "etfCode": "581010",
-          "etfShort": "汇添富均衡智选",
-          "manager": "汇添富基金",
-          "weightPct": 0.3037
+          "etfCode": "581050",
+          "etfShort": "易方达品质均衡",
+          "manager": "易方达基金",
+          "weightPct": 1.5623
+        }
+      ],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "300274",
+      "name": "阳光电源",
+      "fundCount": 2,
+      "totalWeightPct": 3.62,
+      "holders": [
+        {
+          "etfCode": "581030",
+          "etfShort": "华夏质量甄选",
+          "manager": "华夏基金",
+          "weightPct": 1.817
+        },
+        {
+          "etfCode": "581000",
+          "etfShort": "摩根大盘成长",
+          "manager": "摩根基金",
+          "weightPct": 1.8065
         }
       ],
       "turtleTurtle": {
-        "companyUrl": "https://turtle-turtle.com/companies/002821-sz/",
-        "reportCount": 3,
-        "v522ReportUrl": "https://turtle-turtle.com/reports/company-002821-sz-v522-zcode/"
-      }
+        "companyUrl": "https://turtle-turtle.com/companies/300274-sz/",
+        "reportCount": 1,
+        "v522ReportUrl": "https://turtle-turtle.com/reports/company-300274-sz-v522-zcode/"
+      },
+      "retained": true
     },
     {
-      "code": "688256",
-      "name": "寒武纪",
-      "fundCount": 1,
-      "totalWeightPct": 7.49,
+      "code": "601088",
+      "name": "中国神华",
+      "fundCount": 2,
+      "totalWeightPct": 3.6,
+      "holders": [
+        {
+          "etfCode": "158900",
+          "etfShort": "南方均衡配置",
+          "manager": "南方基金",
+          "weightPct": 2.3879
+        },
+        {
+          "etfCode": "158901",
+          "etfShort": "富国价值优选",
+          "manager": "富国基金",
+          "weightPct": 1.2107
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "688041",
+      "name": "海光信息",
+      "fundCount": 2,
+      "totalWeightPct": 3.23,
       "holders": [
         {
           "etfCode": "158909",
           "etfShort": "建信均衡优选",
           "manager": "建信基金",
-          "weightPct": 7.4878
+          "weightPct": 1.9245
+        },
+        {
+          "etfCode": "158908",
+          "etfShort": "天弘均衡量化",
+          "manager": "天弘基金",
+          "weightPct": 1.3061
+        }
+      ],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "002422",
+      "name": "科伦药业",
+      "fundCount": 2,
+      "totalWeightPct": 3.1,
+      "holders": [
+        {
+          "etfCode": "581020",
+          "etfShort": "华安均衡慧选",
+          "manager": "华安基金",
+          "weightPct": 2.4135
+        },
+        {
+          "etfCode": "581010",
+          "etfShort": "汇添富均衡智选",
+          "manager": "汇添富基金",
+          "weightPct": 0.689
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "300059",
+      "name": "东方财富",
+      "fundCount": 2,
+      "totalWeightPct": 3.08,
+      "holders": [
+        {
+          "etfCode": "158906",
+          "etfShort": "华宝均衡精选",
+          "manager": "华宝基金",
+          "weightPct": 2.5102
+        },
+        {
+          "etfCode": "581010",
+          "etfShort": "汇添富均衡智选",
+          "manager": "汇添富基金",
+          "weightPct": 0.5649
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "300759",
+      "name": "康龙化成",
+      "fundCount": 2,
+      "totalWeightPct": 2.98,
+      "holders": [
+        {
+          "etfCode": "581020",
+          "etfShort": "华安均衡慧选",
+          "manager": "华安基金",
+          "weightPct": 2.2106
+        },
+        {
+          "etfCode": "581010",
+          "etfShort": "汇添富均衡智选",
+          "manager": "汇添富基金",
+          "weightPct": 0.7664
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "000951",
+      "name": "中国重汽",
+      "fundCount": 2,
+      "totalWeightPct": 2.2,
+      "holders": [
+        {
+          "etfCode": "581030",
+          "etfShort": "华夏质量甄选",
+          "manager": "华夏基金",
+          "weightPct": 1.9815
+        },
+        {
+          "etfCode": "581070",
+          "etfShort": "平安红利景气",
+          "manager": "平安基金",
+          "weightPct": 0.2168
+        }
+      ],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "300014",
+      "name": "亿纬锂能",
+      "fundCount": 1,
+      "totalWeightPct": 6.25,
+      "holders": [
+        {
+          "etfCode": "581000",
+          "etfShort": "摩根大盘成长",
+          "manager": "摩根基金",
+          "weightPct": 6.2546
         }
       ],
       "turtleTurtle": null
@@ -1511,28 +1584,13 @@
       "code": "002384",
       "name": "东山精密",
       "fundCount": 1,
-      "totalWeightPct": 5.87,
+      "totalWeightPct": 5.88,
       "holders": [
         {
           "etfCode": "581000",
           "etfShort": "摩根大盘成长",
           "manager": "摩根基金",
-          "weightPct": 5.8728
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "300014",
-      "name": "亿纬锂能",
-      "fundCount": 1,
-      "totalWeightPct": 5.79,
-      "holders": [
-        {
-          "etfCode": "581000",
-          "etfShort": "摩根大盘成长",
-          "manager": "摩根基金",
-          "weightPct": 5.7914
+          "weightPct": 5.8786
         }
       ],
       "turtleTurtle": null
@@ -1541,13 +1599,13 @@
       "code": "000408",
       "name": "藏格矿业",
       "fundCount": 1,
-      "totalWeightPct": 3.82,
+      "totalWeightPct": 4.13,
       "holders": [
         {
           "etfCode": "158905",
           "etfShort": "工银红利",
           "manager": "工银瑞信基金",
-          "weightPct": 3.8237
+          "weightPct": 4.1291
         }
       ],
       "turtleTurtle": null
@@ -1556,50 +1614,20 @@
       "code": "600406",
       "name": "国电南瑞",
       "fundCount": 1,
-      "totalWeightPct": 3.71,
+      "totalWeightPct": 3.72,
       "holders": [
         {
           "etfCode": "158905",
           "etfShort": "工银红利",
           "manager": "工银瑞信基金",
-          "weightPct": 3.713
+          "weightPct": 3.7218
         }
       ],
       "turtleTurtle": null
     },
     {
-      "code": "002128",
-      "name": "电投能源",
-      "fundCount": 1,
-      "totalWeightPct": 3.68,
-      "holders": [
-        {
-          "etfCode": "581090",
-          "etfShort": "华泰柏瑞价值精选",
-          "manager": "华泰柏瑞基金",
-          "weightPct": 3.6767
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "300661",
-      "name": "圣邦股份",
-      "fundCount": 1,
-      "totalWeightPct": 3.66,
-      "holders": [
-        {
-          "etfCode": "581060",
-          "etfShort": "永赢景气均衡",
-          "manager": "永赢基金",
-          "weightPct": 3.6609
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "002948",
-      "name": "青岛银行",
+      "code": "000729",
+      "name": "燕京啤酒",
       "fundCount": 1,
       "totalWeightPct": 3.64,
       "holders": [
@@ -1607,7 +1635,7 @@
           "etfCode": "581090",
           "etfShort": "华泰柏瑞价值精选",
           "manager": "华泰柏瑞基金",
-          "weightPct": 3.6401
+          "weightPct": 3.6444
         }
       ],
       "turtleTurtle": null
@@ -1616,13 +1644,13 @@
       "code": "002966",
       "name": "苏州银行",
       "fundCount": 1,
-      "totalWeightPct": 3.6,
+      "totalWeightPct": 3.64,
       "holders": [
         {
           "etfCode": "581090",
           "etfShort": "华泰柏瑞价值精选",
           "manager": "华泰柏瑞基金",
-          "weightPct": 3.595
+          "weightPct": 3.6386
         }
       ],
       "turtleTurtle": null
@@ -1631,13 +1659,59 @@
       "code": "000975",
       "name": "山金国际",
       "fundCount": 1,
-      "totalWeightPct": 3.34,
+      "totalWeightPct": 3.6,
       "holders": [
         {
           "etfCode": "581060",
           "etfShort": "永赢景气均衡",
           "manager": "永赢基金",
-          "weightPct": 3.3397
+          "weightPct": 3.6032
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "002128",
+      "name": "电投能源",
+      "fundCount": 1,
+      "totalWeightPct": 3.57,
+      "holders": [
+        {
+          "etfCode": "581090",
+          "etfShort": "华泰柏瑞价值精选",
+          "manager": "华泰柏瑞基金",
+          "weightPct": 3.5738
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "002948",
+      "name": "青岛银行",
+      "fundCount": 1,
+      "totalWeightPct": 3.53,
+      "holders": [
+        {
+          "etfCode": "581090",
+          "etfShort": "华泰柏瑞价值精选",
+          "manager": "华泰柏瑞基金",
+          "weightPct": 3.5338
+        }
+      ],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "300454",
+      "name": "深信服",
+      "fundCount": 1,
+      "totalWeightPct": 3.44,
+      "holders": [
+        {
+          "etfCode": "158909",
+          "etfShort": "建信均衡优选",
+          "manager": "建信基金",
+          "weightPct": 3.4375
         }
       ],
       "turtleTurtle": null
@@ -1646,43 +1720,28 @@
       "code": "000538",
       "name": "云南白药",
       "fundCount": 1,
-      "totalWeightPct": 3.22,
+      "totalWeightPct": 3.36,
       "holders": [
         {
           "etfCode": "581070",
           "etfShort": "平安红利景气",
           "manager": "平安基金",
-          "weightPct": 3.2221
+          "weightPct": 3.3639
         }
       ],
       "turtleTurtle": null
     },
     {
-      "code": "002690",
-      "name": "美亚光电",
+      "code": "300661",
+      "name": "圣邦股份",
       "fundCount": 1,
-      "totalWeightPct": 2.55,
+      "totalWeightPct": 2.99,
       "holders": [
         {
-          "etfCode": "581080",
-          "etfShort": "招商价值智选",
-          "manager": "招商基金",
-          "weightPct": 2.5544
-        }
-      ],
-      "turtleTurtle": null
-    },
-    {
-      "code": "001979",
-      "name": "招商蛇口",
-      "fundCount": 1,
-      "totalWeightPct": 2.53,
-      "holders": [
-        {
-          "etfCode": "581050",
-          "etfShort": "易方达品质均衡",
-          "manager": "易方达基金",
-          "weightPct": 2.5264
+          "etfCode": "581060",
+          "etfShort": "永赢景气均衡",
+          "manager": "永赢基金",
+          "weightPct": 2.9902
         }
       ],
       "turtleTurtle": null
@@ -1691,76 +1750,110 @@
       "code": "002064",
       "name": "华峰化学",
       "fundCount": 1,
-      "totalWeightPct": 2.52,
+      "totalWeightPct": 2.55,
       "holders": [
         {
           "etfCode": "581030",
           "etfShort": "华夏质量甄选",
           "manager": "华夏基金",
-          "weightPct": 2.5218
+          "weightPct": 2.5502
         }
       ],
       "turtleTurtle": null
     },
     {
-      "code": "601857",
-      "name": "中国石油",
+      "code": "002236",
+      "name": "大华股份",
       "fundCount": 1,
-      "totalWeightPct": 2.51,
+      "totalWeightPct": 2.46,
       "holders": [
         {
-          "etfCode": "158905",
-          "etfShort": "工银红利",
-          "manager": "工银瑞信基金",
-          "weightPct": 2.5148
+          "etfCode": "581080",
+          "etfShort": "招商价值智选",
+          "manager": "招商基金",
+          "weightPct": 2.4559
         }
       ],
-      "turtleTurtle": null,
-      "retained": true
+      "turtleTurtle": null
     },
     {
-      "code": "300677",
-      "name": "英科医疗",
+      "code": "603565",
+      "name": "中谷物流",
       "fundCount": 1,
-      "totalWeightPct": 2.44,
+      "totalWeightPct": 2.01,
+      "holders": [
+        {
+          "etfCode": "158902",
+          "etfShort": "大成红利智选",
+          "manager": "大成基金",
+          "weightPct": 2.0089
+        }
+      ],
+      "turtleTurtle": null
+    },
+    {
+      "code": "002821",
+      "name": "凯莱英",
+      "fundCount": 1,
+      "totalWeightPct": 1.68,
       "holders": [
         {
           "etfCode": "581020",
           "etfShort": "华安均衡慧选",
           "manager": "华安基金",
-          "weightPct": 2.4439
+          "weightPct": 1.6755
+        }
+      ],
+      "turtleTurtle": {
+        "companyUrl": "https://turtle-turtle.com/companies/002821-sz/",
+        "reportCount": 3,
+        "v522ReportUrl": "https://turtle-turtle.com/reports/company-002821-sz-v522-zcode/"
+      },
+      "retained": true
+    },
+    {
+      "code": "601998",
+      "name": "中信银行",
+      "fundCount": 1,
+      "totalWeightPct": 1.67,
+      "holders": [
+        {
+          "etfCode": "158900",
+          "etfShort": "南方均衡配置",
+          "manager": "南方基金",
+          "weightPct": 1.6671
         }
       ],
       "turtleTurtle": null,
       "retained": true
     },
     {
-      "code": "000977",
-      "name": "浪潮信息",
+      "code": "688012",
+      "name": "中微公司",
       "fundCount": 1,
-      "totalWeightPct": 1.99,
+      "totalWeightPct": 1.66,
       "holders": [
         {
-          "etfCode": "581060",
-          "etfShort": "永赢景气均衡",
-          "manager": "永赢基金",
-          "weightPct": 1.99
+          "etfCode": "158908",
+          "etfShort": "天弘均衡量化",
+          "manager": "天弘基金",
+          "weightPct": 1.6646
         }
       ],
       "turtleTurtle": null,
       "retained": true
     },
     {
-      "code": "000425",
-      "name": "徐工机械",
+      "code": "002690",
+      "name": "美亚光电",
       "fundCount": 1,
-      "totalWeightPct": 1.92,
+      "totalWeightPct": 1.25,
       "holders": [
         {
-          "etfCode": "581070",
-          "etfShort": "平安红利景气",
-          "manager": "平安基金",
-          "weightPct": 1.9178
+          "etfCode": "581080",
+          "etfShort": "招商价值智选",
+          "manager": "招商基金",
+          "weightPct": 1.2474
         }
       ],
       "turtleTurtle": null
@@ -1769,15 +1862,42 @@
       "code": "000858",
       "name": "五 粮 液",
       "fundCount": 1,
-      "totalWeightPct": 1.0,
+      "totalWeightPct": 1.07,
       "holders": [
         {
           "etfCode": "581010",
           "etfShort": "汇添富均衡智选",
           "manager": "汇添富基金",
-          "weightPct": 0.9971
+          "weightPct": 1.0666
         }
       ],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "601211",
+      "name": "国泰海通",
+      "fundCount": 0,
+      "totalWeightPct": 0.0,
+      "holders": [],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "688256",
+      "name": "寒武纪",
+      "fundCount": 0,
+      "totalWeightPct": 0.0,
+      "holders": [],
+      "turtleTurtle": null,
+      "retained": true
+    },
+    {
+      "code": "000977",
+      "name": "浪潮信息",
+      "fundCount": 0,
+      "totalWeightPct": 0.0,
+      "holders": [],
       "turtleTurtle": null,
       "retained": true
     }
